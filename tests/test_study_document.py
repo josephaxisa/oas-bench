@@ -80,3 +80,20 @@ def test_load_keeps_yaml_scalars_as_json_sees_them(tmp_path: Path) -> None:
         "created": "2020-01-02",
         "true": True,
     }
+
+
+def test_translate_matches_parameters_by_name_and_location() -> None:
+    from study.differential import translate
+
+    original = {
+        "paths": {"/a": {"get": {"parameters": [{"name": "x", "in": "query"}, {"name": "y", "in": "query"}]}}}
+    }
+    reordered = {
+        "paths": {"/a": {"get": {"parameters": [{"name": "y", "in": "query"}, {"name": "x", "in": "query"}]}}}
+    }
+
+    assert (
+        translate(original, reordered, "/paths/~1a/get/parameters/0/schema")
+        == "/paths/~1a/get/parameters/1/schema"
+    )
+    assert translate(original, original, "/components/schemas/A") == "/components/schemas/A"

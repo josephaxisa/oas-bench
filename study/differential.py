@@ -19,10 +19,11 @@ from multiprocessing import Pool, TimeoutError
 from pathlib import Path
 from typing import Any
 
+from oas_conformance import pointer
 from oas_conformance.runner import Tool, invoke, load_tools
 from oas_conformance.validation import DocumentValidator
 from study.check import accepts
-from study.document import examples, load
+from study.document import escape, examples, load
 
 MAX_BYTES = 1024 * 1024
 TOOL_SECONDS = 120
@@ -40,6 +41,46 @@ def sample(rows: Sequence[dict[str, Any]]) -> list[dict[str, Any]]:
         last_by_provider[row["provider"]] = row
     chosen += last_by_provider.values()
     return sorted((r for r in chosen if r["examples"]["valid"]), key=lambda r: r["id"])
+
+
+def translate(original: Any, resolved: Any, target: str) -> str:
+    """``target`` in the tool's output, where a parameter may sit at another index.
+
+    Parameters are identified by name and location, not position, and some tools reorder them or
+    move path-level parameters into each operation.
+    """
+    tokens = pointer.parse(target)
+    if "parameters" not in tokens[:-1] or tokens[0] != "paths":
+        return target
+    at = tokens.index("parameters")
+    index = tokens[at + 1]
+    if not index.isdigit():
+        return target
+    try:
+        wanted = _parameter_key(
+            original, pointer.resolve(original, "/" + "/".join(map(escape, tokens[: at + 2])))
+        )
+        for candidate_list in (tokens[:at], tokens[:2]):  # the same object, then the path item
+            listed = pointer.resolve(resolved, "/" + "/".join(map(escape, [*candidate_list, "parameters"])))
+            for position, parameter in enumerate(listed):
+                if _parameter_key(resolved, parameter) == wanted:
+                    rest = [*candidate_list, "parameters", str(position), *tokens[at + 2 :]]
+                    return "/" + "/".join(map(escape, rest))
+    except (LookupError, TypeError):
+        pass
+    return target
+
+
+def _parameter_key(document: Any, parameter: Any) -> tuple[str, str] | None:
+    if (
+        isinstance(parameter, dict)
+        and isinstance(parameter.get("$ref"), str)
+        and parameter["$ref"].startswith("#")
+    ):
+        parameter = pointer.resolve(document, parameter["$ref"][1:])
+    if not isinstance(parameter, dict):
+        return None
+    return str(parameter.get("name")), str(parameter.get("in"))
 
 
 def compare(root: Path, tools: Sequence[Tool], row: dict[str, Any]) -> list[dict[str, Any]]:
@@ -63,7 +104,7 @@ def compare(root: Path, tools: Sequence[Tool], row: dict[str, Any]) -> list[dict
         for index, ((target, instance), want) in enumerate(zip(pairs, expected, strict=True)):
             if want is None:
                 continue
-            got = accepts(resolved, target, instance)
+            got = accepts(resolved, translate(document, output["document"], target), instance)
             if got is None:
                 unevaluated += 1
             elif got != want:
