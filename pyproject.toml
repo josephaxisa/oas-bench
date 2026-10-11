@@ -1,0 +1,35 @@
+[project]
+name = "openapi-conformance"
+version = "0.1.0"
+description = "Conformance cases for tools that resolve, compare and generate code from OpenAPI descriptions."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["pyyaml>=6", "jsonschema>=4.18", "openapi-schema-validator>=0.6"]
+
+[project.scripts]
+oas-conformance = "oas_conformance.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/oas_conformance"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+
+[tool.mypy]
+strict = true
+files = ["src"]
+
+[[tool.mypy.overrides]]
+module = ["openapi_schema_validator", "prance", "prance.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
