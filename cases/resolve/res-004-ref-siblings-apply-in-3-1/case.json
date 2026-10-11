@@ -1,0 +1,38 @@
+{
+  "id": "res-004-ref-siblings-apply-in-3-1",
+  "title": "In 3.1, keywords next to $ref in a Schema Object apply",
+  "rule": "In OAS 3.1 a Schema Object with $ref and other keywords requires both, as in JSON Schema 2020-12.",
+  "status": "normative",
+  "oas": "3.1.1",
+  "citations": [
+    {
+      "section": "Reference Object",
+      "quote": "Note that this restriction on additional properties is a difference between Reference Objects and Schema Objects that contain a $ref keyword."
+    },
+    {
+      "section": "Schema Object",
+      "quote": "Unless stated otherwise, the keyword definitions follow those of JSON Schema and do not add any additional semantics; this includes keywords such as $schema, $id, $ref, and $dynamicRef being URIs rather than URLs."
+    }
+  ],
+  "expect": {
+    "probes": [
+      {
+        "at": "/components/schemas/Item",
+        "accept": [
+          {
+            "id": 1,
+            "name": "a"
+          }
+        ],
+        "reject": [
+          {
+            "id": 1
+          },
+          {
+            "name": "a"
+          }
+        ]
+      }
+    ]
+  }
+}

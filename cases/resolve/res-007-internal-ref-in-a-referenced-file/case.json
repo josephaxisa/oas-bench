@@ -1,0 +1,36 @@
+{
+  "id": "res-007-internal-ref-in-a-referenced-file",
+  "title": "A '#' $ref inside a referenced file points into that file",
+  "rule": "A $ref that is only a fragment, inside a referenced document, resolves within that document, not the entry document.",
+  "status": "normative",
+  "oas": "3.1.1",
+  "citations": [
+    {
+      "section": "Relative References in API Description URIs",
+      "quote": "Relative URI references in other Objects, and in Schema Objects where no parent schema contains an $id, MUST be resolved using the referring document's base URI"
+    }
+  ],
+  "expect": {
+    "probes": [
+      {
+        "at": "/paths/~1pets/post/requestBody/content/application~1json/schema",
+        "accept": [
+          {
+            "name": "Rex",
+            "tag": {
+              "label": "good"
+            }
+          }
+        ],
+        "reject": [
+          {
+            "name": "Rex",
+            "tag": {
+              "colour": "red"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "res-006-json-pointer-escapes",
+  "title": "A $ref fragment is a JSON Pointer, with ~1 standing for /",
+  "rule": "The fragment of a $ref into a YAML or JSON document is a JSON Pointer, so ~1 in it stands for /.",
+  "status": "normative",
+  "oas": "3.1.1",
+  "citations": [
+    {
+      "section": "Relative References in API Description URIs",
+      "quote": "If the representation of the referenced document is JSON or YAML, then the fragment identifier SHOULD be interpreted as a JSON-Pointer as per RFC6901."
+    }
+  ],
+  "expect": {
+    "probes": [
+      {
+        "at": "/paths/~1pets/get/responses/200/content/application~1json/schema",
+        "accept": [
+          {
+            "name": "Rex"
+          }
+        ],
+        "reject": [
+          {}
+        ]
+      }
+    ]
+  }
+}

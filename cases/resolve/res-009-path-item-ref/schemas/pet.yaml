@@ -1,0 +1,3 @@
+# Decoy: what ../schemas/pet.yaml means relative to the entry document.
+type: object
+required: [id]

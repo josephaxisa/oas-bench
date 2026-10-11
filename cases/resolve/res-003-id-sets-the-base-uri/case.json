@@ -1,0 +1,34 @@
+{
+  "id": "res-003-id-sets-the-base-uri",
+  "title": "A relative $ref inside a schema with $id resolves against that $id",
+  "rule": "In OAS 3.1, a relative $ref in a Schema Object uses the nearest parent $id as its base URI.",
+  "status": "normative",
+  "oas": "3.1.1",
+  "citations": [
+    {
+      "section": "Relative References in API Description URIs",
+      "quote": "Relative references in Schema Objects, including any that appear as $id values, use the nearest parent $id as a Base URI"
+    }
+  ],
+  "expect": {
+    "probes": [
+      {
+        "at": "/components/schemas/Pet",
+        "accept": [
+          {
+            "tag": {
+              "label": "good"
+            }
+          }
+        ],
+        "reject": [
+          {
+            "tag": {
+              "colour": "red"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "res-005-ref-siblings-ignored-in-3-0",
+  "title": "In 3.0, keys next to $ref are ignored",
+  "rule": "In OAS 3.0 a Reference Object is replaced by its target and any sibling keys are ignored.",
+  "status": "normative",
+  "oas": "3.0.4",
+  "citations": [
+    {
+      "section": "Reference Object",
+      "quote": "This object cannot be extended with additional properties, and any properties added SHALL be ignored."
+    }
+  ],
+  "expect": {
+    "probes": [
+      {
+        "at": "/components/schemas/Item",
+        "accept": [
+          {
+            "id": 1
+          },
+          {
+            "id": 1,
+            "name": "a"
+          }
+        ],
+        "reject": [
+          {
+            "name": "a"
+          }
+        ]
+      }
+    ]
+  }
+}

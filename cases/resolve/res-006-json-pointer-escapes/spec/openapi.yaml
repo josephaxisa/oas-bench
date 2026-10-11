@@ -1,0 +1,24 @@
+openapi: 3.1.1
+info:
+  title: Pets
+  version: '1'
+paths:
+  /pets:
+    post:
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [name]
+      responses:
+        '204':
+          description: Created
+    get:
+      responses:
+        '200':
+          description: A pet
+          content:
+            application/json:
+              schema:
+                $ref: '#/paths/~1pets/post/requestBody/content/application~1json/schema'

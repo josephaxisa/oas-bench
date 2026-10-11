@@ -1,0 +1,32 @@
+{
+  "id": "res-009-path-item-ref",
+  "title": "A Path Item $ref loads the path item from another file, and its own references resolve there",
+  "rule": "A Path Item Object's $ref loads the referenced Path Item, whose relative references resolve against its own file.",
+  "status": "normative",
+  "oas": "3.1.1",
+  "citations": [
+    {
+      "section": "Path Item Object",
+      "quote": "Allows for a referenced definition of this path item. The value MUST be in the form of a URI, and the referenced structure MUST be in the form of a Path Item Object."
+    },
+    {
+      "section": "Relative References in API Description URIs",
+      "quote": "Relative URI references in other Objects, and in Schema Objects where no parent schema contains an $id, MUST be resolved using the referring document's base URI"
+    }
+  ],
+  "expect": {
+    "probes": [
+      {
+        "at": "/paths/~1pets/post/requestBody/content/application~1json/schema",
+        "accept": [
+          {
+            "name": "Rex"
+          }
+        ],
+        "reject": [
+          {}
+        ]
+      }
+    ]
+  }
+}

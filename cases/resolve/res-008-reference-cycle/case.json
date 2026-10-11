@@ -1,0 +1,41 @@
+{
+  "id": "res-008-reference-cycle",
+  "title": "A recursive schema resolves without exhausting the tool",
+  "rule": "Tools must detect reference cycles; a recursive schema still validates nested instances.",
+  "status": "normative",
+  "oas": "3.1.1",
+  "citations": [
+    {
+      "section": "Handling Reference Cycles",
+      "quote": "Tooling must detect and handle cycles to prevent resource exhaustion."
+    }
+  ],
+  "expect": {
+    "probes": [
+      {
+        "at": "/components/schemas/Node",
+        "accept": [
+          {
+            "value": 1,
+            "children": [
+              {
+                "value": 2,
+                "children": []
+              }
+            ]
+          }
+        ],
+        "reject": [
+          {
+            "value": 1,
+            "children": [
+              {
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+openapi: 3.1.1
+info:
+  title: Pets
+  version: '1'
+paths: {}
+components:
+  schemas:
+    Pet:
+      type: object
+      required: [name]
+      properties:
+        tag:
+          $ref: '#/components/schemas/Tag'
+    Tag:
+      type: object
+      required: [label]

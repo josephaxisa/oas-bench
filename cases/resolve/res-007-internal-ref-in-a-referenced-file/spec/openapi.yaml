@@ -1,0 +1,21 @@
+openapi: 3.1.1
+info:
+  title: Pets
+  version: '1'
+paths:
+  /pets:
+    post:
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: './common.yaml#/components/schemas/Pet'
+      responses:
+        '204':
+          description: Created
+components:
+  schemas:
+    Tag:
+      description: Decoy, what '#/components/schemas/Tag' means in the entry document.
+      type: object
+      required: [colour]

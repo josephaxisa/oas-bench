@@ -1,0 +1,9 @@
+post:
+  requestBody:
+    content:
+      application/json:
+        schema:
+          $ref: '../schemas/pet.yaml'
+  responses:
+    '204':
+      description: Created
