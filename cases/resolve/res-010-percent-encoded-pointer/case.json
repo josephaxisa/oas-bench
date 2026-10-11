@@ -1,0 +1,33 @@
+{
+  "id": "res-010-percent-encoded-pointer",
+  "title": "A $ref fragment percent-encodes { and }",
+  "rule": "A JSON Pointer used as a URI fragment is percent-decoded before it is evaluated, so %7B and %7D stand for { and }.",
+  "status": "normative",
+  "oas": "3.1.1",
+  "citations": [
+    {
+      "section": "Relative References in API Description URIs",
+      "quote": "If the representation of the referenced document is JSON or YAML, then the fragment identifier SHOULD be interpreted as a JSON-Pointer as per RFC6901."
+    },
+    {
+      "section": "Link Object",
+      "quote": "it is necessary to URL-encode { and } as %7B and %7D, respectively, when using JSON Pointer as URI fragments."
+    }
+  ],
+  "rationale": "Found in the corpus study: prance failed to resolve 9 of the 367 sampled descriptions, and every one of the failing references percent-encodes { and } in its pointer.",
+  "expect": {
+    "probes": [
+      {
+        "at": "/paths/~1pets~1{petId}/patch/requestBody/content/application~1json/schema",
+        "accept": [
+          {
+            "name": "Rex"
+          }
+        ],
+        "reject": [
+          {}
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+openapi: 3.1.1
+info:
+  title: Pets
+  version: '1'
+paths:
+  /pets/{petId}:
+    put:
+      parameters:
+        - name: petId
+          in: path
+          required: true
+          schema:
+            type: string
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [name]
+      responses:
+        '204':
+          description: Updated
+    patch:
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/paths/~1pets~1%7BpetId%7D/put/requestBody/content/application~1json/schema'
+      responses:
+        '204':
+          description: Updated
