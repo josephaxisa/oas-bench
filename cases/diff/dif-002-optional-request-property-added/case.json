@@ -1,0 +1,17 @@
+{
+  "id": "dif-002-optional-request-property-added",
+  "title": "An optional request property added is not breaking",
+  "rule": "Adding an optional request property keeps every old request valid.",
+  "status": "derived",
+  "oas": "3.1.1",
+  "citations": [
+    {
+      "section": "Schema Object",
+      "quote": "This object is a superset of the JSON Schema Specification Draft 2020-12."
+    }
+  ],
+  "rationale": "Requests the old description accepted must still be accepted; a request that is now rejected makes the change breaking. Every body valid before is still valid.",
+  "expect": {
+    "breaking": false
+  }
+}

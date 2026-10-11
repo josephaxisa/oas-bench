@@ -1,0 +1,17 @@
+{
+  "id": "dif-006-nullable-rewritten-as-a-type-array",
+  "title": "Upgrading nullable: true to a 3.1 type array is not breaking",
+  "rule": "Rewriting a 3.0 nullable: true property as type [T, \"null\"] in 3.1 accepts and allows the same values.",
+  "status": "derived",
+  "oas": "3.1.1",
+  "citations": [
+    {
+      "section": "Schema Object",
+      "quote": "This object is a superset of the JSON Schema Specification Draft 2020-12."
+    }
+  ],
+  "rationale": "Requests the old description accepted must still be accepted; a request that is now rejected makes the change breaking. Responses the new description allows must have been allowed before; a response a client could not receive before makes the change breaking. In 3.0.4 nullable: true with type string allows strings and null; in 3.1.1 type [string, \"null\"] allows the same.",
+  "expect": {
+    "breaking": false
+  }
+}

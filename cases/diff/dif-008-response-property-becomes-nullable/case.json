@@ -1,0 +1,17 @@
+{
+  "id": "dif-008-response-property-becomes-nullable",
+  "title": "A response property that may now be null is breaking",
+  "rule": "A response property that gains null as a value can send clients a value they could not receive before.",
+  "status": "derived",
+  "oas": "3.1.1",
+  "citations": [
+    {
+      "section": "Schema Object",
+      "quote": "This object is a superset of the JSON Schema Specification Draft 2020-12."
+    }
+  ],
+  "rationale": "Responses the new description allows must have been allowed before; a response a client could not receive before makes the change breaking. {\"name\": null} could not be sent before.",
+  "expect": {
+    "breaking": true
+  }
+}

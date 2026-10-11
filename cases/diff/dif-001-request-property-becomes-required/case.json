@@ -1,0 +1,17 @@
+{
+  "id": "dif-001-request-property-becomes-required",
+  "title": "A request property that becomes required is breaking",
+  "rule": "Making an optional request property required breaks clients that omit it.",
+  "status": "derived",
+  "oas": "3.1.1",
+  "citations": [
+    {
+      "section": "Schema Object",
+      "quote": "This object is a superset of the JSON Schema Specification Draft 2020-12."
+    }
+  ],
+  "rationale": "Requests the old description accepted must still be accepted; a request that is now rejected makes the change breaking. {} was a valid body and no longer is.",
+  "expect": {
+    "breaking": true
+  }
+}

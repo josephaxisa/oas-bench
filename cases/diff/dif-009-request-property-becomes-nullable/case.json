@@ -1,0 +1,17 @@
+{
+  "id": "dif-009-request-property-becomes-nullable",
+  "title": "A request property that may now be null is not breaking",
+  "rule": "A request property that gains null as a value keeps every old request valid.",
+  "status": "derived",
+  "oas": "3.1.1",
+  "citations": [
+    {
+      "section": "Schema Object",
+      "quote": "This object is a superset of the JSON Schema Specification Draft 2020-12."
+    }
+  ],
+  "rationale": "Requests the old description accepted must still be accepted; a request that is now rejected makes the change breaking. Every value accepted before is still accepted.",
+  "expect": {
+    "breaking": false
+  }
+}

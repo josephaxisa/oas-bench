@@ -1,0 +1,21 @@
+{
+  "id": "dif-005-inline-schema-moved-to-a-component",
+  "title": "Moving an inline schema into components is not breaking",
+  "rule": "Replacing an inline schema with a $ref to an identical component changes no request or response.",
+  "status": "derived",
+  "oas": "3.1.1",
+  "citations": [
+    {
+      "section": "Schema Object",
+      "quote": "This object is a superset of the JSON Schema Specification Draft 2020-12."
+    },
+    {
+      "section": "Reference Object",
+      "quote": "The $ref string value contains a URI RFC3986, which identifies the value being referenced."
+    }
+  ],
+  "rationale": "Requests the old description accepted must still be accepted; a request that is now rejected makes the change breaking. Responses the new description allows must have been allowed before; a response a client could not receive before makes the change breaking. The schemas are identical, so neither set changes.",
+  "expect": {
+    "breaking": false
+  }
+}
