@@ -28,7 +28,7 @@ strict = true
 files = ["src"]
 
 [[tool.mypy.overrides]]
-module = ["openapi_schema_validator", "prance", "prance.*"]
+module = ["openapi_schema_validator", "prance", "prance.*", "openapi_generator_cli"]
 ignore_missing_imports = true
 
 [tool.pytest.ini_options]
