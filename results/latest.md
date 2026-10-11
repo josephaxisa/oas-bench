@@ -1,0 +1,70 @@
+# OpenAPI conformance scorecard, 2026-10-11
+
+✅ pass · ❌ fail · ⚠️ tool error · N/A the tool does not do this kind of work.
+
+## Summary (passed / applicable)
+
+| Tool | Version | resolve | codegen | diff | All |
+| --- | --- | --- | --- | --- | --- |
+| @apidevtools/swagger-parser | `13.1.0` | 7 / 9 | N/A | N/A | **7 / 9** |
+| @readme/openapi-parser | `9.1.0` | 6 / 9 | N/A | N/A | **6 / 9** |
+| @redocly/openapi-core | `2.62.1` | 8 / 9 | N/A | N/A | **8 / 9** |
+| prance | `26.7.19.0` | 6 / 9 | N/A | N/A | **6 / 9** |
+| openapi-generator | `7.26.0` | 7 / 9 | 10 / 11 | N/A | **17 / 20** |
+| oasdiff | `1.33.0` | N/A | N/A | 9 / 10 | **9 / 10** |
+| openapi-changes | `0.2.12` | N/A | N/A | 6 / 10 | **6 / 10** |
+
+## Results
+
+| Case | @apidevtools/swagger-parser | @readme/openapi-parser | @redocly/openapi-core | prance | openapi-generator | oasdiff | openapi-changes |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `dif-001-request-property-becomes-required` | N/A | N/A | N/A | N/A | N/A | ✅ | ✅ |
+| `dif-002-optional-request-property-added` | N/A | N/A | N/A | N/A | N/A | ✅ | ✅ |
+| `dif-003-response-enum-value-added` | N/A | N/A | N/A | N/A | N/A | ✅ | ❌ |
+| `dif-004-request-enum-value-added` | N/A | N/A | N/A | N/A | N/A | ✅ | ✅ |
+| `dif-005-inline-schema-moved-to-a-component` | N/A | N/A | N/A | N/A | N/A | ✅ | ✅ |
+| `dif-006-nullable-rewritten-as-a-type-array` | N/A | N/A | N/A | N/A | N/A | ❌ | ❌ |
+| `dif-007-request-exclusive-minimum-raised` | N/A | N/A | N/A | N/A | N/A | ✅ | ✅ |
+| `dif-008-response-property-becomes-nullable` | N/A | N/A | N/A | N/A | N/A | ✅ | ✅ |
+| `dif-009-request-property-becomes-nullable` | N/A | N/A | N/A | N/A | N/A | ✅ | ❌ |
+| `dif-010-required-added-next-to-a-ref` | N/A | N/A | N/A | N/A | N/A | ✅ | ❌ |
+| `gen-001-type-array-with-null` | N/A | N/A | N/A | N/A | ✅ | N/A | N/A |
+| `gen-002-nullable-in-3-0` | N/A | N/A | N/A | N/A | ✅ | N/A | N/A |
+| `gen-003-const` | N/A | N/A | N/A | N/A | ✅ | N/A | N/A |
+| `gen-004-numeric-exclusive-minimum` | N/A | N/A | N/A | N/A | ✅ | N/A | N/A |
+| `gen-005-prefix-items` | N/A | N/A | N/A | N/A | ✅ | N/A | N/A |
+| `gen-006-ref-with-description` | N/A | N/A | N/A | N/A | ✅ | N/A | N/A |
+| `gen-007-null-in-enum` | N/A | N/A | N/A | N/A | ✅ | N/A | N/A |
+| `gen-008-multiple-types` | N/A | N/A | N/A | N/A | ✅ | N/A | N/A |
+| `gen-009-discriminator-mapping` | N/A | N/A | N/A | N/A | ✅ | N/A | N/A |
+| `gen-010-oneof-distinguished-by-const` | N/A | N/A | N/A | N/A | ❌ | N/A | N/A |
+| `gen-011-nullable-ref-with-anyof` | N/A | N/A | N/A | N/A | ✅ | N/A | N/A |
+| `res-001-relative-ref-to-another-file` | ✅ | ✅ | ✅ | ✅ | ✅ | N/A | N/A |
+| `res-002-relative-ref-uses-the-referring-file` | ✅ | ✅ | ✅ | ✅ | ✅ | N/A | N/A |
+| `res-003-id-sets-the-base-uri` | ✅ | ⚠️ | ❌ | ❌ | ❌ | N/A | N/A |
+| `res-004-ref-siblings-apply-in-3-1` | ❌ | ❌ | ✅ | ❌ | ❌ | N/A | N/A |
+| `res-005-ref-siblings-ignored-in-3-0` | ❌ | ❌ | ✅ | ✅ | ✅ | N/A | N/A |
+| `res-006-json-pointer-escapes` | ✅ | ✅ | ✅ | ✅ | ✅ | N/A | N/A |
+| `res-007-internal-ref-in-a-referenced-file` | ✅ | ✅ | ✅ | ✅ | ✅ | N/A | N/A |
+| `res-008-reference-cycle` | ✅ | ✅ | ✅ | ⚠️ | ✅ | N/A | N/A |
+| `res-009-path-item-ref` | ✅ | ✅ | ✅ | ✅ | ✅ | N/A | N/A |
+
+## Failure details
+
+- `dif-003-response-enum-value-added` · **openapi-changes**: reported not breaking, expected the opposite
+- `dif-006-nullable-rewritten-as-a-type-array` · **oasdiff**: reported breaking, expected the opposite
+- `dif-006-nullable-rewritten-as-a-type-array` · **openapi-changes**: reported breaking, expected the opposite
+- `dif-009-request-property-becomes-nullable` · **openapi-changes**: reported breaking, expected the opposite
+- `dif-010-required-added-next-to-a-ref` · **openapi-changes**: reported not breaking, expected the opposite
+- `gen-010-oneof-distinguished-by-const` · **openapi-generator**: Pet: cannot load {"kind":"cat","name":"Tom"}: ValueError: Multiple matches found when deserializing the JSON string into Pet with oneOf schemas: Cat, Dog. Details:; Pet: cannot load {"kind":"dog","name":"Rex"}: ValueError: Multiple matches found when deserializing the JSON string into Pet with oneOf schemas: Cat, Dog. Details:
+- `res-003-id-sets-the-base-uri` · **@readme/openapi-parser**: Error downloading https://example.com/schemas/tag: getaddrinfo EAI_AGAIN example.com
+- `res-003-id-sets-the-base-uri` · **@redocly/openapi-core**: /components/schemas/Pet: reference left unresolved: /components/schemas/tag
+- `res-003-id-sets-the-base-uri` · **prance**: /components/schemas/Pet: rejects {"tag":{"label":"good"}}, which it must accept; /components/schemas/Pet: accepts {"tag":{"colour":"red"}}, which it must reject
+- `res-003-id-sets-the-base-uri` · **openapi-generator**: /components/schemas/Pet: reference left unresolved: /components/schemas/tag
+- `res-004-ref-siblings-apply-in-3-1` · **@apidevtools/swagger-parser**: /components/schemas/Item: accepts {"name":"a"}, which it must reject
+- `res-004-ref-siblings-apply-in-3-1` · **@readme/openapi-parser**: /components/schemas/Item: accepts {"name":"a"}, which it must reject
+- `res-004-ref-siblings-apply-in-3-1` · **prance**: /components/schemas/Item: accepts {"id":1}, which it must reject
+- `res-004-ref-siblings-apply-in-3-1` · **openapi-generator**: /components/schemas/Item: accepts {"id":1}, which it must reject
+- `res-005-ref-siblings-ignored-in-3-0` · **@apidevtools/swagger-parser**: /components/schemas/Item: rejects {"id":1}, which it must accept; /components/schemas/Item: accepts {"name":"a"}, which it must reject
+- `res-005-ref-siblings-ignored-in-3-0` · **@readme/openapi-parser**: /components/schemas/Item: rejects {"id":1}, which it must accept; /components/schemas/Item: accepts {"name":"a"}, which it must reject
+- `res-008-reference-cycle` · **prance**: ResolutionError: Recursion reached limit of 1 trying to resolve "cases/resolve/res-008-reference-cycle/spec/openapi.yaml#/components/schemas/Node"!
