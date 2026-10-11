@@ -1,4 +1,4 @@
-"""Command-line interface: ``oas-conformance {list,validate,run}``."""
+"""Command-line interface: ``oas-conformance {list,validate,run,check-citations}``."""
 
 from __future__ import annotations
 
@@ -11,6 +11,7 @@ from collections.abc import Sequence
 from pathlib import Path
 
 from oas_conformance.cases import CaseError, iter_case_dirs, load_case, load_cases
+from oas_conformance.citations import missing_quotes
 from oas_conformance.runner import load_tools, run
 from oas_conformance.scorecard import Scorecard, render_markdown, render_text
 
@@ -28,6 +29,8 @@ def main(argv: Sequence[str] | None = None) -> int:
     run_parser.add_argument("--tools-dir", type=Path, default=Path(os.environ.get("OAC_TOOLS", ".tools")))
     run_parser.add_argument("--json", type=Path, help="write the scorecard as JSON")
     run_parser.add_argument("--markdown", type=Path, help="write the scorecard as Markdown")
+    citations = commands.add_parser("check-citations", help="check quotes against the specification")
+    citations.add_argument("--cache", type=Path, default=Path.home() / ".cache" / "oas-conformance")
     args = parser.parse_args(argv)
     cases_root = args.root / "cases"
 
@@ -38,6 +41,10 @@ def main(argv: Sequence[str] | None = None) -> int:
     except CaseError as exc:
         print(exc, file=sys.stderr)
         return 2
+    if args.command == "check-citations":
+        problems = list(missing_quotes(cases, args.cache))
+        print("\n".join(problems) or f"all quotes found in {len(cases)} cases")
+        return 1 if problems else 0
     if args.command == "list":
         for case in cases:
             print(f"{case.id:<56} {case.status:<9} {case.oas}  {case.title}")
