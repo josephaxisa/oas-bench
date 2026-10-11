@@ -67,9 +67,20 @@ _Loader.yaml_implicit_resolvers = {
 
 
 def load(path: str) -> Any:
-    """The document as JSON would hold it: YAML keys such as 200 or yes become strings."""
+    """The document as JSON would hold it: YAML keys such as 200 or yes become strings.
+
+    PyYAML follows YAML 1.1 and rejects some files JavaScript tools read, such as a tab inside a
+    block scalar; those are read again with ruamel.yaml (YAML 1.2).
+    """
     with open(path, "rb") as handle:
-        return json.loads(json.dumps(yaml.load(handle, Loader=_Loader)))
+        try:
+            document = yaml.load(handle, Loader=_Loader)
+        except yaml.YAMLError:
+            from ruamel.yaml import YAML
+
+            handle.seek(0)
+            document = YAML(typ="safe", pure=True).load(handle)
+    return json.loads(json.dumps(document, default=str))
 
 
 def escape(token: str) -> str:
