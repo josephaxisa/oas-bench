@@ -25,7 +25,7 @@ select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
 
 [tool.mypy]
 strict = true
-files = ["src"]
+files = ["src", "study"]
 
 [[tool.mypy.overrides]]
 module = ["openapi_schema_validator", "prance", "prance.*", "openapi_generator_cli"]
