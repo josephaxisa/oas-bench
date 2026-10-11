@@ -1,0 +1,8 @@
+{
+  "hits": 100030,
+  "dropped: test, example, vendored or build directory": 7966,
+  "dropped: owner of a measured tool or of spec examples": 240,
+  "dropped: duplicate (repository, path)": 6788,
+  "kept": 85036,
+  "repositories": 46275
+}

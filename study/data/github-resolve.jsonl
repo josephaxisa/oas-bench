@@ -1,0 +1,450 @@
+{"repo": "AlexxIT/go2rtc", "tool": "swagger-parser", "oas": "3.1.0", "examples": 38, "compared": 38, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "AlexxIT/go2rtc", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 38, "compared": 38, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "AlexxIT/go2rtc", "tool": "redocly", "oas": "3.1.0", "examples": 38, "compared": 38, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "AlexxIT/go2rtc", "tool": "prance", "oas": "3.1.0", "error": "ScannerError: while scanning a plain scalar"}
+{"repo": "AlexxIT/go2rtc", "tool": "openapi-generator", "oas": "3.1.0", "examples": 38, "compared": 38, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "AstrBotDevs/AstrBot", "tool": "swagger-parser", "oas": "3.1.0", "examples": 1, "compared": 1, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "AstrBotDevs/AstrBot", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 1, "compared": 1, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "AstrBotDevs/AstrBot", "tool": "redocly", "oas": "3.1.0", "examples": 1, "compared": 1, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "AstrBotDevs/AstrBot", "tool": "prance", "oas": "3.1.0", "examples": 1, "compared": 1, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "AstrBotDevs/AstrBot", "tool": "openapi-generator", "oas": "3.1.0", "examples": 1, "compared": 1, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "BasedHardware/omi", "tool": "swagger-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "BasedHardware/omi", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "BasedHardware/omi", "tool": "redocly", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "BasedHardware/omi", "tool": "prance", "oas": "3.1.0", "error": "ValidationError: (\"Duplicate parameter 'max_transcript_segments'\", <unset>, (), None, (), <unset>, <unset>, <unset>, (), None)"}
+{"repo": "BasedHardware/omi", "tool": "openapi-generator", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "Budibase/budibase", "tool": "swagger-parser", "oas": "3.1.0", "examples": 51, "compared": 51, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "Budibase/budibase", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 51, "compared": 51, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "Budibase/budibase", "tool": "redocly", "oas": "3.1.0", "examples": 51, "compared": 51, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "Budibase/budibase", "tool": "prance", "oas": "3.1.0", "examples": 51, "compared": 51, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "Budibase/budibase", "tool": "openapi-generator", "oas": "3.1.0", "examples": 51, "compared": 51, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "Comfy-Org/ComfyUI-Manager", "tool": "swagger-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "Comfy-Org/ComfyUI-Manager", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "Comfy-Org/ComfyUI-Manager", "tool": "redocly", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "Comfy-Org/ComfyUI-Manager", "tool": "prance", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "Comfy-Org/ComfyUI-Manager", "tool": "openapi-generator", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "CorrectRoadH/OpenTickly", "tool": "swagger-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "CorrectRoadH/OpenTickly", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "CorrectRoadH/OpenTickly", "tool": "redocly", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "CorrectRoadH/OpenTickly", "tool": "prance", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "CorrectRoadH/OpenTickly", "tool": "openapi-generator", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "Dictionarry-Hub/profilarr", "tool": "swagger-parser", "oas": "3.1.0", "examples": 68, "compared": 68, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "Dictionarry-Hub/profilarr", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 68, "compared": 68, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "Dictionarry-Hub/profilarr", "tool": "redocly", "oas": "3.1.0", "examples": 68, "compared": 68, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "Dictionarry-Hub/profilarr", "tool": "prance", "oas": "3.1.0", "examples": 68, "compared": 68, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "Dictionarry-Hub/profilarr", "tool": "openapi-generator", "oas": "3.1.0", "examples": 68, "compared": 68, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "HKUDS/CLI-Anything", "tool": "swagger-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "HKUDS/CLI-Anything", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "HKUDS/CLI-Anything", "tool": "redocly", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "HKUDS/CLI-Anything", "tool": "prance", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "HKUDS/CLI-Anything", "tool": "openapi-generator", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "MinBZK/nl-wallet", "tool": "swagger-parser", "oas": "3.1.1", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "MinBZK/nl-wallet", "tool": "readme-openapi-parser", "oas": "3.1.1", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "MinBZK/nl-wallet", "tool": "redocly", "oas": "3.1.1", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "MinBZK/nl-wallet", "tool": "prance", "oas": "3.1.1", "error": "ValidationError: (\"'int' is not valid under any of the given schemas\", 'anyOf', deque(['properties', 'status', 'type']), None, [<ValidationError: \"'int' is not one of ['array', 'boolean', 'integer', 'null', 'number', 'object', 'string']\">, <ValidationError: \"'int' is not of type 'array'\">], [{'$ref'"}
+{"repo": "MinBZK/nl-wallet", "tool": "openapi-generator", "oas": "3.1.1", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "Normation/rudder", "tool": "swagger-parser", "oas": "3.1.0", "error": "Error opening file <store>/Normation/rudder/7a69460526fae811151ff03e0cf69f90d5979a66/webapp/sources/api-doc/code_samples/curl/info/all.sh: ENOENT: no such file or directory, open '~/work/oac/study/github/"}
+{"repo": "Normation/rudder", "tool": "readme-openapi-parser", "oas": "3.1.0", "error": "Error opening file <store>/Normation/rudder/7a69460526fae811151ff03e0cf69f90d5979a66/webapp/sources/api-doc/code_samples/curl/info/all.sh: ENOENT: no such file or directory, open '~/work/oac/study/github/"}
+{"repo": "Normation/rudder", "tool": "redocly", "oas": "3.1.0", "examples": 200, "compared": 200, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "Normation/rudder", "tool": "prance", "oas": "3.1.0", "error": "ResolutionError: (2, 'No such file or directory', 'File not found: <store>/Normation/rudder/7a69460526fae811151ff03e0cf69f90d5979a66/webapp/sources/api-doc/code_samples/curl/securitytags/deleteOnNodes.sh')"}
+{"repo": "Normation/rudder", "tool": "openapi-generator", "oas": "3.1.0", "examples": 200, "compared": 200, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "OpenAgentsInc/openagents", "tool": "swagger-parser", "oas": "3.1.0", "error": "Missing $ref pointer \"#/$defs/id\". Token \"id\" does not exist."}
+{"repo": "OpenAgentsInc/openagents", "tool": "readme-openapi-parser", "oas": "3.1.0", "error": "Missing $ref pointer \"#/$defs/id\". Token \"id\" does not exist."}
+{"repo": "OpenAgentsInc/openagents", "tool": "redocly", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "OpenAgentsInc/openagents", "tool": "prance", "oas": "3.1.0", "error": "ResolutionError: Cannot resolve reference \"file://<store>/OpenAgentsInc/openagents/15a4ef7d99ec0ab70a8525a28272f9f092067669/docs/decision-models/schemas/classify-response-v1.json#/$defs/id\": 'Object at \"/$defs\" does not contain key: id'"}
+{"repo": "OpenAgentsInc/openagents", "tool": "openapi-generator", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "OpenLightingProject/open-fixture-library", "tool": "swagger-parser", "oas": "3.0.2", "examples": 5, "compared": 5, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "OpenLightingProject/open-fixture-library", "tool": "readme-openapi-parser", "oas": "3.0.2", "examples": 5, "compared": 5, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "OpenLightingProject/open-fixture-library", "tool": "redocly", "oas": "3.0.2", "examples": 5, "compared": 5, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "OpenLightingProject/open-fixture-library", "tool": "prance", "oas": "3.0.2", "error": "ValidationError: (\"{'content': {'application/json': {'schema': {'type': 'object', 'additionalProperties': {'type': 'object', 'properties': {'name': {'type': 'string'}, 'fixtureCount': {'type': 'integer'}, 'color': {'type': 'string'}}, 'required': ['name', 'fixtureCount', 'color'], 'additionalPropert"}
+{"repo": "OpenLightingProject/open-fixture-library", "tool": "openapi-generator", "oas": "3.0.2", "examples": 5, "compared": 5, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "OpenRailAssociation/osrd", "tool": "swagger-parser", "oas": "3.1.0", "examples": 2, "compared": 2, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "OpenRailAssociation/osrd", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 2, "compared": 2, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "OpenRailAssociation/osrd", "tool": "redocly", "oas": "3.1.0", "examples": 2, "compared": 2, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "OpenRailAssociation/osrd", "tool": "prance", "oas": "3.1.0", "examples": 2, "compared": 2, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "OpenRailAssociation/osrd", "tool": "openapi-generator", "oas": "3.1.0", "examples": 2, "compared": 1, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 1}
+{"repo": "Sage-Bionetworks/sage-monorepo", "tool": "swagger-parser", "oas": "3.0.3", "examples": 119, "compared": 119, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "Sage-Bionetworks/sage-monorepo", "tool": "readme-openapi-parser", "oas": "3.0.3", "examples": 119, "compared": 119, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "Sage-Bionetworks/sage-monorepo", "tool": "redocly", "oas": "3.0.3", "examples": 119, "compared": 119, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "Sage-Bionetworks/sage-monorepo", "tool": "prance", "oas": "3.0.3", "examples": 119, "compared": 119, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "Sage-Bionetworks/sage-monorepo", "tool": "openapi-generator", "oas": "3.0.3", "examples": 119, "compared": 64, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 55}
+{"repo": "The-AI-Alliance/semiont", "tool": "swagger-parser", "oas": "3.0.0", "examples": 2, "compared": 2, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "The-AI-Alliance/semiont", "tool": "readme-openapi-parser", "oas": "3.0.0", "examples": 2, "compared": 2, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "The-AI-Alliance/semiont", "tool": "redocly", "oas": "3.0.0", "examples": 2, "compared": 2, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "The-AI-Alliance/semiont", "tool": "prance", "oas": "3.0.0", "examples": 2, "compared": 2, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "The-AI-Alliance/semiont", "tool": "openapi-generator", "oas": "3.0.0", "examples": 2, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 2}
+{"repo": "The-Vibe-Company/quivr", "tool": "swagger-parser", "oas": "3.1.0", "examples": 1, "compared": 1, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "The-Vibe-Company/quivr", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 1, "compared": 1, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "The-Vibe-Company/quivr", "tool": "redocly", "oas": "3.1.0", "examples": 1, "compared": 1, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "The-Vibe-Company/quivr", "tool": "prance", "oas": "3.1.0", "examples": 1, "compared": 1, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "The-Vibe-Company/quivr", "tool": "openapi-generator", "oas": "3.1.0", "examples": 1, "compared": 1, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ToolJet/ToolJet", "tool": "swagger-parser", "oas": "3.1.0", "examples": 13, "compared": 13, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ToolJet/ToolJet", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 13, "compared": 13, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ToolJet/ToolJet", "tool": "redocly", "oas": "3.1.0", "examples": 13, "compared": 13, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ToolJet/ToolJet", "tool": "prance", "oas": "3.1.0", "examples": 13, "compared": 13, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ToolJet/ToolJet", "tool": "openapi-generator", "oas": "3.1.0", "examples": 13, "compared": 13, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "TriliumNext/Trilium", "tool": "swagger-parser", "oas": "3.1.0", "examples": 21, "compared": 21, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "TriliumNext/Trilium", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 21, "compared": 21, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "TriliumNext/Trilium", "tool": "redocly", "oas": "3.1.0", "examples": 21, "compared": 21, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "TriliumNext/Trilium", "tool": "prance", "oas": "3.1.0", "error": "ValidationError: (\"Path parameter 'chatNoteId' for 'post' operation in '/api/llm/chat/{chatNoteId}/messages' was not resolved\", <unset>, (), None, (), <unset>, <unset>, <unset>, (), None)"}
+{"repo": "TriliumNext/Trilium", "tool": "openapi-generator", "oas": "3.1.0", "examples": 21, "compared": 21, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "Universal-Commerce-Protocol/ucp", "tool": "swagger-parser", "oas": "3.1.0", "error": "Error downloading https://ucp.dev/schemas/common/types/context.json: getaddrinfo EAI_AGAIN ucp.dev"}
+{"repo": "Universal-Commerce-Protocol/ucp", "tool": "readme-openapi-parser", "oas": "3.1.0", "error": "Error downloading https://ucp.dev/schemas/common/types/context.json: getaddrinfo EAI_AGAIN ucp.dev"}
+{"repo": "Universal-Commerce-Protocol/ucp", "tool": "redocly", "oas": "3.1.0", "examples": 29, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 29}
+{"repo": "Universal-Commerce-Protocol/ucp", "tool": "prance", "oas": "3.1.0", "error": "ResolutionError: Recursion reached limit of 1 trying to resolve \"file://<store>/Universal-Commerce-Protocol/ucp/ad9950ba5c7bcd02af648f849bf7344052f76f57/source/schemas/common/types/constraint_expression.json\"!"}
+{"repo": "Universal-Commerce-Protocol/ucp", "tool": "openapi-generator", "oas": "3.1.0", "examples": 29, "compared": 29, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "Vigil-SOC/vigil", "tool": "swagger-parser", "oas": "3.1.0", "examples": 22, "compared": 22, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "Vigil-SOC/vigil", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 22, "compared": 22, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "Vigil-SOC/vigil", "tool": "redocly", "oas": "3.1.0", "examples": 22, "compared": 22, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "Vigil-SOC/vigil", "tool": "prance", "oas": "3.1.0", "examples": 22, "compared": 22, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "Vigil-SOC/vigil", "tool": "openapi-generator", "oas": "3.1.0", "examples": 22, "compared": 22, "rejects_valid": [11, 12, 17, 19, 20], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "abantos/behave-restful", "tool": "swagger-parser", "oas": "3.0.1", "examples": 3, "compared": 3, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "abantos/behave-restful", "tool": "readme-openapi-parser", "oas": "3.0.1", "examples": 3, "compared": 3, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "abantos/behave-restful", "tool": "redocly", "oas": "3.0.1", "examples": 3, "compared": 3, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "abantos/behave-restful", "tool": "prance", "oas": "3.0.1", "examples": 3, "compared": 3, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "abantos/behave-restful", "tool": "openapi-generator", "oas": "3.0.1", "examples": 3, "compared": 2, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 1}
+{"repo": "ahx/openapi_first", "tool": "swagger-parser", "oas": "3.1.0", "error": "Error opening file <store>/ahx/openapi_first/0c2fc6d65b8b99fccd30798778e4e80bf0884271/spec/data/splitted-train-travel-api/docs/getting-started.md: ENOENT: no such file or directory, open '~/work/oac/study"}
+{"repo": "ahx/openapi_first", "tool": "readme-openapi-parser", "oas": "3.1.0", "error": "Error opening file <store>/ahx/openapi_first/0c2fc6d65b8b99fccd30798778e4e80bf0884271/spec/data/splitted-train-travel-api/docs/getting-started.md: ENOENT: no such file or directory, open '~/work/oac/study"}
+{"repo": "ahx/openapi_first", "tool": "redocly", "oas": "3.1.0", "examples": 68, "compared": 68, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ahx/openapi_first", "tool": "prance", "oas": "3.1.0", "error": "ResolutionError: (2, 'No such file or directory', 'File not found: <store>/ahx/openapi_first/0c2fc6d65b8b99fccd30798778e4e80bf0884271/spec/data/splitted-train-travel-api/docs/getting-started.md')"}
+{"repo": "ahx/openapi_first", "tool": "openapi-generator", "oas": "3.1.0", "examples": 68, "compared": 52, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 16}
+{"repo": "ant-design/ant-design", "tool": "swagger-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ant-design/ant-design", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ant-design/ant-design", "tool": "redocly", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ant-design/ant-design", "tool": "prance", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ant-design/ant-design", "tool": "openapi-generator", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "apache/airflow", "tool": "swagger-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "apache/airflow", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "apache/airflow", "tool": "redocly", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "apache/airflow", "tool": "prance", "oas": "3.1.0", "error": "ResolutionError: Recursion reached limit of 1 trying to resolve \"file://<store>/apache/airflow/7749ecdb9779e233b971a46a7bc8a4ed9d59e6dc/airflow-core/src/airflow/api_fastapi/core_api/openapi/_private_ui.yaml#/components/schemas/NodeResponse\"!"}
+{"repo": "apache/airflow", "tool": "openapi-generator", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "apecloud/ApeRAG", "tool": "swagger-parser", "oas": "3.1.0", "examples": 200, "compared": 200, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "apecloud/ApeRAG", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 200, "compared": 200, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "apecloud/ApeRAG", "tool": "redocly", "oas": "3.1.0", "examples": 200, "compared": 200, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "apecloud/ApeRAG", "tool": "prance", "oas": "3.1.0", "error": "ValidationError: (\"'description' is a required property\", 'required', deque(['paths', '/marketplace/collections', 'get', 'responses', '401']), None, [], ['description'], {'type': 'object', 'properties': {'code': {'type': 'string', 'description': 'Error code', 'example': '400'}, 'message': {'type': '"}
+{"repo": "apecloud/ApeRAG", "tool": "openapi-generator", "oas": "3.1.0", "examples": 200, "compared": 200, "rejects_valid": [178, 180], "accepts_invalid": [116], "unevaluated": 0}
+{"repo": "arangodb/arangodb", "tool": "swagger-parser", "oas": "3.1.0", "examples": 10, "compared": 10, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "arangodb/arangodb", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 10, "compared": 10, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "arangodb/arangodb", "tool": "redocly", "oas": "3.1.0", "examples": 10, "compared": 10, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "arangodb/arangodb", "tool": "prance", "oas": "3.1.0", "examples": 10, "compared": 10, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "arangodb/arangodb", "tool": "openapi-generator", "oas": "3.1.0", "examples": 10, "compared": 10, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ards-project/ard-spec", "tool": "swagger-parser", "oas": "3.1.0", "examples": 10, "compared": 10, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ards-project/ard-spec", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 10, "compared": 10, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ards-project/ard-spec", "tool": "redocly", "oas": "3.1.0", "examples": 10, "compared": 10, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ards-project/ard-spec", "tool": "prance", "oas": "3.1.0", "examples": 10, "compared": 10, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ards-project/ard-spec", "tool": "openapi-generator", "oas": "3.1.0", "examples": 10, "compared": 8, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 2}
+{"repo": "argotorg/sourcify", "tool": "swagger-parser", "oas": "3.1.0", "examples": 118, "compared": 118, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "argotorg/sourcify", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 118, "compared": 118, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "argotorg/sourcify", "tool": "redocly", "oas": "3.1.0", "examples": 118, "compared": 118, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "argotorg/sourcify", "tool": "prance", "oas": "3.1.0", "examples": 118, "compared": 118, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "argotorg/sourcify", "tool": "openapi-generator", "oas": "3.1.0", "examples": 118, "compared": 42, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 76}
+{"repo": "backstage/backstage", "tool": "swagger-parser", "oas": "3.1.0", "examples": 10, "compared": 10, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "backstage/backstage", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 10, "compared": 10, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "backstage/backstage", "tool": "redocly", "oas": "3.1.0", "examples": 10, "compared": 10, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "backstage/backstage", "tool": "prance", "oas": "3.1.0", "examples": 10, "compared": 10, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "backstage/backstage", "tool": "openapi-generator", "oas": "3.1.0", "examples": 10, "compared": 10, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "beckn/protocol-specifications", "tool": "swagger-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "beckn/protocol-specifications", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "beckn/protocol-specifications", "tool": "redocly", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "beckn/protocol-specifications", "tool": "prance", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "beckn/protocol-specifications", "tool": "openapi-generator", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "blakeblackshear/frigate", "tool": "swagger-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "blakeblackshear/frigate", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "blakeblackshear/frigate", "tool": "redocly", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "blakeblackshear/frigate", "tool": "prance", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "blakeblackshear/frigate", "tool": "openapi-generator", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "caraml-dev/turing", "tool": "swagger-parser", "oas": "3.0.3", "examples": 5, "compared": 5, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "caraml-dev/turing", "tool": "readme-openapi-parser", "oas": "3.0.3", "examples": 5, "compared": 5, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "caraml-dev/turing", "tool": "redocly", "oas": "3.0.3", "examples": 5, "compared": 5, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "caraml-dev/turing", "tool": "prance", "oas": "3.0.3", "examples": 5, "compared": 5, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "caraml-dev/turing", "tool": "openapi-generator", "oas": "3.0.3", "examples": 5, "compared": 5, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "cloudfoundry/cloud_controller_ng", "tool": "swagger-parser", "oas": "3.1.0", "error": "Missing $ref pointer \"#/\". Token \"\" does not exist."}
+{"repo": "cloudfoundry/cloud_controller_ng", "tool": "readme-openapi-parser", "oas": "3.1.0", "error": "Missing $ref pointer \"#/\". Token \"\" does not exist."}
+{"repo": "cloudfoundry/cloud_controller_ng", "tool": "redocly", "oas": "3.1.0", "examples": 200, "compared": 200, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "cloudfoundry/cloud_controller_ng", "tool": "prance", "oas": "3.1.0", "error": "ResolutionError: Recursion reached limit of 1 trying to resolve \"file://<store>/cloudfoundry/cloud_controller_ng/55e7a64d865f645717cdefab5e3647f22068d078/docs/openapi/apis/cf/latest/components/schemas/IncludedResources.yaml\"!"}
+{"repo": "cloudfoundry/cloud_controller_ng", "tool": "openapi-generator", "oas": "3.1.0", "examples": 200, "compared": 92, "rejects_valid": [52, 55, 60, 65, 66, 71, 172, 173, 196], "accepts_invalid": [], "unevaluated": 108}
+{"repo": "corsairdev/corsair", "tool": "swagger-parser", "oas": "3.1.0", "examples": 1, "compared": 1, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "corsairdev/corsair", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 1, "compared": 1, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "corsairdev/corsair", "tool": "redocly", "oas": "3.1.0", "examples": 1, "compared": 1, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "corsairdev/corsair", "tool": "prance", "oas": "3.1.0", "examples": 1, "compared": 1, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "corsairdev/corsair", "tool": "openapi-generator", "oas": "3.1.0", "examples": 1, "compared": 1, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "cube-js/cube", "tool": "swagger-parser", "oas": "3.1.0", "examples": 11, "compared": 11, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "cube-js/cube", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 11, "compared": 11, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "cube-js/cube", "tool": "redocly", "oas": "3.1.0", "examples": 11, "compared": 11, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "cube-js/cube", "tool": "prance", "oas": "3.1.0", "examples": 11, "compared": 11, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "cube-js/cube", "tool": "openapi-generator", "oas": "3.1.0", "examples": 11, "compared": 11, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "d-kimuson/esa-mcp-server", "tool": "swagger-parser", "oas": "3.0.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "d-kimuson/esa-mcp-server", "tool": "readme-openapi-parser", "oas": "3.0.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "d-kimuson/esa-mcp-server", "tool": "redocly", "oas": "3.0.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "d-kimuson/esa-mcp-server", "tool": "prance", "oas": "3.0.0", "error": "ValidationError: (\"{'content': {'application/json': {'schema': {'type': 'object', 'description': 'Error response body. \u30e1\u30c3\u30bb\u30fc\u30b8\u30fb\u30a8\u30e9\u30fc\u304c\u306a\u3044\u30b1\u30fc\u30b9\u3082\u3042\u308b', 'properties': {'message': {'type': 'string'}, 'error': {'type': 'string'}}}}}} is not valid under any of the given schemas\", 'oneOf', deque(['paths', '/oauth/to"}
+{"repo": "d-kimuson/esa-mcp-server", "tool": "openapi-generator", "oas": "3.0.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "debugtheworldbot/keyStats", "tool": "swagger-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "debugtheworldbot/keyStats", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "debugtheworldbot/keyStats", "tool": "redocly", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "debugtheworldbot/keyStats", "tool": "prance", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "debugtheworldbot/keyStats", "tool": "openapi-generator", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "dgtlmoon/changedetection.io", "tool": "swagger-parser", "oas": "3.1.0", "examples": 23, "compared": 23, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "dgtlmoon/changedetection.io", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 23, "compared": 23, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "dgtlmoon/changedetection.io", "tool": "redocly", "oas": "3.1.0", "examples": 23, "compared": 23, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "dgtlmoon/changedetection.io", "tool": "prance", "oas": "3.1.0", "examples": 23, "compared": 23, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "dgtlmoon/changedetection.io", "tool": "openapi-generator", "oas": "3.1.0", "examples": 23, "compared": 23, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "diegosouzapw/OmniRoute", "tool": "swagger-parser", "oas": "3.1.0", "examples": 47, "compared": 47, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "diegosouzapw/OmniRoute", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 47, "compared": 47, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "diegosouzapw/OmniRoute", "tool": "redocly", "oas": "3.1.0", "examples": 47, "compared": 47, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "diegosouzapw/OmniRoute", "tool": "prance", "oas": "3.1.0", "examples": 47, "compared": 47, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "diegosouzapw/OmniRoute", "tool": "openapi-generator", "oas": "3.1.0", "examples": 47, "compared": 47, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "direktiv/direktiv", "tool": "swagger-parser", "oas": "3.1.1", "examples": 17, "compared": 17, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "direktiv/direktiv", "tool": "readme-openapi-parser", "oas": "3.1.1", "examples": 17, "compared": 17, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "direktiv/direktiv", "tool": "redocly", "oas": "3.1.1", "examples": 17, "compared": 17, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "direktiv/direktiv", "tool": "prance", "oas": "3.1.1", "error": "ValidationError: (\"Path parameter 'namespace' for 'post' operation in '/api/v2/namespaces/{namespace}/registries' was not resolved\", <unset>, (), None, (), <unset>, <unset>, <unset>, (), None)"}
+{"repo": "direktiv/direktiv", "tool": "openapi-generator", "oas": "3.1.1", "examples": 17, "compared": 17, "rejects_valid": [], "accepts_invalid": [16], "unevaluated": 0}
+{"repo": "dotnet/maui-labs", "tool": "swagger-parser", "oas": "3.1.0", "examples": 29, "compared": 13, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 16}
+{"repo": "dotnet/maui-labs", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 29, "compared": 13, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 16}
+{"repo": "dotnet/maui-labs", "tool": "redocly", "oas": "3.1.0", "examples": 29, "compared": 29, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "dotnet/maui-labs", "tool": "prance", "oas": "3.1.0", "error": "ResolutionError: Recursion reached limit of 1 trying to resolve \"file://<store>/dotnet/maui-labs/2ffc11b09be72aeed0ec9151d0418db19a865436/docs/DevFlow/spec/schemas/element-info.json\"!"}
+{"repo": "dotnet/maui-labs", "tool": "openapi-generator", "oas": "3.1.0", "examples": 29, "compared": 29, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "dremio/dremio-oss", "tool": "swagger-parser", "oas": "3.1.0", "examples": 1, "compared": 1, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "dremio/dremio-oss", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 1, "compared": 1, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "dremio/dremio-oss", "tool": "redocly", "oas": "3.1.0", "examples": 1, "compared": 1, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "dremio/dremio-oss", "tool": "prance", "oas": "3.1.0", "examples": 1, "compared": 1, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "dremio/dremio-oss", "tool": "openapi-generator", "oas": "3.1.0", "examples": 1, "compared": 1, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "durable-workflow/workflow", "tool": "swagger-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "durable-workflow/workflow", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "durable-workflow/workflow", "tool": "redocly", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "durable-workflow/workflow", "tool": "prance", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "durable-workflow/workflow", "tool": "openapi-generator", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "eugenp/tutorials", "tool": "swagger-parser", "oas": "3.1.0", "examples": 12, "compared": 12, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "eugenp/tutorials", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 12, "compared": 12, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "eugenp/tutorials", "tool": "redocly", "oas": "3.1.0", "examples": 12, "compared": 12, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "eugenp/tutorials", "tool": "prance", "oas": "3.1.0", "examples": 12, "compared": 12, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "eugenp/tutorials", "tool": "openapi-generator", "oas": "3.1.0", "examples": 12, "compared": 12, "rejects_valid": [], "accepts_invalid": [2, 3, 4, 5, 9, 10], "unevaluated": 0}
+{"repo": "evcc-io/evcc", "tool": "swagger-parser", "oas": "3.1.0", "examples": 54, "compared": 54, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "evcc-io/evcc", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 54, "compared": 54, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "evcc-io/evcc", "tool": "redocly", "oas": "3.1.0", "examples": 54, "compared": 54, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "evcc-io/evcc", "tool": "prance", "oas": "3.1.0", "examples": 54, "compared": 54, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "evcc-io/evcc", "tool": "openapi-generator", "oas": "3.1.0", "examples": 54, "compared": 54, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "formbricks/formbricks", "tool": "swagger-parser", "oas": "3.1.1", "examples": 171, "compared": 100, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 71}
+{"repo": "formbricks/formbricks", "tool": "readme-openapi-parser", "oas": "3.1.1", "examples": 171, "compared": 100, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 71}
+{"repo": "formbricks/formbricks", "tool": "redocly", "oas": "3.1.1", "examples": 171, "compared": 171, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "formbricks/formbricks", "tool": "prance", "oas": "3.1.1", "error": "ResolutionError: Recursion reached limit of 1 trying to resolve \"file://<store>/formbricks/formbricks/136b5e9ee68112f28a1aa2141b59c31db44119c5/docs/api-v3-reference/src/components/schemas/SegmentFilters.yml\"!"}
+{"repo": "formbricks/formbricks", "tool": "openapi-generator", "oas": "3.1.1", "examples": 171, "compared": 85, "rejects_valid": [11, 15, 35, 40, 96, 107], "accepts_invalid": [], "unevaluated": 86}
+{"repo": "fuma-nama/fumadocs", "tool": "swagger-parser", "oas": "3.1.1", "error": "Missing $ref pointer \"#/components/schemas/PaginatedResource\". Token \"components\" does not exist."}
+{"repo": "fuma-nama/fumadocs", "tool": "readme-openapi-parser", "oas": "3.1.1", "examples": 101, "compared": 101, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "fuma-nama/fumadocs", "tool": "redocly", "oas": "3.1.1", "examples": 101, "compared": 101, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "fuma-nama/fumadocs", "tool": "prance", "oas": "3.1.1", "error": "ResolutionError: Recursion reached limit of 1 trying to resolve \"file://<store>/fuma-nama/fumadocs/d6cfc48d62aa9ea413f0fc5033617c0c923681ec/apps/docs/scalar.yaml#/components/schemas/Satellite\"!"}
+{"repo": "fuma-nama/fumadocs", "tool": "openapi-generator", "oas": "3.1.1", "examples": 101, "compared": 101, "rejects_valid": [67, 68, 75], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "getsentry/sentry", "tool": "swagger-parser", "oas": "3.0.1", "examples": 17, "compared": 17, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "getsentry/sentry", "tool": "readme-openapi-parser", "oas": "3.0.1", "examples": 17, "compared": 17, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "getsentry/sentry", "tool": "redocly", "oas": "3.0.1", "examples": 17, "compared": 17, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "getsentry/sentry", "tool": "prance", "oas": "3.0.1", "examples": 17, "compared": 17, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "getsentry/sentry", "tool": "openapi-generator", "oas": "3.0.1", "examples": 17, "compared": 17, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "gnosticdev/highlevel-api-sdk", "tool": "swagger-parser", "oas": "3.0.0", "examples": 33, "compared": 33, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "gnosticdev/highlevel-api-sdk", "tool": "readme-openapi-parser", "oas": "3.0.0", "examples": 33, "compared": 33, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "gnosticdev/highlevel-api-sdk", "tool": "redocly", "oas": "3.0.0", "examples": 33, "compared": 33, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "gnosticdev/highlevel-api-sdk", "tool": "prance", "oas": "3.0.0", "error": "ValidationError: (\"{'scheme': 'bearer', 'bearerFormat': 'JWT', 'name': 'Authorization', 'in': 'header', 'description': 'Use the Access Token generated with user type as Location (OR) Personal Integration Token from Location.', 'type': 'http'} is not valid under any of the given schemas\", 'oneOf', de"}
+{"repo": "gnosticdev/highlevel-api-sdk", "tool": "openapi-generator", "oas": "3.0.0", "examples": 33, "compared": 33, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "hatchet-dev/hatchet", "tool": "swagger-parser", "oas": "3.1.0", "examples": 60, "compared": 10, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 50}
+{"repo": "hatchet-dev/hatchet", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 60, "compared": 10, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 50}
+{"repo": "hatchet-dev/hatchet", "tool": "redocly", "oas": "3.1.0", "examples": 60, "compared": 60, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "hatchet-dev/hatchet", "tool": "prance", "oas": "3.1.0", "error": "ResolutionError: Recursion reached limit of 1 trying to resolve \"file://<store>/hatchet-dev/hatchet/82fce9703e358c5158c2998c92e91880d45d2fd1/api-contracts/openapi/components/schemas/workflow.yaml#/Workflow\"!"}
+{"repo": "hatchet-dev/hatchet", "tool": "openapi-generator", "oas": "3.1.0", "examples": 60, "compared": 15, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 45}
+{"repo": "hey-api/hey-api", "tool": "swagger-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "hey-api/hey-api", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "hey-api/hey-api", "tool": "redocly", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "hey-api/hey-api", "tool": "prance", "oas": "3.1.0", "error": "ResolutionError: Recursion reached limit of 1 trying to resolve \"file://<store>/hey-api/hey-api/d6ba11fd9ae4f2b707454940121056fdb505235c/specs/3.1.x/full.yaml#/components/schemas/ModelWithCircularReference\"!"}
+{"repo": "hey-api/hey-api", "tool": "openapi-generator", "oas": "3.1.0", "error": "RuntimeError: [main] ERROR i.s.v.p.reference.ReferenceVisitor - Error resolving schema #/components/schemas/Generic.Schema.Duplicate.Issue`1[System.Boolean]"}
+{"repo": "ikaros-dev/ikaros", "tool": "swagger-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ikaros-dev/ikaros", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ikaros-dev/ikaros", "tool": "redocly", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ikaros-dev/ikaros", "tool": "prance", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ikaros-dev/ikaros", "tool": "openapi-generator", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "inclusionAI/Avernet", "tool": "swagger-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "inclusionAI/Avernet", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "inclusionAI/Avernet", "tool": "redocly", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "inclusionAI/Avernet", "tool": "prance", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "inclusionAI/Avernet", "tool": "openapi-generator", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "inferstep/ATLAS", "tool": "swagger-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "inferstep/ATLAS", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "inferstep/ATLAS", "tool": "redocly", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "inferstep/ATLAS", "tool": "prance", "oas": "3.1.0", "error": "ValidationError: (\"Unevaluated properties are not allowed ('cancelled', 'or timed out)' were unexpected)\", 'unevaluatedProperties', deque(['paths', '/v1/permission', 'post', 'responses', '404']), None, [], False, {'description': 'No matching pending request (already resolved', 'cancelled': None, 'or"}
+{"repo": "inferstep/ATLAS", "tool": "openapi-generator", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "input-output-hk/cardano-js-sdk", "tool": "swagger-parser", "oas": "3.0.0", "examples": 27, "compared": 27, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "input-output-hk/cardano-js-sdk", "tool": "readme-openapi-parser", "oas": "3.0.0", "examples": 27, "compared": 27, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "input-output-hk/cardano-js-sdk", "tool": "redocly", "oas": "3.0.0", "examples": 27, "compared": 27, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "input-output-hk/cardano-js-sdk", "tool": "prance", "oas": "3.0.0", "examples": 27, "compared": 27, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "input-output-hk/cardano-js-sdk", "tool": "openapi-generator", "oas": "3.0.0", "examples": 27, "compared": 27, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "jsdelivr/data.jsdelivr.com", "tool": "swagger-parser", "oas": "3.1.0", "examples": 76, "compared": 70, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 6}
+{"repo": "jsdelivr/data.jsdelivr.com", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 76, "compared": 70, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 6}
+{"repo": "jsdelivr/data.jsdelivr.com", "tool": "redocly", "oas": "3.1.0", "examples": 76, "compared": 76, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "jsdelivr/data.jsdelivr.com", "tool": "prance", "oas": "3.1.0", "error": "ResolutionError: Recursion reached limit of 1 trying to resolve \"file://<store>/jsdelivr/data.jsdelivr.com/d4d68e44a7fcc7d7450786aaab51616b1214ed2a/src/public/v1/components/schemas.yaml#/components/schemas/PackageVersionMetadataTreeFiles\"!"}
+{"repo": "jsdelivr/data.jsdelivr.com", "tool": "openapi-generator", "oas": "3.1.0", "examples": 76, "compared": 74, "rejects_valid": [8, 10, 11, 19, 21], "accepts_invalid": [], "unevaluated": 2}
+{"repo": "jsdelivr/globalping", "tool": "swagger-parser", "oas": "3.1.0", "examples": 21, "compared": 21, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "jsdelivr/globalping", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 21, "compared": 21, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "jsdelivr/globalping", "tool": "redocly", "oas": "3.1.0", "examples": 21, "compared": 21, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "jsdelivr/globalping", "tool": "prance", "oas": "3.1.0", "examples": 21, "compared": 21, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "jsdelivr/globalping", "tool": "openapi-generator", "oas": "3.1.0", "examples": 21, "compared": 21, "rejects_valid": [10, 11, 12, 13, 14, 15], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "koala73/worldmonitor", "tool": "swagger-parser", "oas": "3.1.0", "examples": 118, "compared": 118, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "koala73/worldmonitor", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 118, "compared": 118, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "koala73/worldmonitor", "tool": "redocly", "oas": "3.1.0", "examples": 118, "compared": 118, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "koala73/worldmonitor", "tool": "prance", "oas": "3.1.0", "examples": 118, "compared": 118, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "koala73/worldmonitor", "tool": "openapi-generator", "oas": "3.1.0", "examples": 118, "compared": 118, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ktorio/ktor", "tool": "swagger-parser", "oas": "3.1.1", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ktorio/ktor", "tool": "readme-openapi-parser", "oas": "3.1.1", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ktorio/ktor", "tool": "redocly", "oas": "3.1.1", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ktorio/ktor", "tool": "prance", "oas": "3.1.1", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ktorio/ktor", "tool": "openapi-generator", "oas": "3.1.1", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "kumahq/kuma", "tool": "swagger-parser", "oas": "3.1.0", "examples": 45, "compared": 45, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "kumahq/kuma", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 45, "compared": 45, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "kumahq/kuma", "tool": "redocly", "oas": "3.1.0", "examples": 45, "compared": 45, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "kumahq/kuma", "tool": "prance", "oas": "3.1.0", "examples": 45, "compared": 45, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "kumahq/kuma", "tool": "openapi-generator", "oas": "3.1.0", "examples": 45, "compared": 45, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "langflow-ai/langflow", "tool": "swagger-parser", "oas": "3.1.0", "error": "Missing $ref pointer \"#/components/schemas/WorkflowStreamEvent\". Token \"WorkflowStreamEvent\" does not exist."}
+{"repo": "langflow-ai/langflow", "tool": "readme-openapi-parser", "oas": "3.1.0", "error": "Missing $ref pointer \"#/components/schemas/WorkflowStreamEvent\". Token \"WorkflowStreamEvent\" does not exist."}
+{"repo": "langflow-ai/langflow", "tool": "redocly", "oas": "3.1.0", "examples": 3, "compared": 3, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "langflow-ai/langflow", "tool": "prance", "oas": "3.1.0", "error": "ResolutionError: Cannot resolve reference \"file://<store>/langflow-ai/langflow/504c02fc47e76087b82b0e7cbe4186e9cdd916d4/docs/openapi/langflow-workflows-openapi.json#/components/schemas/WorkflowStreamEvent\": 'Object at \"/components/schemas\" d"}
+{"repo": "langflow-ai/langflow", "tool": "openapi-generator", "oas": "3.1.0", "examples": 3, "compared": 3, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "lissy93/dashy", "tool": "swagger-parser", "oas": "3.1.0", "examples": 16, "compared": 16, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "lissy93/dashy", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 16, "compared": 16, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "lissy93/dashy", "tool": "redocly", "oas": "3.1.0", "examples": 16, "compared": 16, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "lissy93/dashy", "tool": "prance", "oas": "3.1.0", "error": "ScannerError: while scanning a plain scalar"}
+{"repo": "lissy93/dashy", "tool": "openapi-generator", "oas": "3.1.0", "examples": 16, "compared": 16, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "lyming99/autoplan", "tool": "swagger-parser", "oas": "3.1.0", "error": "Unable to resolve $ref pointer \"https://autoplan.local/schemas/snapshot.schema.json\""}
+{"repo": "lyming99/autoplan", "tool": "readme-openapi-parser", "oas": "3.1.0", "error": "Unable to resolve $ref pointer \"https://autoplan.local/schemas/snapshot.schema.json\""}
+{"repo": "lyming99/autoplan", "tool": "redocly", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "lyming99/autoplan", "tool": "prance", "oas": "3.1.0", "error": "ResolutionError: Recursion reached limit of 1 trying to resolve \"file://<store>/lyming99/autoplan/0d40ed8f233e5f620505362763b606cbf3b53e7e/backend/openapi/schemas/ws-envelope-v1.schema.json#/$defs/safe_value\"!"}
+{"repo": "lyming99/autoplan", "tool": "openapi-generator", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "mailcow/mailcow-dockerized", "tool": "swagger-parser", "oas": "3.1.0", "examples": 156, "compared": 156, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "mailcow/mailcow-dockerized", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 156, "compared": 156, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "mailcow/mailcow-dockerized", "tool": "redocly", "oas": "3.1.0", "examples": 156, "compared": 156, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "mailcow/mailcow-dockerized", "tool": "prance", "oas": "3.1.0", "examples": 156, "compared": 156, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "mailcow/mailcow-dockerized", "tool": "openapi-generator", "oas": "3.1.0", "examples": 156, "compared": 156, "rejects_valid": [], "accepts_invalid": [2, 4, 6, 8, 10, 12, 16, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43, 45, 46, 47, 48, 49, 52, 53, 54, 55, 56, 57, 58, 59, 60, 62, 63, 64, 65, 66, 67, 69, 70, 71, 72, 73, 74, 76, 77, 78, 79, 80, 82, 83, 85, 86, 87, 90, 93, 95, 98, 103, 140, 142, 148], "unevaluated": 0}
+{"repo": "manaflow-ai/cmux", "tool": "swagger-parser", "oas": "3.1.1", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "manaflow-ai/cmux", "tool": "readme-openapi-parser", "oas": "3.1.1", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "manaflow-ai/cmux", "tool": "redocly", "oas": "3.1.1", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "manaflow-ai/cmux", "tool": "prance", "oas": "3.1.1", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "manaflow-ai/cmux", "tool": "openapi-generator", "oas": "3.1.1", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "marimo-team/marimo", "tool": "swagger-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "marimo-team/marimo", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "marimo-team/marimo", "tool": "redocly", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "marimo-team/marimo", "tool": "prance", "oas": "3.1.0", "error": "ResolutionError: Recursion reached limit of 1 trying to resolve \"file://<store>/marimo-team/marimo/baddf23e92360b245f3c195f65ab6eeefe088383/frontend/plugins.openapi.yaml#/components/schemas/marimo-table.search.input.def.schema0\"!"}
+{"repo": "marimo-team/marimo", "tool": "openapi-generator", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "mastra-ai/mastra", "tool": "swagger-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "mastra-ai/mastra", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "mastra-ai/mastra", "tool": "redocly", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "mastra-ai/mastra", "tool": "prance", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "mastra-ai/mastra", "tool": "openapi-generator", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "matrix-org/matrix-spec", "tool": "swagger-parser", "oas": "3.1.0", "error": "Error parsing <store>/matrix-org/matrix-spec/a484823f68d29671a968410d8ad98bb00c554af7/data/api/client-server/key_backup.yaml: deficient indentation (142:19)"}
+{"repo": "matrix-org/matrix-spec", "tool": "readme-openapi-parser", "oas": "3.1.0", "error": "Error parsing <store>/matrix-org/matrix-spec/a484823f68d29671a968410d8ad98bb00c554af7/data/api/client-server/key_backup.yaml: deficient indentation (142:19)"}
+{"repo": "matrix-org/matrix-spec", "tool": "redocly", "oas": "3.1.0", "error": "deficient indentation in \"<store>/matrix-org/matrix-spec/a484823f68d29671a968410d8ad98bb00c554af7/data/api/client-server/key_backup.yaml\" (142:19)"}
+{"repo": "matrix-org/matrix-spec", "tool": "prance", "oas": "3.1.0", "examples": 68, "compared": 68, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "matrix-org/matrix-spec", "tool": "openapi-generator", "oas": "3.1.0", "examples": 68, "compared": 68, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "mcowger/plexus", "tool": "swagger-parser", "oas": "3.1.0", "examples": 102, "compared": 102, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "mcowger/plexus", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 102, "compared": 102, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "mcowger/plexus", "tool": "redocly", "oas": "3.1.0", "examples": 102, "compared": 102, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "mcowger/plexus", "tool": "prance", "oas": "3.1.0", "examples": 102, "compared": 102, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "mcowger/plexus", "tool": "openapi-generator", "oas": "3.1.0", "examples": 102, "compared": 83, "rejects_valid": [35, 37, 39], "accepts_invalid": [], "unevaluated": 19}
+{"repo": "microsoft/semantic-kernel", "tool": "swagger-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "microsoft/semantic-kernel", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "microsoft/semantic-kernel", "tool": "redocly", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "microsoft/semantic-kernel", "tool": "prance", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "microsoft/semantic-kernel", "tool": "openapi-generator", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "modular/modular", "tool": "swagger-parser", "oas": "3.1.0", "error": "Error parsing <store>/modular/modular/135c332fec9b326cab8e2f3951a0b2f31d017a5d/max/python/max/serve/schemas/openai-docs.yaml: deficient indentation (706:23)"}
+{"repo": "modular/modular", "tool": "readme-openapi-parser", "oas": "3.1.0", "error": "Error parsing <store>/modular/modular/135c332fec9b326cab8e2f3951a0b2f31d017a5d/max/python/max/serve/schemas/openai-docs.yaml: deficient indentation (706:23)"}
+{"repo": "modular/modular", "tool": "redocly", "oas": "3.1.0", "error": "deficient indentation in \"<store>/modular/modular/135c332fec9b326cab8e2f3951a0b2f31d017a5d/max/python/max/serve/schemas/openai-docs.yaml\" (706:23)"}
+{"repo": "modular/modular", "tool": "prance", "oas": "3.1.0", "error": "ValidationError: (\"'version' is a required property\", 'required', deque(['info']), None, [], ['title', 'version'], {'title': 'MAX REST API reference', 'description': '\\nThe MAX REST API provides an OpenAI-compatible REST endpoint for deploying\\nLLMs and other GenAI models locally or in the cloud.\\n'"}
+{"repo": "modular/modular", "tool": "openapi-generator", "oas": "3.1.0", "examples": 26, "compared": 26, "rejects_valid": [7], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "mountain-loop/yaak", "tool": "swagger-parser", "oas": "3.1.0", "examples": 15, "compared": 15, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "mountain-loop/yaak", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 15, "compared": 15, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "mountain-loop/yaak", "tool": "redocly", "oas": "3.1.0", "examples": 15, "compared": 15, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "mountain-loop/yaak", "tool": "prance", "oas": "3.1.0", "examples": 15, "compared": 15, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "mountain-loop/yaak", "tool": "openapi-generator", "oas": "3.1.0", "examples": 15, "compared": 15, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "multica-ai/multica", "tool": "swagger-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "multica-ai/multica", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "multica-ai/multica", "tool": "redocly", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "multica-ai/multica", "tool": "prance", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "multica-ai/multica", "tool": "openapi-generator", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "netbirdio/netbird", "tool": "swagger-parser", "oas": "3.1.0", "examples": 81, "compared": 81, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "netbirdio/netbird", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 81, "compared": 81, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "netbirdio/netbird", "tool": "redocly", "oas": "3.1.0", "examples": 81, "compared": 81, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "netbirdio/netbird", "tool": "prance", "oas": "3.1.0", "examples": 81, "compared": 81, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "netbirdio/netbird", "tool": "openapi-generator", "oas": "3.1.0", "examples": 81, "compared": 81, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ollama/ollama", "tool": "swagger-parser", "oas": "3.1.0", "examples": 25, "compared": 25, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ollama/ollama", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 25, "compared": 25, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ollama/ollama", "tool": "redocly", "oas": "3.1.0", "examples": 25, "compared": 25, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ollama/ollama", "tool": "prance", "oas": "3.1.0", "examples": 25, "compared": 25, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ollama/ollama", "tool": "openapi-generator", "oas": "3.1.0", "examples": 25, "compared": 25, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "openfoodfacts/openfoodfacts-server", "tool": "swagger-parser", "oas": "3.1.0", "examples": 200, "compared": 26, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 174}
+{"repo": "openfoodfacts/openfoodfacts-server", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 200, "compared": 26, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 174}
+{"repo": "openfoodfacts/openfoodfacts-server", "tool": "redocly", "oas": "3.1.0", "examples": 200, "compared": 200, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "openfoodfacts/openfoodfacts-server", "tool": "prance", "oas": "3.1.0", "error": "ResolutionError: Recursion reached limit of 1 trying to resolve \"file://<store>/openfoodfacts/openfoodfacts-server/4d5cf55f2cf880e4be90345b18b8b92710702cdd/docs/api/ref/schemas/ingredient.yaml\"!"}
+{"repo": "openfoodfacts/openfoodfacts-server", "tool": "openapi-generator", "oas": "3.1.0", "examples": 200, "compared": 184, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 16}
+{"repo": "opensandbox-group/OpenSandbox", "tool": "swagger-parser", "oas": "3.1.0", "examples": 134, "compared": 134, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "opensandbox-group/OpenSandbox", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 134, "compared": 134, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "opensandbox-group/OpenSandbox", "tool": "redocly", "oas": "3.1.0", "examples": 134, "compared": 134, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "opensandbox-group/OpenSandbox", "tool": "prance", "oas": "3.1.0", "examples": 134, "compared": 134, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "opensandbox-group/OpenSandbox", "tool": "openapi-generator", "oas": "3.1.0", "examples": 134, "compared": 126, "rejects_valid": [88, 89], "accepts_invalid": [], "unevaluated": 8}
+{"repo": "realworld-apps/realworld", "tool": "swagger-parser", "oas": "3.1.0", "examples": 5, "compared": 5, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "realworld-apps/realworld", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 5, "compared": 5, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "realworld-apps/realworld", "tool": "redocly", "oas": "3.1.0", "examples": 5, "compared": 5, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "realworld-apps/realworld", "tool": "prance", "oas": "3.1.0", "examples": 5, "compared": 5, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "realworld-apps/realworld", "tool": "openapi-generator", "oas": "3.1.0", "examples": 5, "compared": 5, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ruvnet/ruflo", "tool": "swagger-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ruvnet/ruflo", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ruvnet/ruflo", "tool": "redocly", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "ruvnet/ruflo", "tool": "prance", "oas": "3.1.0", "error": "ScannerError: while scanning a plain scalar"}
+{"repo": "ruvnet/ruflo", "tool": "openapi-generator", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "sailpoint-oss/api-specs", "tool": "swagger-parser", "oas": "3.0.1", "examples": 120, "compared": 120, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "sailpoint-oss/api-specs", "tool": "readme-openapi-parser", "oas": "3.0.1", "examples": 120, "compared": 120, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "sailpoint-oss/api-specs", "tool": "redocly", "oas": "3.0.1", "examples": 120, "compared": 120, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "sailpoint-oss/api-specs", "tool": "prance", "oas": "3.0.1", "examples": 120, "compared": 120, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "sailpoint-oss/api-specs", "tool": "openapi-generator", "oas": "3.0.1", "examples": 120, "compared": 120, "rejects_valid": [3, 6, 10, 11, 17, 20, 117, 118], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "scalar/scalar", "tool": "swagger-parser", "oas": "3.1.1", "error": "Missing $ref pointer \"#/components/schemas/PaginatedResource\". Token \"components\" does not exist."}
+{"repo": "scalar/scalar", "tool": "readme-openapi-parser", "oas": "3.1.1", "examples": 101, "compared": 101, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "scalar/scalar", "tool": "redocly", "oas": "3.1.1", "examples": 101, "compared": 101, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "scalar/scalar", "tool": "prance", "oas": "3.1.1", "error": "ResolutionError: Recursion reached limit of 1 trying to resolve \"file://<store>/scalar/scalar/b5492bec583911c3c1c56ff451b14a268a4ab576/packages/galaxy/src/documents/3.1.yaml#/components/schemas/Satellite\"!"}
+{"repo": "scalar/scalar", "tool": "openapi-generator", "oas": "3.1.1", "examples": 101, "compared": 101, "rejects_valid": [67, 68, 75], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "sk2andy/candy-browser", "tool": "swagger-parser", "oas": "3.1.0", "error": "Error downloading https://candybrowser.dev/sync/protocol/schemas/bootstrap-v1.schema.json: getaddrinfo EAI_AGAIN candybrowser.dev"}
+{"repo": "sk2andy/candy-browser", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "sk2andy/candy-browser", "tool": "redocly", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "sk2andy/candy-browser", "tool": "prance", "oas": "3.1.0", "error": "KeyError: '$defs'"}
+{"repo": "sk2andy/candy-browser", "tool": "openapi-generator", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "stacks-network/stacks-core", "tool": "swagger-parser", "oas": "3.1.0", "examples": 89, "compared": 88, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 1}
+{"repo": "stacks-network/stacks-core", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 89, "compared": 88, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 1}
+{"repo": "stacks-network/stacks-core", "tool": "redocly", "oas": "3.1.0", "examples": 89, "compared": 89, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "stacks-network/stacks-core", "tool": "prance", "oas": "3.1.0", "error": "ResolutionError: Recursion reached limit of 1 trying to resolve \"file://<store>/stacks-network/stacks-core/c548a7fe33af3d09d54638c836e69541aa6383b3/docs/rpc/components/schemas/clarity-type.schema.yaml\"!"}
+{"repo": "stacks-network/stacks-core", "tool": "openapi-generator", "oas": "3.1.0", "examples": 89, "compared": 84, "rejects_valid": [25, 41, 54, 78, 82, 84, 87], "accepts_invalid": [], "unevaluated": 5}
+{"repo": "tabtin-ai/TabTin", "tool": "swagger-parser", "oas": "3.1.0", "examples": 2, "compared": 2, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "tabtin-ai/TabTin", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 2, "compared": 2, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "tabtin-ai/TabTin", "tool": "redocly", "oas": "3.1.0", "examples": 2, "compared": 2, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "tabtin-ai/TabTin", "tool": "prance", "oas": "3.1.0", "examples": 2, "compared": 2, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "tabtin-ai/TabTin", "tool": "openapi-generator", "oas": "3.1.0", "examples": 2, "compared": 2, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "thewca/worldcubeassociation.org", "tool": "swagger-parser", "oas": "3.1.0", "examples": 125, "compared": 123, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 2}
+{"repo": "thewca/worldcubeassociation.org", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 125, "compared": 123, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 2}
+{"repo": "thewca/worldcubeassociation.org", "tool": "redocly", "oas": "3.1.0", "examples": 125, "compared": 125, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "thewca/worldcubeassociation.org", "tool": "prance", "oas": "3.1.0", "error": "ResolutionError: Recursion reached limit of 1 trying to resolve \"file://<store>/thewca/worldcubeassociation.org/4fde279c7d27713165f6fb14fec1130a2478013e/next-frontend/openapi/schemas/wcif/WcifActivity.yaml\"!"}
+{"repo": "thewca/worldcubeassociation.org", "tool": "openapi-generator", "oas": "3.1.0", "examples": 125, "compared": 125, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "triggerdotdev/trigger.dev", "tool": "swagger-parser", "oas": "3.1.0", "examples": 172, "compared": 172, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "triggerdotdev/trigger.dev", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 172, "compared": 172, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "triggerdotdev/trigger.dev", "tool": "redocly", "oas": "3.1.0", "examples": 172, "compared": 172, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "triggerdotdev/trigger.dev", "tool": "prance", "oas": "3.1.0", "error": "ResolutionError: Recursion reached limit of 1 trying to resolve \"file://<store>/triggerdotdev/trigger.dev/93465d8549a735074d1ce7696bae3faebe577e8d/docs/v3-openapi.yaml#/components/schemas/SpanDetailedSummary\"!"}
+{"repo": "triggerdotdev/trigger.dev", "tool": "openapi-generator", "oas": "3.1.0", "examples": 172, "compared": 172, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "trustgraph-ai/trustgraph", "tool": "swagger-parser", "oas": "3.1.0", "examples": 200, "compared": 200, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "trustgraph-ai/trustgraph", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 200, "compared": 200, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "trustgraph-ai/trustgraph", "tool": "redocly", "oas": "3.1.0", "examples": 200, "compared": 200, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "trustgraph-ai/trustgraph", "tool": "prance", "oas": "3.1.0", "examples": 200, "compared": 200, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "trustgraph-ai/trustgraph", "tool": "openapi-generator", "oas": "3.1.0", "examples": 200, "compared": 200, "rejects_valid": [50], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "unkeyed/unkey", "tool": "swagger-parser", "oas": "3.1.0", "examples": 200, "compared": 200, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "unkeyed/unkey", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 200, "compared": 200, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "unkeyed/unkey", "tool": "redocly", "oas": "3.1.0", "examples": 200, "compared": 200, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "unkeyed/unkey", "tool": "prance", "oas": "3.1.0", "error": "ValidationError: (\"'description' is a required property\", 'required', deque(['paths', '/v2/liveness', 'get', 'responses', '412']), None, [], ['description'], {'content': {'application/json': {'schema': {'type': 'object', 'required': ['meta', 'error'], 'properties': {'meta': {'type': 'object', 'requi"}
+{"repo": "unkeyed/unkey", "tool": "openapi-generator", "oas": "3.1.0", "examples": 200, "compared": 200, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "vllm-project/semantic-router", "tool": "swagger-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "vllm-project/semantic-router", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "vllm-project/semantic-router", "tool": "redocly", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "vllm-project/semantic-router", "tool": "prance", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "vllm-project/semantic-router", "tool": "openapi-generator", "oas": "3.1.0", "examples": 0, "compared": 0, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "zama-ai/fhevm", "tool": "swagger-parser", "oas": "3.1.0", "examples": 156, "compared": 156, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "zama-ai/fhevm", "tool": "readme-openapi-parser", "oas": "3.1.0", "examples": 156, "compared": 156, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "zama-ai/fhevm", "tool": "redocly", "oas": "3.1.0", "examples": 156, "compared": 156, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "zama-ai/fhevm", "tool": "prance", "oas": "3.1.0", "examples": 156, "compared": 156, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}
+{"repo": "zama-ai/fhevm", "tool": "openapi-generator", "oas": "3.1.0", "examples": 156, "compared": 156, "rejects_valid": [], "accepts_invalid": [], "unevaluated": 0}

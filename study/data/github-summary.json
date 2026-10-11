@@ -1,0 +1,194 @@
+{
+  "attribution": {
+    "null written as nullable": 36,
+    "numeric exclusive bounds written as booleans": 6,
+    "oneOf emptied": 2,
+    "type: object added": 8,
+    "type: object dropped": 79,
+    "unexplained": 2
+  },
+  "candidate_outcomes": {
+    "another description chosen": 5722,
+    "broken external reference (does not parse)": 3,
+    "broken external reference (file not at the pinned commit)": 56,
+    "chosen": 2316,
+    "does not parse": 76,
+    "no operations": 165,
+    "not OpenAPI 3.0 or 3.1 ()": 1,
+    "not OpenAPI 3.0 or 3.1 (3.#.#)": 1,
+    "not OpenAPI 3.0 or 3.1 (3.2.0)": 23,
+    "not OpenAPI 3.0 or 3.1 (None)": 119,
+    "part of another description": 47,
+    "remote reference": 49
+  },
+  "candidates": {
+    "dropped: duplicate (repository, path)": 6788,
+    "dropped: owner of a measured tool or of spec examples": 240,
+    "dropped: test, example, vendored or build directory": 7966,
+    "hits": 100030,
+    "kept": 85036,
+    "repositories": 46275
+  },
+  "codegen": {
+    "error": 2,
+    "generated": 3,
+    "instance_failures": 0,
+    "instances_loaded": 8,
+    "skipped": 85
+  },
+  "constructs_descriptions_using": {
+    "3.0 const": 0,
+    "3.0 discriminator": 7,
+    "3.0 external_ref": 10,
+    "3.0 id": 0,
+    "3.0 nullable": 70,
+    "3.0 oneof": 35,
+    "3.0 prefix_items": 0,
+    "3.0 ref": 307,
+    "3.0 ref_with_constraint_siblings": 6,
+    "3.0 schemas": 399,
+    "3.0 type_array": 3,
+    "3.0 type_array_with_null": 3,
+    "3.0 unresolved_refs": 2,
+    "3.1 const": 484,
+    "3.1 discriminator": 179,
+    "3.1 external_ref": 125,
+    "3.1 id": 26,
+    "3.1 nullable": 384,
+    "3.1 oneof": 773,
+    "3.1 prefix_items": 28,
+    "3.1 ref": 1737,
+    "3.1 ref_with_constraint_siblings": 128,
+    "3.1 schemas": 1847,
+    "3.1 type_array": 596,
+    "3.1 type_array_with_null": 577,
+    "3.1 unresolved_refs": 62
+  },
+  "constructs_total": {
+    "3.0 const": 0,
+    "3.0 discriminator": 11,
+    "3.0 external_ref": 939,
+    "3.0 id": 0,
+    "3.0 nullable": 552,
+    "3.0 oneof": 72,
+    "3.0 prefix_items": 0,
+    "3.0 ref": 3859,
+    "3.0 ref_with_constraint_siblings": 42,
+    "3.0 schemas": 13718,
+    "3.0 type_array": 6,
+    "3.0 type_array_with_null": 6,
+    "3.0 unresolved_refs": 49,
+    "3.1 const": 7168,
+    "3.1 discriminator": 823,
+    "3.1 external_ref": 65598,
+    "3.1 id": 161,
+    "3.1 nullable": 10539,
+    "3.1 oneof": 6710,
+    "3.1 prefix_items": 116,
+    "3.1 ref": 295091,
+    "3.1 ref_with_constraint_siblings": 885,
+    "3.1 schemas": 606371,
+    "3.1 type_array": 23208,
+    "3.1 type_array_with_null": 22497,
+    "3.1 unresolved_refs": 960
+  },
+  "examples": {
+    "3.0 descriptions with examples": 181,
+    "3.0 invalid": 85,
+    "3.0 unevaluated": 5,
+    "3.0 valid": 1832,
+    "3.1 descriptions with examples": 1134,
+    "3.1 invalid": 2179,
+    "3.1 unevaluated": 62,
+    "3.1 valid": 44681
+  },
+  "metadata_fetched": {
+    "first": "2026-10-11T10:53:06+00:00",
+    "last": "2026-10-11T11:15:02+00:00",
+    "repositories": 46275
+  },
+  "pool_after_removing_copies": 2258,
+  "pool_by_kind": {
+    "3.0 multi-file": 10,
+    "3.0 single-file": 393,
+    "3.1 multi-file": 125,
+    "3.1 single-file": 1730
+  },
+  "pool_measure_errors": 0,
+  "pool_measured": 2258,
+  "repositories": {
+    "archived": 18,
+    "fewer than 10 stars": 43656,
+    "kept": 2428,
+    "not pushed since 2024-10-11": 170,
+    "repository not found": 3
+  },
+  "repositories_examined": 2428,
+  "repositories_with_a_description": 2316,
+  "resolve": {
+    "openapi-generator": {
+      "accepts_invalid": 72,
+      "compared": 3614,
+      "descriptions": 90,
+      "descriptions_with_disagreement": 17,
+      "errors": 1,
+      "rejects_valid": 61,
+      "unevaluated": 442
+    },
+    "prance": {
+      "accepts_invalid": 0,
+      "compared": 1876,
+      "descriptions": 90,
+      "descriptions_with_disagreement": 0,
+      "errors": 35,
+      "rejects_valid": 0,
+      "unevaluated": 0
+    },
+    "readme-openapi-parser": {
+      "accepts_invalid": 0,
+      "compared": 3142,
+      "descriptions": 90,
+      "descriptions_with_disagreement": 0,
+      "errors": 9,
+      "rejects_valid": 0,
+      "unevaluated": 320
+    },
+    "redocly": {
+      "accepts_invalid": 0,
+      "compared": 3933,
+      "descriptions": 90,
+      "descriptions_with_disagreement": 0,
+      "errors": 2,
+      "rejects_valid": 0,
+      "unevaluated": 29
+    },
+    "swagger-parser": {
+      "accepts_invalid": 0,
+      "compared": 2940,
+      "descriptions": 90,
+      "descriptions_with_disagreement": 0,
+      "errors": 12,
+      "rejects_valid": 0,
+      "unevaluated": 320
+    }
+  },
+  "sample": {
+    "3.0 multi-file": 10,
+    "3.1 multi-file": 40,
+    "3.1 single-file": 40
+  },
+  "sample_strata_available": {
+    "3.0 multi-file": 10,
+    "3.0 single-file (not sampled)": 393,
+    "3.1 multi-file": 125,
+    "3.1 single-file": 1730
+  },
+  "snapshot": {
+    "completed_ranges": 133,
+    "frozen_at": "2026-10-11T10:51:18+00:00",
+    "hit_rows": 100030,
+    "lines": 100163,
+    "sha256": "3bcbbffdaa317673a0a8c44de382bc3d1660d40702bece697aef502c7e942dd1",
+    "source": "oac-github-hits.jsonl (study.harvest, still running)"
+  }
+}
