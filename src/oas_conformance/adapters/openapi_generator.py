@@ -6,6 +6,7 @@ codegen: the ``python`` generator; each instance is loaded with the generated mo
 
 from __future__ import annotations
 
+import enum
 import importlib
 import json
 import re
@@ -82,7 +83,10 @@ def load(model: Any, name: str, instance: Any) -> str | None:
     if model is None:
         return f"no model named {name} was generated"
     try:
-        model.from_dict(instance)
+        if issubclass(model, enum.Enum):
+            model(instance)  # enum schemas become Enum classes, built from the value
+        else:
+            model.from_dict(instance)
     except Exception as exc:  # the generated code's own validation error is the finding
         first_line = (str(exc).strip().splitlines() or [""])[0]
         return f"{type(exc).__name__}: {first_line}"[:200]
