@@ -68,6 +68,36 @@
         "-m",
         "oas_conformance.adapters.openapi_generator"
       ]
+    },
+    {
+      "name": "oasdiff",
+      "label": "oasdiff",
+      "version": "1.33.0",
+      "kinds": [
+        "diff"
+      ],
+      "command": [
+        "{python}",
+        "-m",
+        "oas_conformance.adapters.diff_tools",
+        "oasdiff",
+        "{tools}/bin/oasdiff"
+      ]
+    },
+    {
+      "name": "openapi-changes",
+      "label": "openapi-changes",
+      "version": "0.2.12",
+      "kinds": [
+        "diff"
+      ],
+      "command": [
+        "{python}",
+        "-m",
+        "oas_conformance.adapters.diff_tools",
+        "openapi-changes",
+        "{tools}/bin/openapi-changes"
+      ]
     }
   ]
 }
