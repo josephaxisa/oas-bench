@@ -11,24 +11,17 @@ from __future__ import annotations
 import argparse
 import json
 import os
-import re
-import signal
+from collections import Counter
 from functools import partial
 from multiprocessing import Pool
 from pathlib import Path
 from typing import Any
 
-from referencing.exceptions import Unresolvable
-
 from oas_conformance.validation import DocumentValidator
+from study.check import accepts
 from study.document import constructs, examples, load
 
 MAX_BYTES = 8 * 1024 * 1024
-EXAMPLE_SECONDS = 1
-
-
-def _timeout(signum: int, frame: object) -> None:
-    raise TimeoutError
 
 
 def scan(root: Path, path: Path) -> dict[str, Any]:
@@ -64,23 +57,10 @@ def scan(root: Path, path: Path) -> dict[str, Any]:
 
 
 def _validate_examples(document: Any, oas: str) -> dict[str, int]:
-    # uncheckable: the reference validator cannot evaluate the schema, e.g. an ECMA-262 regex
-    # feature such as \p{L} that Python's re does not support, or a reference it cannot follow.
-    counts = {"valid": 0, "invalid": 0, "uncheckable": 0}
-    if not oas.startswith(("3.0", "3.1", "3.2")):
-        return counts
+    """Counts of examples the reference accepts, rejects, or cannot evaluate (see study.check)."""
     validator = DocumentValidator(document, oas)
-    # A pattern with catastrophic backtracking can stall re for minutes; each example gets a limit.
-    signal.signal(signal.SIGALRM, _timeout)
-    for target, instance in examples(document):
-        signal.alarm(EXAMPLE_SECONDS)
-        try:
-            counts["valid" if validator.accepts(target, instance) else "invalid"] += 1
-        except (Unresolvable, LookupError, RecursionError, re.error, TimeoutError):
-            counts["uncheckable"] += 1
-        finally:
-            signal.alarm(0)
-    return counts
+    verdicts = Counter(accepts(validator, target, instance) for target, instance in examples(document))
+    return {"valid": verdicts[True], "invalid": verdicts[False], "uncheckable": verdicts[None]}
 
 
 def main() -> None:
