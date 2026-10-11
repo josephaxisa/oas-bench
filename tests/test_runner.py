@@ -1,0 +1,65 @@
+from __future__ import annotations
+
+import json
+import sys
+from pathlib import Path
+
+from oas_conformance.cases import load_case
+from oas_conformance.judge import Outcome
+from oas_conformance.runner import Tool, invoke, load_tools, request, run
+from tests.conftest import MakeCase
+
+
+def tool(script: str, kinds: tuple[str, ...] = ("diff",)) -> Tool:
+    return Tool("t", "T", "1", frozenset(kinds), (sys.executable, "-c", script))
+
+
+def test_load_tools_fills_placeholders(tmp_path: Path) -> None:
+    entry = {
+        "name": "a",
+        "label": "A",
+        "version": "1",
+        "kinds": ["diff"],
+        "command": ["{python}", "{tools}/x"],
+    }
+    (tmp_path / "tools.json").write_text(json.dumps({"tools": [entry]}))
+
+    [loaded] = load_tools(tmp_path / "tools.json", tmp_path / "t")
+
+    assert loaded.command == (sys.executable, f"{(tmp_path / 't').resolve()}/x")
+    assert loaded.kinds == {"diff"}
+
+
+def test_request_lists_codegen_instances(make_case: MakeCase) -> None:
+    case = load_case(make_case("gen-001-example"))
+
+    body = request(case)
+
+    assert body["kind"] == "codegen"
+    assert body["probes"] == [{"model": "A", "instances": [{}]}]
+    assert Path(body["entry"]).is_absolute()
+
+
+def test_invoke_reads_the_last_json_line() -> None:
+    script = "import sys, json; json.load(sys.stdin); print('log'); print(json.dumps({'breaking': True}))"
+
+    assert invoke(tool(script), {"kind": "diff"}) == {"breaking": True}
+
+
+def test_invoke_reports_stderr_when_there_is_no_json() -> None:
+    assert invoke(tool("import sys; sys.exit('broken')"), {}) == {"error": "broken"}
+
+
+def test_invoke_times_out() -> None:
+    assert invoke(tool("import time; time.sleep(5)"), {}, timeout=0.2) == {"error": "timed out after 0.2 s"}
+
+
+def test_run_scores_unsupported_kinds_as_not_applicable(make_case: MakeCase) -> None:
+    diff = load_case(make_case("dif-001-example", expect={"breaking": True}))
+    resolve = load_case(make_case("res-001-example"))
+    adapter = tool("import json; print(json.dumps({'breaking': True}))")
+
+    verdicts = run([diff, resolve], [adapter], jobs=2)
+
+    assert verdicts[diff.id]["t"].outcome is Outcome.PASS
+    assert verdicts[resolve.id]["t"].outcome is Outcome.NOT_APPLICABLE
