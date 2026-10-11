@@ -1,7 +1,9 @@
 from __future__ import annotations
 
 from pathlib import Path
+from typing import Any
 
+from oasbench.pointer import resolve
 from study.document import constructs, examples, load
 
 DOCUMENT = {
@@ -92,8 +94,29 @@ def test_translate_matches_parameters_by_name_and_location() -> None:
         "paths": {"/a": {"get": {"parameters": [{"name": "y", "in": "query"}, {"name": "x", "in": "query"}]}}}
     }
 
+    def lookup(at: str) -> Any:
+        return resolve(original, at)
+
     assert (
-        translate(original, reordered, "/paths/~1a/get/parameters/0/schema")
+        translate(lookup, reordered, "/paths/~1a/get/parameters/0/schema")
         == "/paths/~1a/get/parameters/1/schema"
     )
-    assert translate(original, original, "/components/schemas/A") == "/components/schemas/A"
+    assert translate(lookup, original, "/components/schemas/A") == "/components/schemas/A"
+
+
+def test_translate_follows_internal_references_in_the_output() -> None:
+    from study.differential import translate
+
+    original = {"paths": {"/a": {"get": {"parameters": [{"name": "x", "in": "query"}]}}}}
+    bundled = {
+        "paths": {
+            "/a": {
+                "get": {"parameters": [{"name": "w", "in": "query"}, {"$ref": "#/components/parameters/X"}]}
+            }
+        },
+        "components": {"parameters": {"X": {"name": "x", "in": "query"}}},
+    }
+    assert (
+        translate(lambda at: resolve(original, at), bundled, "/paths/~1a/get/parameters/0/schema")
+        == "/paths/~1a/get/parameters/1/schema"
+    )

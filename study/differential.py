@@ -14,7 +14,7 @@ import argparse
 import json
 import os
 import time
-from collections.abc import Sequence
+from collections.abc import Callable, Sequence
 from multiprocessing import Pool, TimeoutError
 from pathlib import Path
 from typing import Any
@@ -43,11 +43,12 @@ def sample(rows: Sequence[dict[str, Any]]) -> list[dict[str, Any]]:
     return sorted((r for r in chosen if r["examples"]["valid"]), key=lambda r: r["id"])
 
 
-def translate(original: Any, resolved: Any, target: str) -> str:
+def translate(original: Callable[[str], Any], resolved: Any, target: str) -> str:
     """``target`` in the tool's output, where a parameter may sit at another index.
 
-    Parameters are identified by name and location, not position, and some tools reorder them or
-    move path-level parameters into each operation.
+    ``original`` returns the value at a pointer of the original description with references
+    followed. Parameters are identified by name and location, not position, and some tools reorder
+    them or move path-level parameters into each operation.
     """
     tokens = pointer.parse(target)
     if "parameters" not in tokens[:-1] or tokens[0] != "paths":
@@ -57,13 +58,11 @@ def translate(original: Any, resolved: Any, target: str) -> str:
     if not index.isdigit():
         return target
     try:
-        wanted = _parameter_key(
-            original, pointer.resolve(original, "/" + "/".join(map(escape, tokens[: at + 2])))
-        )
+        wanted = _parameter_key(original("/" + "/".join(map(escape, tokens[: at + 2]))))
         for candidate_list in (tokens[:at], tokens[:2]):  # the same object, then the path item
             listed = pointer.resolve(resolved, "/" + "/".join(map(escape, [*candidate_list, "parameters"])))
             for position, parameter in enumerate(listed):
-                if _parameter_key(resolved, parameter) == wanted:
+                if _parameter_key(internal(resolved, parameter)) == wanted:
                     rest = [*candidate_list, "parameters", str(position), *tokens[at + 2 :]]
                     return "/" + "/".join(map(escape, rest))
     except (LookupError, TypeError):
@@ -71,13 +70,14 @@ def translate(original: Any, resolved: Any, target: str) -> str:
     return target
 
 
-def _parameter_key(document: Any, parameter: Any) -> tuple[str, str] | None:
-    if (
-        isinstance(parameter, dict)
-        and isinstance(parameter.get("$ref"), str)
-        and parameter["$ref"].startswith("#")
-    ):
-        parameter = pointer.resolve(document, parameter["$ref"][1:])
+def internal(document: Any, node: Any) -> Any:
+    """``node``, or what its internal ``$ref`` points to."""
+    if isinstance(node, dict) and isinstance(node.get("$ref"), str) and node["$ref"].startswith("#"):
+        return pointer.resolve(document, node["$ref"][1:])
+    return node
+
+
+def _parameter_key(parameter: Any) -> tuple[str, str] | None:
     if not isinstance(parameter, dict):
         return None
     return str(parameter.get("name")), str(parameter.get("in"))
@@ -90,6 +90,10 @@ def compare(root: Path, tools: Sequence[Tool], row: dict[str, Any]) -> list[dict
     pairs = examples(document)
     reference = DocumentValidator(document, row["oas"])
     expected = [accepts(reference, target, instance) for target, instance in pairs]
+
+    def original(at: str) -> Any:
+        return internal(document, pointer.resolve(document, at))
+
     results = []
     for tool in tools:
         result: dict[str, Any] = {"id": row["id"], "tool": tool.name, "oas": row["oas"]}
@@ -104,7 +108,7 @@ def compare(root: Path, tools: Sequence[Tool], row: dict[str, Any]) -> list[dict
         for index, ((target, instance), want) in enumerate(zip(pairs, expected, strict=True)):
             if want is None:
                 continue
-            got = accepts(resolved, translate(document, output["document"], target), instance)
+            got = accepts(resolved, translate(original, output["document"], target), instance)
             if got is None:
                 unevaluated += 1
             elif got != want:
