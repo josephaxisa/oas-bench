@@ -1,0 +1,30 @@
+{
+  "id": "gen-011-nullable-ref-with-anyof",
+  "title": "A $ref made nullable with anyOf accepts null",
+  "rule": "A property whose schema is anyOf a $ref and type null accepts null and the referenced object.",
+  "status": "normative",
+  "oas": "3.1.1",
+  "citations": [
+    {
+      "section": "Schema Object",
+      "quote": "This object is a superset of the JSON Schema Specification Draft 2020-12."
+    }
+  ],
+  "expect": {
+    "probes": [
+      {
+        "model": "Owner",
+        "accept": [
+          {
+            "pet": null
+          },
+          {
+            "pet": {
+              "name": "Rex"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

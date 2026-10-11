@@ -1,0 +1,27 @@
+openapi: 3.1.1
+info:
+  title: Models
+  version: '1'
+paths: {}
+components:
+  schemas:
+    Pet:
+      oneOf:
+        - $ref: '#/components/schemas/Cat'
+        - $ref: '#/components/schemas/Dog'
+    Cat:
+      type: object
+      required: [kind, name]
+      properties:
+        kind:
+          const: cat
+        name:
+          type: string
+    Dog:
+      type: object
+      required: [kind, name]
+      properties:
+        kind:
+          const: dog
+        name:
+          type: string

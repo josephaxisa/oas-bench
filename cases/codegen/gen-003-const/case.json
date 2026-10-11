@@ -1,0 +1,25 @@
+{
+  "id": "gen-003-const",
+  "title": "A property with const accepts its constant",
+  "rule": "A property declared with const accepts exactly that value.",
+  "status": "normative",
+  "oas": "3.1.1",
+  "citations": [
+    {
+      "section": "Schema Object",
+      "quote": "This object is a superset of the JSON Schema Specification Draft 2020-12."
+    }
+  ],
+  "expect": {
+    "probes": [
+      {
+        "model": "Dog",
+        "accept": [
+          {
+            "kind": "dog"
+          }
+        ]
+      }
+    ]
+  }
+}

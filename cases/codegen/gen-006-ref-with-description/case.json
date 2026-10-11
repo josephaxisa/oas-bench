@@ -1,0 +1,29 @@
+{
+  "id": "gen-006-ref-with-description",
+  "title": "A 3.1 $ref with a sibling description keeps the referenced type",
+  "rule": "In OAS 3.1 a property with $ref and a sibling description has the referenced schema's type.",
+  "status": "normative",
+  "oas": "3.1.1",
+  "citations": [
+    {
+      "section": "Schema Object",
+      "quote": "This object is a superset of the JSON Schema Specification Draft 2020-12."
+    },
+    {
+      "section": "Reference Object",
+      "quote": "Note that this restriction on additional properties is a difference between Reference Objects and Schema Objects that contain a $ref keyword."
+    }
+  ],
+  "expect": {
+    "probes": [
+      {
+        "model": "Pet",
+        "accept": [
+          {
+            "name": "Rex"
+          }
+        ]
+      }
+    ]
+  }
+}

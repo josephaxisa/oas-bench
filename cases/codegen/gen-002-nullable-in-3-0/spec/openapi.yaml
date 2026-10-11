@@ -1,0 +1,16 @@
+openapi: 3.0.4
+info:
+  title: Models
+  version: '1'
+paths: {}
+components:
+  schemas:
+    Pet:
+      type: object
+      required: [name]
+      properties:
+        name:
+          type: string
+        nickname:
+          type: string
+      nullable: true

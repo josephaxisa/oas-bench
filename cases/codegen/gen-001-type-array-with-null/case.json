@@ -1,0 +1,30 @@
+{
+  "id": "gen-001-type-array-with-null",
+  "title": "A 3.1 property typed [string, \"null\"] accepts null",
+  "rule": "A property whose type array includes \"null\" accepts null as well as its other types.",
+  "status": "normative",
+  "oas": "3.1.1",
+  "citations": [
+    {
+      "section": "Schema Object",
+      "quote": "This object is a superset of the JSON Schema Specification Draft 2020-12."
+    }
+  ],
+  "expect": {
+    "probes": [
+      {
+        "model": "Pet",
+        "accept": [
+          {
+            "name": "Rex",
+            "nickname": null
+          },
+          {
+            "name": "Rex",
+            "nickname": "R"
+          }
+        ]
+      }
+    ]
+  }
+}

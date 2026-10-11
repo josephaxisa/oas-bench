@@ -1,0 +1,17 @@
+openapi: 3.1.1
+info:
+  title: Models
+  version: '1'
+paths: {}
+components:
+  schemas:
+    Point:
+      type: object
+      properties:
+        coordinates:
+          type: array
+          prefixItems:
+            - type: number
+            - type: number
+          minItems: 2
+          maxItems: 2

@@ -1,0 +1,34 @@
+{
+  "id": "gen-005-prefix-items",
+  "title": "prefixItems describes a tuple",
+  "rule": "An array with prefixItems accepts items matching each position's schema.",
+  "status": "normative",
+  "oas": "3.1.1",
+  "citations": [
+    {
+      "section": "Schema Object",
+      "quote": "This object is a superset of the JSON Schema Specification Draft 2020-12."
+    }
+  ],
+  "expect": {
+    "probes": [
+      {
+        "model": "Point",
+        "accept": [
+          {
+            "coordinates": [
+              1.5,
+              2
+            ]
+          },
+          {
+            "coordinates": [
+              0,
+              -3.25
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "gen-008-multiple-types",
+  "title": "A property typed [integer, string] accepts both",
+  "rule": "A property whose type array lists several types accepts a value of any of them.",
+  "status": "normative",
+  "oas": "3.1.1",
+  "citations": [
+    {
+      "section": "Schema Object",
+      "quote": "This object is a superset of the JSON Schema Specification Draft 2020-12."
+    }
+  ],
+  "expect": {
+    "probes": [
+      {
+        "model": "Item",
+        "accept": [
+          {
+            "id": 5
+          },
+          {
+            "id": "abc"
+          }
+        ]
+      }
+    ]
+  }
+}

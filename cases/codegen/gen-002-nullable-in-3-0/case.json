@@ -1,0 +1,30 @@
+{
+  "id": "gen-002-nullable-in-3-0",
+  "title": "A 3.0 property with nullable: true accepts null",
+  "rule": "In OAS 3.0, nullable: true next to a type allows null as well as values of that type.",
+  "status": "normative",
+  "oas": "3.0.4",
+  "citations": [
+    {
+      "section": "Schema Object",
+      "quote": "A true value indicates that both null values and values of the type specified by type are allowed."
+    }
+  ],
+  "expect": {
+    "probes": [
+      {
+        "model": "Pet",
+        "accept": [
+          {
+            "name": "Rex",
+            "nickname": null
+          },
+          {
+            "name": "Rex",
+            "nickname": "R"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "gen-009-discriminator-mapping",
+  "title": "A oneOf with a discriminator mapping loads each mapped payload",
+  "rule": "A oneOf with a discriminator and mapping loads payloads of each listed schema.",
+  "status": "normative",
+  "oas": "3.1.1",
+  "citations": [
+    {
+      "section": "Discriminator Object",
+      "quote": "The mapping entry maps a specific property value to either a different schema component name, or to a schema identified by a URI."
+    }
+  ],
+  "expect": {
+    "probes": [
+      {
+        "model": "Pet",
+        "accept": [
+          {
+            "petType": "cat",
+            "name": "Tom"
+          },
+          {
+            "petType": "dog",
+            "bark": true
+          }
+        ]
+      }
+    ]
+  }
+}

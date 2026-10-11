@@ -1,0 +1,13 @@
+openapi: 3.1.1
+info:
+  title: Models
+  version: '1'
+paths: {}
+components:
+  schemas:
+    Ticket:
+      type: object
+      properties:
+        state:
+          type: [string, 'null']
+          enum: [open, closed, null]

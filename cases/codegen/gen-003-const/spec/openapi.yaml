@@ -1,0 +1,13 @@
+openapi: 3.1.1
+info:
+  title: Models
+  version: '1'
+paths: {}
+components:
+  schemas:
+    Dog:
+      type: object
+      required: [kind]
+      properties:
+        kind:
+          const: dog
