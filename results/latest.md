@@ -6,11 +6,11 @@
 
 | Tool | Version | resolve | codegen | diff | All |
 | --- | --- | --- | --- | --- | --- |
-| @apidevtools/swagger-parser | `13.1.0` | 7 / 9 | N/A | N/A | **7 / 9** |
-| @readme/openapi-parser | `9.1.0` | 6 / 9 | N/A | N/A | **6 / 9** |
-| @redocly/openapi-core | `2.62.1` | 8 / 9 | N/A | N/A | **8 / 9** |
-| prance | `26.7.19.0` | 6 / 9 | N/A | N/A | **6 / 9** |
-| openapi-generator | `7.26.0` | 7 / 9 | 10 / 11 | N/A | **17 / 20** |
+| @apidevtools/swagger-parser | `13.1.0` | 10 / 12 | N/A | N/A | **10 / 12** |
+| @readme/openapi-parser | `9.1.0` | 9 / 12 | N/A | N/A | **9 / 12** |
+| @redocly/openapi-core | `2.62.1` | 11 / 12 | N/A | N/A | **11 / 12** |
+| prance | `26.7.19.0` | 8 / 12 | N/A | N/A | **8 / 12** |
+| openapi-generator | `7.26.0` | 8 / 12 | 10 / 12 | N/A | **18 / 24** |
 | oasdiff | `1.33.0` | N/A | N/A | 9 / 10 | **9 / 10** |
 | openapi-changes | `0.2.12` | N/A | N/A | 6 / 10 | **6 / 10** |
 
@@ -39,6 +39,7 @@
 | `gen-009-discriminator-mapping` | N/A | N/A | N/A | N/A | ✅ | N/A | N/A |
 | `gen-010-oneof-distinguished-by-const` | N/A | N/A | N/A | N/A | ❌ | N/A | N/A |
 | `gen-011-nullable-ref-with-anyof` | N/A | N/A | N/A | N/A | ✅ | N/A | N/A |
+| `gen-012-pattern-starting-with-slash` | N/A | N/A | N/A | N/A | ❌ | N/A | N/A |
 | `res-001-relative-ref-to-another-file` | ✅ | ✅ | ✅ | ✅ | ✅ | N/A | N/A |
 | `res-002-relative-ref-uses-the-referring-file` | ✅ | ✅ | ✅ | ✅ | ✅ | N/A | N/A |
 | `res-003-id-sets-the-base-uri` | ✅ | ⚠️ | ❌ | ❌ | ❌ | N/A | N/A |
@@ -48,6 +49,9 @@
 | `res-007-internal-ref-in-a-referenced-file` | ✅ | ✅ | ✅ | ✅ | ✅ | N/A | N/A |
 | `res-008-reference-cycle` | ✅ | ✅ | ✅ | ⚠️ | ✅ | N/A | N/A |
 | `res-009-path-item-ref` | ✅ | ✅ | ✅ | ✅ | ✅ | N/A | N/A |
+| `res-010-percent-encoded-pointer` | ✅ | ✅ | ✅ | ⚠️ | ✅ | N/A | N/A |
+| `res-011-object-type-kept` | ✅ | ✅ | ✅ | ✅ | ❌ | N/A | N/A |
+| `res-012-type-array-kept` | ✅ | ✅ | ✅ | ✅ | ❌ | N/A | N/A |
 
 ## Failure details
 
@@ -57,6 +61,7 @@
 - `dif-009-request-property-becomes-nullable` · **openapi-changes**: reported breaking, expected the opposite
 - `dif-010-required-added-next-to-a-ref` · **openapi-changes**: reported not breaking, expected the opposite
 - `gen-010-oneof-distinguished-by-const` · **openapi-generator**: Pet: cannot load {"kind":"cat","name":"Tom"}: ValueError: Multiple matches found when deserializing the JSON string into Pet with oneOf schemas: Cat, Dog. Details:; Pet: cannot load {"kind":"dog","name":"Rex"}: ValueError: Multiple matches found when deserializing the JSON string into Pet with oneOf schemas: Cat, Dog. Details:
+- `gen-012-pattern-starting-with-slash` · **openapi-generator**: Link: cannot load {"self":"/health_question_definition/21"}: ValidationError: 1 validation error for Link; Link: cannot load {"self":"/pub/health_question_definition/21"}: ValidationError: 1 validation error for Link
 - `res-003-id-sets-the-base-uri` · **@readme/openapi-parser**: Error downloading https://example.com/schemas/tag: getaddrinfo EAI_AGAIN example.com
 - `res-003-id-sets-the-base-uri` · **@redocly/openapi-core**: /components/schemas/Pet: reference left unresolved: /components/schemas/tag
 - `res-003-id-sets-the-base-uri` · **prance**: /components/schemas/Pet: rejects {"tag":{"label":"good"}}, which it must accept; /components/schemas/Pet: accepts {"tag":{"colour":"red"}}, which it must reject
@@ -68,3 +73,6 @@
 - `res-005-ref-siblings-ignored-in-3-0` · **@apidevtools/swagger-parser**: /components/schemas/Item: rejects {"id":1}, which it must accept; /components/schemas/Item: accepts {"name":"a"}, which it must reject
 - `res-005-ref-siblings-ignored-in-3-0` · **@readme/openapi-parser**: /components/schemas/Item: rejects {"id":1}, which it must accept; /components/schemas/Item: accepts {"name":"a"}, which it must reject
 - `res-008-reference-cycle` · **prance**: ResolutionError: Recursion reached limit of 1 trying to resolve "cases/resolve/res-008-reference-cycle/spec/openapi.yaml#/components/schemas/Node"!
+- `res-010-percent-encoded-pointer` · **prance**: ResolutionError: Cannot resolve reference "cases/resolve/res-010-percent-encoded-pointer/spec/openapi.yaml#/paths/~1pets~1%7BpetId%7D/put/requestBody/content/application~1json/schema": 'Object at "/paths" does not contai
+- `res-011-object-type-kept` · **openapi-generator**: /components/schemas/Pet: accepts "Rex", which it must reject; /components/schemas/Pet: accepts [1,2], which it must reject
+- `res-012-type-array-kept` · **openapi-generator**: /components/schemas/Domain/properties/gitBranch: rejects null, which it must accept

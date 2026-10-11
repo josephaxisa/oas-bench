@@ -123,7 +123,7 @@ def clients(codegen: list[dict[str, Any]]) -> str:
             [
                 "Descriptions with component examples",
                 "Client failed to generate or import",
-                "Examples loaded",
+                "Examples tried",
                 "Examples that failed to load",
                 "Descriptions with a failed load",
             ],

@@ -787,6 +787,44 @@
       }
     },
     {
+      "case": "gen-012-pattern-starting-with-slash",
+      "kind": "codegen",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "fail",
+          "reasons": [
+            "Link: cannot load {\"self\":\"/health_question_definition/21\"}: ValidationError: 1 validation error for Link",
+            "Link: cannot load {\"self\":\"/pub/health_question_definition/21\"}: ValidationError: 1 validation error for Link"
+          ]
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
       "case": "res-001-relative-ref-to-another-file",
       "kind": "resolve",
       "status": "normative",
@@ -1115,6 +1153,118 @@
         "openapi-generator": {
           "outcome": "pass",
           "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-010-percent-encoded-pointer",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "error",
+          "reasons": [
+            "ResolutionError: Cannot resolve reference \"cases/resolve/res-010-percent-encoded-pointer/spec/openapi.yaml#/paths/~1pets~1%7BpetId%7D/put/requestBody/content/application~1json/schema\": 'Object at \"/paths\" does not contai"
+          ]
+        },
+        "openapi-generator": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-011-object-type-kept",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "fail",
+          "reasons": [
+            "/components/schemas/Pet: accepts \"Rex\", which it must reject",
+            "/components/schemas/Pet: accepts [1,2], which it must reject"
+          ]
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-012-type-array-kept",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "fail",
+          "reasons": [
+            "/components/schemas/Domain/properties/gitBranch: rejects null, which it must accept"
+          ]
         },
         "oasdiff": {
           "outcome": "n/a",

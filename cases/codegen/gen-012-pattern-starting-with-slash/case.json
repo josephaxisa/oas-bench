@@ -10,7 +10,7 @@
       "quote": "This object is a superset of the JSON Schema Specification Draft 2020-12."
     }
   ],
-  "rationale": "Found in the corpus study: for twinehealth.com v7.78.1 the generated Python client checks the pattern /health_question_definition/[0-9]+ as re.match(r\"health_question_definition\"), reading the slashes as delimiters and [0-9]+ as flags, and rejects 12 of the description's valid examples. JSON Schema 2020-12 regular expressions are not implicitly anchored.",
+  "rationale": "Found in the corpus study: for twinehealth.com v7.78.1 the generated Python client checks the pattern /health_question_definition/[0-9]+ as re.match(r\"health_question_definition\"), reading the slashes as delimiters and [0-9]+ as flags, and rejects 11 of the description's valid examples. JSON Schema 2020-12 regular expressions are not implicitly anchored.",
   "expect": {
     "probes": [
       {
