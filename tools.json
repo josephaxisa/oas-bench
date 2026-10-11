@@ -1,0 +1,32 @@
+{
+  "tools": [
+    {
+      "name": "swagger-parser",
+      "label": "@apidevtools/swagger-parser",
+      "version": "13.1.0",
+      "kinds": ["resolve"],
+      "command": ["node", "{root}/adapters/js/resolve.mjs", "{tools}/node", "@apidevtools/swagger-parser"]
+    },
+    {
+      "name": "readme-openapi-parser",
+      "label": "@readme/openapi-parser",
+      "version": "9.1.0",
+      "kinds": ["resolve"],
+      "command": ["node", "{root}/adapters/js/resolve.mjs", "{tools}/node", "@readme/openapi-parser"]
+    },
+    {
+      "name": "redocly",
+      "label": "@redocly/openapi-core",
+      "version": "2.62.1",
+      "kinds": ["resolve"],
+      "command": ["node", "{root}/adapters/js/resolve.mjs", "{tools}/node", "@redocly/openapi-core"]
+    },
+    {
+      "name": "prance",
+      "label": "prance",
+      "version": "26.7.19.0",
+      "kinds": ["resolve"],
+      "command": ["{python}", "-m", "oas_conformance.adapters.prance_adapter"]
+    }
+  ]
+}
