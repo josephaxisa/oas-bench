@@ -26,3 +26,11 @@ def test_missing_values_raise(bad: str) -> None:
 def test_external_reference_is_not_followed() -> None:
     with pytest.raises(LookupError, match="cannot follow"):
         pointer.resolve({"a": {"$ref": "other.yaml#/x"}}, "/a/b")
+
+
+def test_locate_reports_where_a_pointer_lands() -> None:
+    assert (
+        pointer.locate(DOC, "/paths/~1a~1b/post/requestBody/content/x")
+        == "/components/requestBodies/R/content/x"
+    )
+    assert pointer.locate(DOC, "/components/t~0n/1") == "/components/t~0n/1"

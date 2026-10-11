@@ -43,8 +43,9 @@ class DocumentValidator:
     def accepts(self, target: str, instance: Any) -> bool:
         validator = self._validators.get(target)
         if validator is None:
-            pointer.resolve(self.document, target)
-            validator = self._class({"$ref": _entry(self.document, target)}, registry=self._registry)
+            # Start where the pointer lands: a tool may have moved an inline schema behind a $ref.
+            location = pointer.locate(self.document, target)
+            validator = self._class({"$ref": _entry(self.document, location)}, registry=self._registry)
             self._validators[target] = validator
         return bool(validator.is_valid(instance))
 

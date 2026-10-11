@@ -19,17 +19,28 @@ def resolve(document: Any, pointer: str) -> Any:
     A bundled document may keep, say, a Request Body Object as ``{"$ref": "#/components/..."}``;
     a pointer that walks through it continues at the referenced value.
     """
-    node, seen = document, 0
+    return _walk(document, pointer)[0]
+
+
+def locate(document: Any, pointer: str) -> str:
+    """Where ``pointer`` lands once internal ``$ref``s on the way are followed."""
+    return _walk(document, pointer)[1]
+
+
+def _walk(document: Any, pointer: str) -> tuple[Any, str]:
+    node, path, hops = document, "", 0
     for token in parse(pointer):
         while isinstance(node, dict) and token not in node and isinstance(node.get("$ref"), str):
             ref = node["$ref"]
-            if not ref.startswith("#") or seen > 64:
+            if not ref.startswith("#") or hops > 64:
                 raise LookupError(f"cannot follow {ref!r}")
-            node, seen = resolve(document, ref[1:]), seen + 1
+            node, path = _walk(document, ref[1:])
+            hops += 1
         if isinstance(node, dict) and token in node:
             node = node[token]
         elif isinstance(node, list) and token.isdigit() and int(token) < len(node):
             node = node[int(token)]
         else:
             raise LookupError(f"no {token!r} in the document")
-    return node
+        path += "/" + token.replace("~", "~0").replace("/", "~1")
+    return node, path
