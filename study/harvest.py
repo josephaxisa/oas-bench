@@ -32,12 +32,13 @@ MAX_SIZE = 384 * 1024
 # Code search allows 10 authenticated requests a minute.
 INTERVAL = 6.5
 
+# Rarest first: 3.1 is what the APIs.guru corpus lacks, so a harvest stopped early still has it.
 QUERIES = [
+    '"openapi: 3.1" paths extension:yml',
+    '"openapi: 3.1" paths extension:yaml',
+    "openapi paths filename:openapi extension:json",
     "openapi paths filename:openapi extension:yaml",
     "openapi paths filename:openapi extension:yml",
-    "openapi paths filename:openapi extension:json",
-    '"openapi: 3.1" paths extension:yaml',
-    '"openapi: 3.1" paths extension:yml',
 ]
 
 
