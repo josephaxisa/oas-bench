@@ -1,0 +1,29 @@
+{
+  "id": "gen-012-pattern-starting-with-slash",
+  "title": "A pattern that starts with a slash is a regular expression, not a /literal/",
+  "rule": "A pattern is an unanchored regular expression, even when it starts and contains slashes; a value matching it anywhere is valid.",
+  "status": "normative",
+  "oas": "3.1.1",
+  "citations": [
+    {
+      "section": "Schema Object",
+      "quote": "This object is a superset of the JSON Schema Specification Draft 2020-12."
+    }
+  ],
+  "rationale": "Found in the corpus study: for twinehealth.com v7.78.1 the generated Python client checks the pattern /health_question_definition/[0-9]+ as re.match(r\"health_question_definition\"), reading the slashes as delimiters and [0-9]+ as flags, and rejects 12 of the description's valid examples. JSON Schema 2020-12 regular expressions are not implicitly anchored.",
+  "expect": {
+    "probes": [
+      {
+        "model": "Link",
+        "accept": [
+          {
+            "self": "/health_question_definition/21"
+          },
+          {
+            "self": "/pub/health_question_definition/21"
+          }
+        ]
+      }
+    ]
+  }
+}

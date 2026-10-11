@@ -1,0 +1,28 @@
+{
+  "id": "res-012-type-array-kept",
+  "title": "A 3.1 type array with null is not rewritten as nullable",
+  "rule": "Resolving a 3.1 description keeps type: [string, \"null\"]; writing it as type: string with nullable: true drops null, since nullable has no meaning in 3.1.",
+  "status": "normative",
+  "oas": "3.1.1",
+  "citations": [
+    {
+      "section": "Schema Object",
+      "quote": "This object is a superset of the JSON Schema Specification Draft 2020-12."
+    }
+  ],
+  "rationale": "Found in the corpus study: openapi-generator's parsed output of vercel.com 0.0.1 rewrites type: [string, \"null\"] as type: string with nullable: true, and rejects the description's own null example.",
+  "expect": {
+    "probes": [
+      {
+        "at": "/components/schemas/Domain/properties/gitBranch",
+        "accept": [
+          null,
+          "main"
+        ],
+        "reject": [
+          5
+        ]
+      }
+    ]
+  }
+}

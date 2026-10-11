@@ -1,0 +1,13 @@
+openapi: 3.1.1
+info:
+  title: Models
+  version: '1'
+paths: {}
+components:
+  schemas:
+    Link:
+      type: object
+      properties:
+        self:
+          type: string
+          pattern: /health_question_definition/[0-9]+
