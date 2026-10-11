@@ -20,7 +20,8 @@ stores each as a single file, so references across files are out of scope here.
 2. **Examples against their own schemas** (all 3.x descriptions): authors attach examples to
    schemas, media types and parameters. Each example is validated against its schema in the
    original document by the suite's reference validator. Examples the reference rejects are
-   counted separately and not used in measures 3 and 4.
+   counted separately; measure 3 uses them only for the reverse direction (a tool's output that
+   accepts one has lost a constraint), and measure 4 does not use them.
 3. **Resolver agreement** (a sample, below): each resolver resolves the description; every valid
    example is validated against the schema at the same pointer in the tool's output. A
    disagreement is an example the reference accepts and the tool's output rejects, or the
