@@ -52,7 +52,7 @@
       "command": [
         "{python}",
         "-m",
-        "oas_conformance.adapters.prance_adapter"
+        "oasbench.adapters.prance_adapter"
       ]
     },
     {
@@ -66,7 +66,7 @@
       "command": [
         "{python}",
         "-m",
-        "oas_conformance.adapters.openapi_generator"
+        "oasbench.adapters.openapi_generator"
       ]
     },
     {
@@ -79,7 +79,7 @@
       "command": [
         "{python}",
         "-m",
-        "oas_conformance.adapters.diff_tools",
+        "oasbench.adapters.diff_tools",
         "oasdiff",
         "{tools}/bin/oasdiff"
       ]
@@ -94,7 +94,7 @@
       "command": [
         "{python}",
         "-m",
-        "oas_conformance.adapters.diff_tools",
+        "oasbench.adapters.diff_tools",
         "openapi-changes",
         "{tools}/bin/openapi-changes"
       ]

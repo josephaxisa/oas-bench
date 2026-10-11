@@ -9,7 +9,7 @@ old/, new/       diff cases: the two descriptions compared, each with an openapi
 ```
 
 Ids are `res-`, `gen-` or `dif-`, three digits and a kebab-case summary, and match the directory
-name. `oas-conformance validate` checks every case.
+name. `oasbench validate` checks every case.
 
 ## `case.json`
 
@@ -20,7 +20,7 @@ name. `oas-conformance validate` checks every case.
 | `rule` | yes | The rule under test, in one sentence. |
 | `status` | yes | `normative` when the quoted specification text settles the expectation; `derived` when it follows from a definition the specification leaves to tools, stated in `rationale`. |
 | `oas` | yes | The specification version quoted, and the version the documents declare: `3.0.4`, `3.1.1` or `3.2.0`. |
-| `citations` | yes | One or more `{"section", "quote"}`. `quote` is the specification text with Markdown links reduced to their text. `oas-conformance check-citations` checks every quote against the published Markdown of that version. |
+| `citations` | yes | One or more `{"section", "quote"}`. `quote` is the specification text with Markdown links reduced to their text. `oasbench check-citations` checks every quote against the published Markdown of that version. |
 | `rationale` | derived cases | How the expectation follows from the definition used. |
 | `expect` | yes | Depends on the kind, below. |
 

@@ -1,6 +1,6 @@
 import pytest
 
-from oas_conformance import pointer
+from oasbench import pointer
 
 DOC = {
     "paths": {"/a/b": {"post": {"requestBody": {"$ref": "#/components/requestBodies/R"}}}},

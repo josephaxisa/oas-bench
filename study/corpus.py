@@ -17,7 +17,7 @@ from multiprocessing import Pool
 from pathlib import Path
 from typing import Any
 
-from oas_conformance.validation import DocumentValidator
+from oasbench.validation import DocumentValidator
 from study.check import accepts
 from study.document import constructs, examples, load
 

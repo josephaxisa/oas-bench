@@ -1,5 +1,5 @@
 [project]
-name = "openapi-conformance"
+name = "oasbench"
 version = "0.1.0"
 description = "Conformance cases for tools that resolve, compare and generate code from OpenAPI descriptions."
 readme = "README.md"
@@ -10,14 +10,14 @@ dependencies = ["pyyaml>=6", "jsonschema>=4.18", "openapi-schema-validator>=0.6"
 study = ["ruamel.yaml>=0.18"]
 
 [project.scripts]
-oas-conformance = "oas_conformance.cli:main"
+oasbench = "oasbench.cli:main"
 
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/oas_conformance"]
+packages = ["src/oasbench"]
 
 [tool.ruff]
 line-length = 110

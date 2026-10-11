@@ -1,4 +1,4 @@
-# OpenAPI conformance scorecard, 2026-10-11
+# oasbench scorecard, 2026-10-11
 
 ✅ pass · ❌ fail · ⚠️ tool error · N/A the tool does not do this kind of work.
 

@@ -1,6 +1,6 @@
 """Diff adapters for breaking-change detectors shipped as binaries.
 
-    python -m oas_conformance.adapters.diff_tools {oasdiff | openapi-changes} <binary>
+    python -m oasbench.adapters.diff_tools {oasdiff | openapi-changes} <binary>
 
 oasdiff: breaking when ``oasdiff breaking`` reports a change at level ERR (3). WARN marks a
 change as potentially breaking and is not counted.
@@ -15,7 +15,7 @@ import sys
 from collections.abc import Callable
 from typing import Any
 
-from oas_conformance.adapters import serve
+from oasbench.adapters import serve
 
 
 def oasdiff(binary: str, old: str, new: str) -> bool:

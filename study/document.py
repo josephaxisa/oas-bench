@@ -9,7 +9,7 @@ from typing import Any
 
 import yaml
 
-from oas_conformance.pointer import resolve as resolve_pointer
+from oasbench.pointer import resolve as resolve_pointer
 
 # Keywords whose value is one schema, a list of schemas, or a map of names to schemas.
 _ONE = {

@@ -1,7 +1,7 @@
 from pathlib import Path
 
-from oas_conformance.cases import Case, Citation
-from oas_conformance.citations import missing_quotes, normalize
+from oasbench.cases import Case, Citation
+from oasbench.citations import missing_quotes, normalize
 
 
 def test_normalize_reduces_markdown_to_text() -> None:

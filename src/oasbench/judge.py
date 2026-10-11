@@ -10,8 +10,8 @@ from typing import Any
 
 from referencing.exceptions import Unresolvable
 
-from oas_conformance.cases import Case
-from oas_conformance.validation import DocumentValidator
+from oasbench.cases import Case
+from oasbench.validation import DocumentValidator
 
 
 class Outcome(str, Enum):

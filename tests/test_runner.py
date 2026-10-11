@@ -4,9 +4,9 @@ import json
 import sys
 from pathlib import Path
 
-from oas_conformance.cases import load_case
-from oas_conformance.judge import Outcome
-from oas_conformance.runner import Tool, invoke, load_tools, request, run
+from oasbench.cases import load_case
+from oasbench.judge import Outcome
+from oasbench.runner import Tool, invoke, load_tools, request, run
 from tests.conftest import MakeCase
 
 

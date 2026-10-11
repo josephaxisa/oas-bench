@@ -5,8 +5,8 @@ from typing import Any
 
 import pytest
 
-from oas_conformance.cases import Case, Citation, Probe
-from oas_conformance.judge import Outcome, judge
+from oasbench.cases import Case, Citation, Probe
+from oasbench.judge import Outcome, judge
 
 
 def case(kind: str, oas: str = "3.1.1", probes: tuple[Probe, ...] = (), breaking: bool | None = None) -> Case:

@@ -8,7 +8,7 @@ from typing import Any
 
 from referencing.exceptions import Unresolvable
 
-from oas_conformance.validation import DocumentValidator
+from oasbench.validation import DocumentValidator
 
 SECONDS = 1
 

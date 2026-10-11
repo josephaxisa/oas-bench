@@ -22,8 +22,8 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
-from oas_conformance.cases import Case
-from oas_conformance.judge import Outcome, Verdict, judge
+from oasbench.cases import Case
+from oasbench.judge import Outcome, Verdict, judge
 
 TIMEOUT_SECONDS = 300
 

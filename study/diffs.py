@@ -21,7 +21,7 @@ from itertools import pairwise
 from pathlib import Path
 from typing import Any
 
-from oas_conformance.runner import Tool, invoke, load_tools
+from oasbench.runner import Tool, invoke, load_tools
 
 _NUMERIC = re.compile(r"^v?(\d+(?:\.\d+)*)$")
 TOOL_SECONDS = 120

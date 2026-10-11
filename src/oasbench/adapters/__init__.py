@@ -1,4 +1,4 @@
-"""Adapters that run one tool on one request. See ``oas_conformance.runner`` for the protocol."""
+"""Adapters that run one tool on one request. See ``oasbench.runner`` for the protocol."""
 
 from __future__ import annotations
 

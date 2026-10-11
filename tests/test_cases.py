@@ -5,7 +5,7 @@ from pathlib import Path
 
 import pytest
 
-from oas_conformance.cases import Case, CaseError, load_case, load_cases
+from oasbench.cases import Case, CaseError, load_case, load_cases
 from tests.conftest import MakeCase
 
 

@@ -1,7 +1,7 @@
-# openapi-conformance
+# oasbench
 
-Conformance cases for tools that read OpenAPI descriptions: resolvers, code generators and
-breaking-change detectors.
+A test bench for tools that read OpenAPI descriptions: resolvers, code generators and
+breaking-change detectors. It measures whether they read a description correctly, not how fast.
 
 Most tools parse a single OpenAPI file correctly. What differs is what they make of the whole
 description: how `$ref` is resolved across files and base URIs, how a Schema Object with `$ref` and
@@ -46,7 +46,7 @@ tests. Every case quotes the specification text its expectation follows from. Se
 ```bash
 pip install -e .
 scripts/setup-tools.sh            # installs the pinned tools into $OAC_TOOLS (default .tools)
-oas-conformance validate          # check every case.json
-oas-conformance run               # run every tool on every case it supports
-oas-conformance run --tool oasdiff --only diff-00
+oasbench validate          # check every case.json
+oasbench run               # run every tool on every case it supports
+oasbench run --tool oasdiff --only diff-00
 ```

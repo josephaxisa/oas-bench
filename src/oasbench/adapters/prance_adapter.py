@@ -6,7 +6,7 @@ from typing import Any
 
 from prance import ResolvingParser
 
-from oas_conformance.adapters import serve
+from oasbench.adapters import serve
 
 
 def resolve(request: dict[str, Any]) -> dict[str, Any]:

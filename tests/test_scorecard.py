@@ -2,10 +2,10 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from oas_conformance.cases import Case, Citation
-from oas_conformance.judge import Outcome, Verdict
-from oas_conformance.runner import Tool
-from oas_conformance.scorecard import Scorecard, render_markdown, render_text
+from oasbench.cases import Case, Citation
+from oasbench.judge import Outcome, Verdict
+from oasbench.runner import Tool
+from oasbench.scorecard import Scorecard, render_markdown, render_text
 
 
 def scorecard() -> Scorecard:

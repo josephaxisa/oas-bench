@@ -12,7 +12,7 @@ import urllib.request
 from collections.abc import Iterable, Iterator
 from pathlib import Path
 
-from oas_conformance.cases import Case
+from oasbench.cases import Case
 
 SOURCE = "https://raw.githubusercontent.com/OAI/OpenAPI-Specification/main/versions/{version}.md"
 

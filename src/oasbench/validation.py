@@ -8,9 +8,9 @@ from openapi_schema_validator import OAS30Validator, OAS31Validator, OAS32Valida
 from referencing import Registry, Resource
 from referencing.jsonschema import DRAFT4, DRAFT202012
 
-from oas_conformance import pointer
+from oasbench import pointer
 
-ROOT = "urn:oas-conformance:document"
+ROOT = "urn:oasbench:document"
 _VALIDATORS = {
     "3.0": (OAS30Validator, DRAFT4),
     "3.1": (OAS31Validator, DRAFT202012),

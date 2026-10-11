@@ -1,4 +1,4 @@
-"""Command-line interface: ``oas-conformance {list,validate,run,check-citations}``."""
+"""Command-line interface: ``oasbench {list,validate,run,check-citations}``."""
 
 from __future__ import annotations
 
@@ -10,14 +10,14 @@ import sys
 from collections.abc import Sequence
 from pathlib import Path
 
-from oas_conformance.cases import CaseError, iter_case_dirs, load_case, load_cases
-from oas_conformance.citations import missing_quotes
-from oas_conformance.runner import load_tools, run
-from oas_conformance.scorecard import Scorecard, render_markdown, render_text
+from oasbench.cases import CaseError, iter_case_dirs, load_case, load_cases
+from oasbench.citations import missing_quotes
+from oasbench.runner import load_tools, run
+from oasbench.scorecard import Scorecard, render_markdown, render_text
 
 
 def main(argv: Sequence[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(prog="oas-conformance", description=__doc__)
+    parser = argparse.ArgumentParser(prog="oasbench", description=__doc__)
     parser.add_argument("--root", type=Path, default=Path("."), help="repository root (default: .)")
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("list", help="list the cases")
@@ -30,7 +30,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     run_parser.add_argument("--json", type=Path, help="write the scorecard as JSON")
     run_parser.add_argument("--markdown", type=Path, help="write the scorecard as Markdown")
     citations = commands.add_parser("check-citations", help="check quotes against the specification")
-    citations.add_argument("--cache", type=Path, default=Path.home() / ".cache" / "oas-conformance")
+    citations.add_argument("--cache", type=Path, default=Path.home() / ".cache" / "oasbench")
     args = parser.parse_args(argv)
     cases_root = args.root / "cases"
 

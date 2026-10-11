@@ -6,9 +6,9 @@ from collections.abc import Mapping, Sequence
 from dataclasses import dataclass
 from typing import Any
 
-from oas_conformance.cases import KINDS, Case
-from oas_conformance.judge import Outcome, Verdict
-from oas_conformance.runner import Tool
+from oasbench.cases import KINDS, Case
+from oasbench.judge import Outcome, Verdict
+from oasbench.runner import Tool
 
 SYMBOLS = {Outcome.PASS: "✅", Outcome.FAIL: "❌", Outcome.ERROR: "⚠️", Outcome.NOT_APPLICABLE: "N/A"}
 
@@ -54,7 +54,7 @@ def render_markdown(scorecard: Scorecard) -> str:
     tools = scorecard.tools
     kinds = [k for k in KINDS if any(c.kind == k for c in scorecard.cases)]
     lines = [
-        f"# OpenAPI conformance scorecard, {scorecard.date}",
+        f"# oasbench scorecard, {scorecard.date}",
         "",
         "✅ pass · ❌ fail · ⚠️ tool error · N/A the tool does not do this kind of work.",
         "",

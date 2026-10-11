@@ -19,8 +19,8 @@ from multiprocessing import Pool, TimeoutError
 from pathlib import Path
 from typing import Any
 
-from oas_conformance.runner import Tool, invoke, load_tools
-from oas_conformance.validation import DocumentValidator
+from oasbench.runner import Tool, invoke, load_tools
+from oasbench.validation import DocumentValidator
 from study.check import accepts
 from study.differential import sample
 from study.document import examples, load

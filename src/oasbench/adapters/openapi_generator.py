@@ -18,7 +18,7 @@ from typing import Any
 
 import openapi_generator_cli
 
-from oas_conformance.adapters import serve
+from oasbench.adapters import serve
 
 JAR = Path(openapi_generator_cli.__file__).with_name("openapi-generator.jar")
 PACKAGE = "oac_client"
