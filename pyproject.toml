@@ -31,7 +31,7 @@ strict = true
 files = ["src", "study"]
 
 [[tool.mypy.overrides]]
-module = ["openapi_schema_validator", "prance", "prance.*", "openapi_generator_cli", "ruamel.*"]
+module = ["jsonschema", "jsonschema.*", "openapi_schema_validator", "prance", "prance.*", "openapi_generator_cli", "ruamel.*"]
 ignore_missing_imports = true
 
 [tool.pytest.ini_options]
