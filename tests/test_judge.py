@@ -76,3 +76,11 @@ def test_diff_compares_the_verdict(reported: bool, outcome: Outcome) -> None:
 
 def test_tool_error_is_an_error() -> None:
     assert judge(case("diff", breaking=True), {"error": "boom"}).outcome is Outcome.ERROR
+
+
+def test_resolve_follows_references_to_identified_schemas() -> None:
+    pet = {"$id": "https://example.com/schemas/pet", "properties": {"tag": {"$ref": "tag"}}}
+    tag = {"$id": "https://example.com/schemas/tag", "required": ["label"]}
+    probes = (Probe(S, accept=({"tag": {"label": "a"}},), reject=({"tag": {}},)),)
+
+    assert judge(case("resolve", probes=probes), {"document": document(pet, T=tag)}).outcome is Outcome.PASS

@@ -54,8 +54,10 @@ def _check_resolve(case: Case, output: Mapping[str, Any]) -> Iterator[str]:
         # OAS 3.0 Reference Objects ignore sibling keys, as JSON Schema draft 4 does; the 3.0
         # validator of openapi-schema-validator applies them, so the judge drops them first.
         document = _without_ref_siblings(document)
-    registry: Registry[Any] = Registry().with_resource(
-        ROOT, Resource.from_contents(document, default_specification=specification)
+    resources = [(ROOT, document), *_identified_schemas(document)]
+    registry: Registry[Any] = Registry().with_resources(
+        (uri, Resource.from_contents(contents, default_specification=specification))
+        for uri, contents in resources
     )
     for probe in case.probes:
         try:
@@ -63,7 +65,7 @@ def _check_resolve(case: Case, output: Mapping[str, Any]) -> Iterator[str]:
         except LookupError as exc:
             yield f"{probe.target}: {exc}"
             continue
-        validator = validator_class({"$ref": f"{ROOT}#{probe.target}"}, registry=registry)
+        validator = validator_class({"$ref": _entry(document, probe.target)}, registry=registry)
         for instance, expected in [*((i, True) for i in probe.accept), *((i, False) for i in probe.reject)]:
             try:
                 valid = validator.is_valid(instance)
@@ -102,6 +104,37 @@ _CHECKS: dict[str, Callable[[Case, Mapping[str, Any]], Iterator[str]]] = {
     "codegen": _check_codegen,
     "diff": _check_diff,
 }
+
+
+def _entry(document: Any, target: str) -> str:
+    """A URI for the schema at ``target``, relative to the nearest enclosing absolute ``$id``.
+
+    Validation must start from that resource so relative references inside it use its base URI.
+    """
+    tokens = pointer.parse(target)
+    base, start, node = ROOT, 0, document
+    for depth, token in enumerate(tokens, 1):
+        try:
+            node = node[int(token)] if isinstance(node, list) else node[token]
+        except (KeyError, IndexError, TypeError, ValueError):
+            # The pointer passes through a $ref (bundled output); the registry follows it from the root.
+            return f"{ROOT}#{target}"
+        if isinstance(node, dict) and isinstance(node.get("$id"), str) and "://" in node["$id"]:
+            base, start = node["$id"].rstrip("#"), depth
+    rest = "".join("/" + t.replace("~", "~0").replace("/", "~1") for t in tokens[start:])
+    return f"{base}#{rest}"
+
+
+def _identified_schemas(node: Any) -> Iterator[tuple[str, Any]]:
+    """Schemas with an absolute ``$id``, so references to them resolve without a document base."""
+    if isinstance(node, dict):
+        if isinstance(node.get("$id"), str) and "://" in node["$id"]:
+            yield node["$id"].rstrip("#"), node
+        for value in node.values():
+            yield from _identified_schemas(value)
+    elif isinstance(node, list):
+        for item in node:
+            yield from _identified_schemas(item)
 
 
 def _without_ref_siblings(node: Any) -> Any:
