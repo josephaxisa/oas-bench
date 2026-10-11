@@ -8,11 +8,11 @@ from __future__ import annotations
 
 import importlib
 import json
+import re
 import subprocess
 import sys
 import tempfile
 from pathlib import Path
-from types import ModuleType
 from typing import Any
 
 import openapi_generator_cli
@@ -56,17 +56,29 @@ def codegen(request: dict[str, Any]) -> dict[str, Any]:
         )
         sys.path.insert(0, tmp)
         models = importlib.import_module(f"{PACKAGE}.models")
+        classes = {
+            _key(name): getattr(models, name)
+            for name in dir(models)
+            if isinstance(getattr(models, name), type)
+        }
         return {
             "results": [
-                [load(models, probe["model"], instance) for instance in probe["instances"]]
+                [
+                    load(classes.get(_key(probe["model"])), probe["model"], instance)
+                    for instance in probe["instances"]
+                ]
                 for probe in request["probes"]
             ]
         }
 
 
-def load(models: ModuleType, name: str, instance: Any) -> str | None:
-    """None if the generated model loads ``instance``, else why it did not."""
-    model = getattr(models, name, None)
+def _key(name: str) -> str:
+    """Schema names become class names (capital_balance -> CapitalBalance); compare them loosely."""
+    return re.sub(r"[^a-z0-9]", "", name.lower())
+
+
+def load(model: Any, name: str, instance: Any) -> str | None:
+    """None if the generated ``model`` loads ``instance``, else why it did not."""
     if model is None:
         return f"no model named {name} was generated"
     try:
