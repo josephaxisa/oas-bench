@@ -13,17 +13,21 @@ Status: private work in progress. No license yet.
 
 ## Results
 
-30 cases, scored on 2026-10-11 ([full scorecard](results/latest.md), [findings](FINDINGS.md)):
+34 cases, scored on 2026-10-11 ([full scorecard](results/latest.md), [findings](FINDINGS.md)):
 
 | Tool | Version | resolve | codegen | diff |
 | --- | --- | ---: | ---: | ---: |
-| @apidevtools/swagger-parser | 13.1.0 | 7 / 9 | | |
-| @readme/openapi-parser | 9.1.0 | 6 / 9 | | |
-| @redocly/openapi-core | 2.62.1 | 8 / 9 | | |
-| prance | 26.7.19.0 | 6 / 9 | | |
-| openapi-generator (Python) | 7.26.0 | 7 / 9 | 10 / 11 | |
+| @apidevtools/swagger-parser | 13.1.0 | 10 / 12 | | |
+| @readme/openapi-parser | 9.1.0 | 9 / 12 | | |
+| @redocly/openapi-core | 2.62.1 | 11 / 12 | | |
+| prance | 26.7.19.0 | 8 / 12 | | |
+| openapi-generator (Python) | 7.26.0 | 8 / 12 | 10 / 12 | |
 | oasdiff | 1.33.0 | | | 9 / 10 |
 | openapi-changes | 0.2.12 | | | 6 / 10 |
+
+A corpus study checks the same behaviors on 1,953 real descriptions from the APIs.guru
+directory ([protocol](study/README.md), [results](study/RESULTS.md)). Three of the cases came
+from it.
 
 ## Cases
 
