@@ -1275,6 +1275,123 @@
           "reasons": []
         }
       }
+    },
+    {
+      "case": "res-013-exclusive-bounds-kept",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "fail",
+          "reasons": [
+            "/components/schemas/Mass: rejects 0.5, which it must accept",
+            "/components/schemas/Mass: rejects 99.5, which it must accept"
+          ]
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-014-typeless-schema-in-another-file",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "fail",
+          "reasons": [
+            "/paths/~1variables/get/responses/200/content/application~1json/schema/items/properties/example: rejects \"John Doe\", which it must accept",
+            "/paths/~1variables/get/responses/200/content/application~1json/schema/items/properties/example: rejects 3, which it must accept",
+            "/paths/~1variables/get/responses/200/content/application~1json/schema/items/properties/example: rejects true, which it must accept",
+            "/paths/~1variables/get/responses/200/content/application~1json/schema/items/properties/example: rejects [\"a\"], which it must accept",
+            "/paths/~1variables/get/responses/200/content/application~1json/schema/items: rejects {\"name\":\"n\",\"example\":\"John Doe\"}, which it must accept"
+          ]
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-015-required-only-oneof-kept",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "fail",
+          "reasons": [
+            "/components/schemas/Command: rejects {\"command\":\"ls\"}, which it must accept",
+            "/components/schemas/Command: rejects {\"argv\":[\"ls\",\"-la\"]}, which it must accept"
+          ]
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
     }
   ]
 }

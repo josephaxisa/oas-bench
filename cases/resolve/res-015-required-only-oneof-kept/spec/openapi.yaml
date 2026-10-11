@@ -1,0 +1,20 @@
+openapi: 3.1.1
+info:
+  title: Commands
+  version: '1'
+paths: {}
+components:
+  schemas:
+    Command:
+      type: object
+      allOf:
+        - oneOf:
+            - required: [command]
+            - required: [argv]
+      properties:
+        command:
+          type: string
+        argv:
+          type: array
+          items:
+            type: string

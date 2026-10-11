@@ -1,0 +1,23 @@
+{
+  "id": "res-013-exclusive-bounds-kept",
+  "title": "3.1 numeric exclusive bounds are kept as numbers",
+  "rule": "Resolving a 3.1 description keeps exclusiveMinimum: 0 and exclusiveMaximum: 100 as numbers; the 3.0 form (minimum: 0, exclusiveMinimum: true) is not valid JSON Schema 2020-12.",
+  "status": "normative",
+  "oas": "3.1.1",
+  "citations": [
+    {
+      "section": "Schema Object",
+      "quote": "This object is a superset of the JSON Schema Specification Draft 2020-12."
+    }
+  ],
+  "rationale": "Found in the GitHub corpus: openapi-generator writes the Scalar Galaxy description's exclusiveMinimum: 0 as minimum: 0 with exclusiveMinimum: true. JSON Schema 2020-12 Validation: 'The value of \"exclusiveMinimum\" MUST be a number'.",
+  "expect": {
+    "probes": [
+      {
+        "at": "/components/schemas/Mass",
+        "accept": [0.5, 99.5],
+        "reject": [0, 100, -1]
+      }
+    ]
+  }
+}

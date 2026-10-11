@@ -1,0 +1,28 @@
+{
+  "id": "res-014-typeless-schema-in-another-file",
+  "title": "A schema without type in a referenced file still accepts any type",
+  "rule": "A property schema with no type, in a file the description references, accepts strings, numbers, objects and arrays after resolution, as it does in the root file.",
+  "status": "normative",
+  "oas": "3.0.4",
+  "citations": [
+    {
+      "section": "Data Types",
+      "quote": "This means JSON Schema keywords and formats do **NOT** implicitly require the expected type. Use the `type` keyword to explicitly constrain the type."
+    }
+  ],
+  "rationale": "Found in the GitHub corpus: openapi-generator adds type: object to such schemas in sailpoint-oss/api-specs when they sit in a referenced file, but not when they are in the root file, and its Python model then rejects string values.",
+  "expect": {
+    "probes": [
+      {
+        "at": "/paths/~1variables/get/responses/200/content/application~1json/schema/items/properties/example",
+        "accept": ["John Doe", 3, true, ["a"], {"k": 1}],
+        "reject": []
+      },
+      {
+        "at": "/paths/~1variables/get/responses/200/content/application~1json/schema/items",
+        "accept": [{"name": "n", "example": "John Doe"}],
+        "reject": ["n"]
+      }
+    ]
+  }
+}

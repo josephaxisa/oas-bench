@@ -6,11 +6,11 @@
 
 | Tool | Version | resolve | codegen | diff | All |
 | --- | --- | --- | --- | --- | --- |
-| @apidevtools/swagger-parser | `13.1.0` | 10 / 12 | N/A | N/A | **10 / 12** |
-| @readme/openapi-parser | `9.1.0` | 9 / 12 | N/A | N/A | **9 / 12** |
-| @redocly/openapi-core | `2.62.1` | 11 / 12 | N/A | N/A | **11 / 12** |
-| prance | `26.7.19.0` | 8 / 12 | N/A | N/A | **8 / 12** |
-| openapi-generator | `7.26.0` | 8 / 12 | 10 / 12 | N/A | **18 / 24** |
+| @apidevtools/swagger-parser | `13.1.0` | 13 / 15 | N/A | N/A | **13 / 15** |
+| @readme/openapi-parser | `9.1.0` | 12 / 15 | N/A | N/A | **12 / 15** |
+| @redocly/openapi-core | `2.62.1` | 14 / 15 | N/A | N/A | **14 / 15** |
+| prance | `26.7.19.0` | 11 / 15 | N/A | N/A | **11 / 15** |
+| openapi-generator | `7.26.0` | 8 / 15 | 10 / 12 | N/A | **18 / 27** |
 | oasdiff | `1.33.0` | N/A | N/A | 9 / 10 | **9 / 10** |
 | openapi-changes | `0.2.12` | N/A | N/A | 6 / 10 | **6 / 10** |
 
@@ -52,6 +52,9 @@
 | `res-010-percent-encoded-pointer` | ✅ | ✅ | ✅ | ⚠️ | ✅ | N/A | N/A |
 | `res-011-object-type-kept` | ✅ | ✅ | ✅ | ✅ | ❌ | N/A | N/A |
 | `res-012-type-array-kept` | ✅ | ✅ | ✅ | ✅ | ❌ | N/A | N/A |
+| `res-013-exclusive-bounds-kept` | ✅ | ✅ | ✅ | ✅ | ❌ | N/A | N/A |
+| `res-014-typeless-schema-in-another-file` | ✅ | ✅ | ✅ | ✅ | ❌ | N/A | N/A |
+| `res-015-required-only-oneof-kept` | ✅ | ✅ | ✅ | ✅ | ❌ | N/A | N/A |
 
 ## Failure details
 
@@ -76,3 +79,6 @@
 - `res-010-percent-encoded-pointer` · **prance**: ResolutionError: Cannot resolve reference "cases/resolve/res-010-percent-encoded-pointer/spec/openapi.yaml#/paths/~1pets~1%7BpetId%7D/put/requestBody/content/application~1json/schema": 'Object at "/paths" does not contai
 - `res-011-object-type-kept` · **openapi-generator**: /components/schemas/Pet: accepts "Rex", which it must reject; /components/schemas/Pet: accepts [1,2], which it must reject
 - `res-012-type-array-kept` · **openapi-generator**: /components/schemas/Domain/properties/gitBranch: rejects null, which it must accept
+- `res-013-exclusive-bounds-kept` · **openapi-generator**: /components/schemas/Mass: rejects 0.5, which it must accept; /components/schemas/Mass: rejects 99.5, which it must accept
+- `res-014-typeless-schema-in-another-file` · **openapi-generator**: /paths/~1variables/get/responses/200/content/application~1json/schema/items/properties/example: rejects "John Doe", which it must accept; /paths/~1variables/get/responses/200/content/application~1json/schema/items/properties/example: rejects 3, which it must accept; /paths/~1variables/get/responses/200/content/application~1json/schema/items/properties/example: rejects true, which it must accept; /paths/~1variables/get/responses/200/content/application~1json/schema/items/properties/example: rejects ["a"], which it must accept; /paths/~1variables/get/responses/200/content/application~1json/schema/items: rejects {"name":"n","example":"John Doe"}, which it must accept
+- `res-015-required-only-oneof-kept` · **openapi-generator**: /components/schemas/Command: rejects {"command":"ls"}, which it must accept; /components/schemas/Command: rejects {"argv":["ls","-la"]}, which it must accept

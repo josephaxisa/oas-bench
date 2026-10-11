@@ -174,6 +174,9 @@ F1 to F3 and F5 concern the OpenAPI document the tool writes. Whether a given cl
 inherits them was not measured, except for F4, whose Python client is shown to be affected, and F5,
 whose Python client is shown not to be.
 
+F3, F4 and F5 are now suite cases `res-013`, `res-014` and `res-015`. openapi-generator fails all
+three, and the other four resolvers pass them.
+
 No existing issue describing these behaviors was found by the searches listed in
 `evidence/github/README.md`. Those searches are not exhaustive. The default branch was not built.
 

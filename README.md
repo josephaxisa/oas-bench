@@ -13,22 +13,23 @@ Status: private work in progress. No license yet.
 
 ## Results
 
-34 cases, scored on 2026-10-11 ([full scorecard](results/latest.md), [findings](FINDINGS.md)):
+37 cases, scored on 2026-10-11 ([full scorecard](results/latest.md), [findings](FINDINGS.md)):
 
 | Tool | Version | resolve | codegen | diff |
 | --- | --- | ---: | ---: | ---: |
-| @apidevtools/swagger-parser | 13.1.0 | 10 / 12 | | |
-| @readme/openapi-parser | 9.1.0 | 9 / 12 | | |
-| @redocly/openapi-core | 2.62.1 | 11 / 12 | | |
-| prance | 26.7.19.0 | 8 / 12 | | |
-| openapi-generator (Python) | 7.26.0 | 8 / 12 | 10 / 12 | |
+| @apidevtools/swagger-parser | 13.1.0 | 13 / 15 | | |
+| @readme/openapi-parser | 9.1.0 | 12 / 15 | | |
+| @redocly/openapi-core | 2.62.1 | 14 / 15 | | |
+| prance | 26.7.19.0 | 11 / 15 | | |
+| openapi-generator (Python) | 7.26.0 | 8 / 15 | 10 / 12 | |
 | oasdiff | 1.33.0 | | | 9 / 10 |
 | openapi-changes | 0.2.12 | | | 6 / 10 |
 
 A corpus study checks the same behaviors on 1,953 real descriptions from the APIs.guru
 directory ([protocol](study/README.md), [results](study/RESULTS.md)). Three of the cases came
 from it. A second corpus of 2,258 descriptions from GitHub, chosen for 3.1 and for descriptions
-split across files, is in [study/RESULTS-github.md](study/RESULTS-github.md).
+split across files, is in [study/RESULTS-github.md](study/RESULTS-github.md); three more cases
+came from it.
 
 ## Cases
 

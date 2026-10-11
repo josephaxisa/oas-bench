@@ -42,15 +42,15 @@ priority of the five.
 disagree in openapi-generator's output, in 17 of 89 descriptions; 131 are explained by G1, G2 or
 the three below, each reduced to a reproduction in `study/evidence/github/`:
 
-**G6. 3.1 numeric `exclusiveMinimum`/`exclusiveMaximum` are written in the 3.0 boolean form**
+**G6. 3.1 numeric `exclusiveMinimum`/`exclusiveMaximum` are written in the 3.0 boolean form** (`res-013`)
 (`minimum: 0, exclusiveMinimum: true`) in a document that declares 3.1. JSON Schema 2020-12
 requires a number. Seen in the Scalar Galaxy demo description (2 repositories).
 
-**G7. 3.0: a schema without `type` in a referenced file gets `type: object`.** In a single file
+**G7. 3.0: a schema without `type` in a referenced file gets `type: object`** (`res-014`). In a single file
 it stays typeless. The generated Python model then rejects strings and numbers for that
 property. Seen in sailpoint-oss/api-specs (8 examples).
 
-**G8. A `oneOf` whose branches only list `required` becomes `oneOf: []`** (3.0 and 3.1), which
+**G8. A `oneOf` whose branches only list `required` becomes `oneOf: []`** (`res-015`) (3.0 and 3.1), which
 no instance matches. The Python model still loads, so the effect is on the written document.
 Seen in opensandbox-group/OpenSandbox.
 

@@ -1,0 +1,16 @@
+openapi: 3.0.4
+info:
+  title: Variables
+  version: '1'
+paths:
+  /variables:
+    get:
+      responses:
+        '200':
+          description: The variables.
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: './variable.yaml'

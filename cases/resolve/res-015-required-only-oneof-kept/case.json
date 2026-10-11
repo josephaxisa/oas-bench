@@ -1,0 +1,23 @@
+{
+  "id": "res-015-required-only-oneof-kept",
+  "title": "A oneOf whose branches only list required properties is kept",
+  "rule": "Resolving keeps oneOf: [{required: [command]}, {required: [argv]}], so exactly one of the two properties must be present; an emptied oneOf rejects every instance.",
+  "status": "normative",
+  "oas": "3.1.1",
+  "citations": [
+    {
+      "section": "Schema Object",
+      "quote": "This object is a superset of the JSON Schema Specification Draft 2020-12."
+    }
+  ],
+  "rationale": "Found in the GitHub corpus: openapi-generator writes this oneOf in opensandbox-group/OpenSandbox as oneOf: [] and rejects the description's own examples. JSON Schema 2020-12 Core: 'This keyword's value MUST be a non-empty array.'",
+  "expect": {
+    "probes": [
+      {
+        "at": "/components/schemas/Command",
+        "accept": [{"command": "ls"}, {"argv": ["ls", "-la"]}],
+        "reject": [{}, {"command": "ls", "argv": ["ls"]}]
+      }
+    ]
+  }
+}
