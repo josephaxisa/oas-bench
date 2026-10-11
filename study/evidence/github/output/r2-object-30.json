@@ -1,0 +1,36 @@
+{
+  "components": {
+    "schemas": {
+      "Book": {
+        "properties": {
+          "title": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "Status": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/Status_oneOf"
+          },
+          {
+            "enum": [
+              "Mempool"
+            ],
+            "type": "string"
+          }
+        ]
+      },
+      "Status_oneOf": {
+        "properties": {
+          "Microblock": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      }
+    }
+  },
+  "openapi": "3.0.3"
+}

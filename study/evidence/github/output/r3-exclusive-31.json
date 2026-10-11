@@ -1,0 +1,14 @@
+{
+  "components": {
+    "schemas": {
+      "Mass": {
+        "exclusiveMaximum": true,
+        "exclusiveMinimum": true,
+        "maximum": 100,
+        "minimum": 0,
+        "type": "number"
+      }
+    }
+  },
+  "openapi": "3.1.0"
+}

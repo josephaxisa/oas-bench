@@ -1,0 +1,21 @@
+{
+  "components": {
+    "schemas": {
+      "variable": {
+        "properties": {
+          "anything": {
+            "description": "Any value.",
+            "type": "object"
+          },
+          "example": {
+            "description": "Any value, or null.",
+            "nullable": true,
+            "type": "object"
+          }
+        },
+        "type": "object"
+      }
+    }
+  },
+  "openapi": "3.0.3"
+}

@@ -1,0 +1,14 @@
+{
+  "components": {
+    "schemas": {
+      "_variables_get_200_response_inner": {
+        "properties": {
+          "anything": {
+            "description": "Any value."
+          }
+        }
+      }
+    }
+  },
+  "openapi": "3.1.0"
+}

@@ -1,0 +1,13 @@
+openapi: 3.0.3
+info: {title: typeless schema in 3.0, version: "1"}
+paths: {}
+components:
+  schemas:
+    Variable:
+      type: object
+      properties:
+        example:
+          description: Any value, or null.
+          nullable: true
+        anything:
+          description: Any value.

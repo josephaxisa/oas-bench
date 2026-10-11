@@ -1,0 +1,7 @@
+type: object
+properties:
+  example:
+    description: Any value, or null.
+    nullable: true
+  anything:
+    description: Any value.

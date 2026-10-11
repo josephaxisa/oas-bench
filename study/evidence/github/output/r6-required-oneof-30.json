@@ -1,0 +1,32 @@
+{
+  "components": {
+    "schemas": {
+      "Command": {
+        "allOf": [
+          {
+            "nullable": true,
+            "oneOf": []
+          },
+          {
+            "example": null,
+            "properties": {
+              "argv": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              "command": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          }
+        ],
+        "example": null,
+        "type": "object"
+      }
+    }
+  },
+  "openapi": "3.0.3"
+}

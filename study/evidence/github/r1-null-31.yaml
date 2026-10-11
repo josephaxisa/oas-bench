@@ -1,0 +1,13 @@
+openapi: 3.1.0
+info: {title: null in 3.1, version: "1"}
+paths: {}
+components:
+  schemas:
+    TypeArray:
+      type: [string, "null"]
+    OneOfNull:
+      oneOf:
+        - type: "null"
+        - $ref: "#/components/schemas/Cursor"
+    Cursor:
+      type: string

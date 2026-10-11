@@ -1,0 +1,22 @@
+{
+  "components": {
+    "schemas": {
+      "Cursor": {
+        "type": "string"
+      },
+      "OneOfNull": {
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/Cursor"
+          }
+        ],
+        "nullable": true
+      },
+      "TypeArray": {
+        "nullable": true,
+        "type": "string"
+      }
+    }
+  },
+  "openapi": "3.1.0"
+}

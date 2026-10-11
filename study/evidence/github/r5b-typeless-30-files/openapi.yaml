@@ -1,0 +1,14 @@
+openapi: 3.0.3
+info: {title: typeless schema in another file, version: "1"}
+paths:
+  /variables:
+    get:
+      responses:
+        "200":
+          description: ok
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "./variable.yaml"

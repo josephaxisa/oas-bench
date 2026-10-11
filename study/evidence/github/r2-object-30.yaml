@@ -1,0 +1,16 @@
+openapi: 3.0.3
+info: {title: type object in 3.1, version: "1"}
+paths: {}
+components:
+  schemas:
+    Book:
+      type: object
+      properties:
+        title: {type: string}
+    Status:
+      oneOf:
+        - type: object
+          properties:
+            Microblock: {type: string}
+        - type: string
+          enum: [Mempool]
