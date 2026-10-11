@@ -38,6 +38,22 @@ rebilly.com, twitter.com. Each needs its own minimal reproducer before filing.
 matches found". Real bug, but no description in the corpus uses this pattern, so it is the lowest
 priority of the five.
 
+**GitHub corpus** ([study/RESULTS-github.md](study/RESULTS-github.md)): 133 of 3,614 examples
+disagree in openapi-generator's output, in 17 of 89 descriptions; 131 are explained by G1, G2 or
+the three below, each reduced to a reproduction in `study/evidence/github/`:
+
+**G6. 3.1 numeric `exclusiveMinimum`/`exclusiveMaximum` are written in the 3.0 boolean form**
+(`minimum: 0, exclusiveMinimum: true`) in a document that declares 3.1. JSON Schema 2020-12
+requires a number. Seen in the Scalar Galaxy demo description (2 repositories).
+
+**G7. 3.0: a schema without `type` in a referenced file gets `type: object`.** In a single file
+it stays typeless. The generated Python model then rejects strings and numbers for that
+property. Seen in sailpoint-oss/api-specs (8 examples).
+
+**G8. A `oneOf` whose branches only list `required` becomes `oneOf: []`** (3.0 and 3.1), which
+no instance matches. The Python model still loads, so the effect is on the written document.
+Seen in opensandbox-group/OpenSandbox.
+
 Smaller changes in the parsed output, each seen once in the corpus (study notes, measure 3): an
 inline `allOf` moved into a component loses the `allOf`; `type: string` with
 `additionalProperties: false` becomes `type: object`; an empty `{}` branch is dropped from a

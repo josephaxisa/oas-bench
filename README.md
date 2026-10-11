@@ -27,7 +27,8 @@ Status: private work in progress. No license yet.
 
 A corpus study checks the same behaviors on 1,953 real descriptions from the APIs.guru
 directory ([protocol](study/README.md), [results](study/RESULTS.md)). Three of the cases came
-from it.
+from it. A second corpus of 2,258 descriptions from GitHub, chosen for 3.1 and for descriptions
+split across files, is in [study/RESULTS-github.md](study/RESULTS-github.md).
 
 ## Cases
 
