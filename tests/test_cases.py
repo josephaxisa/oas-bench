@@ -52,7 +52,8 @@ def test_reports_problems(make_case: MakeCase, fields: dict[str, object], proble
 
 
 def test_codegen_probes_take_accept_only(make_case: MakeCase) -> None:
-    directory = make_case("gen-001-example", expect={"probes": [{"model": "A", "accept": [{}], "reject": [1]}]})
+    probes = [{"model": "A", "accept": [{}], "reject": [1]}]
+    directory = make_case("gen-001-example", expect={"probes": probes})
 
     assert any("unknown keys reject" in p for p in problems(directory))
 

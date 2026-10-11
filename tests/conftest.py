@@ -16,7 +16,9 @@ MINIMAL_SPEC = "openapi: 3.1.1\ninfo: {title: t, version: '1'}\npaths: {}\n"
 def make_case(tmp_path: Path) -> MakeCase:
     """Write a case directory and return it. Keyword arguments override case.json keys."""
 
-    def make(case_id: str = "res-001-example", documents: dict[str, str] | None = None, **fields: Any) -> Path:
+    def make(
+        case_id: str = "res-001-example", documents: dict[str, str] | None = None, **fields: Any
+    ) -> Path:
         kind = {"res": "resolve", "gen": "codegen", "dif": "diff"}[case_id[:3]]
         directory = tmp_path / "cases" / kind / case_id
         default_docs = (

@@ -1,0 +1,78 @@
+from __future__ import annotations
+
+from pathlib import Path
+from typing import Any
+
+import pytest
+
+from oas_conformance.cases import Case, Citation, Probe
+from oas_conformance.judge import Outcome, judge
+
+
+def case(kind: str, oas: str = "3.1.1", probes: tuple[Probe, ...] = (), breaking: bool | None = None) -> Case:
+    return Case("x", kind, "t", "r", "normative", oas, (Citation("s", "q"),), Path("."), probes, breaking)
+
+
+def document(schema: dict[str, Any], **schemas: Any) -> dict[str, Any]:
+    return {"components": {"schemas": {"S": schema, **schemas}}}
+
+
+S = "/components/schemas/S"
+
+
+def test_resolve_passes_when_instances_match() -> None:
+    probes = (Probe(S, accept=({"a": 1},), reject=({},)),)
+    output = {"document": document({"type": "object", "required": ["a"]})}
+
+    assert judge(case("resolve", probes=probes), output).outcome is Outcome.PASS
+
+
+def test_resolve_reports_each_wrong_instance() -> None:
+    probes = (Probe(S, accept=("x",), reject=(1,)),)
+    verdict = judge(case("resolve", probes=probes), {"document": document({"type": "integer"})})
+
+    assert verdict.outcome is Outcome.FAIL
+    assert verdict.reasons == (
+        f'{S}: rejects "x", which it must accept',
+        f"{S}: accepts 1, which it must reject",
+    )
+
+
+def test_resolve_follows_internal_references_in_bundled_output() -> None:
+    probes = (Probe(S, reject=({},), accept=()),)
+    output = {"document": document({"$ref": "#/components/schemas/T"}, T={"required": ["a"]})}
+
+    assert judge(case("resolve", probes=probes), output).outcome is Outcome.PASS
+
+
+def test_resolve_fails_on_a_reference_to_another_file() -> None:
+    probes = (Probe(S, accept=(1,)),)
+    verdict = judge(case("resolve", probes=probes), {"document": document({"$ref": "other.yaml"})})
+
+    assert verdict.outcome is Outcome.FAIL
+    assert "reference left unresolved" in verdict.reasons[0]
+
+
+@pytest.mark.parametrize(("oas", "outcome"), [("3.0.4", Outcome.PASS), ("3.1.1", Outcome.FAIL)])
+def test_ref_siblings_apply_in_31_only(oas: str, outcome: Outcome) -> None:
+    probes = (Probe(S, accept=({"a": 1},)),)
+    schema = {"$ref": "#/components/schemas/T", "required": ["b"]}
+    output = {"document": document(schema, T={"required": ["a"]})}
+
+    assert judge(case("resolve", oas, probes), output).outcome is outcome
+
+
+def test_codegen_reports_instances_that_do_not_load() -> None:
+    probes = (Probe("Pet", accept=({"a": 1}, {"a": None})),)
+    verdict = judge(case("codegen", probes=probes), {"results": [[None, "ValidationError"]]})
+
+    assert verdict.reasons == ('Pet: cannot load {"a":null}: ValidationError',)
+
+
+@pytest.mark.parametrize(("reported", "outcome"), [(True, Outcome.PASS), (False, Outcome.FAIL)])
+def test_diff_compares_the_verdict(reported: bool, outcome: Outcome) -> None:
+    assert judge(case("diff", breaking=True), {"breaking": reported}).outcome is outcome
+
+
+def test_tool_error_is_an_error() -> None:
+    assert judge(case("diff", breaking=True), {"error": "boom"}).outcome is Outcome.ERROR
