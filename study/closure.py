@@ -80,22 +80,23 @@ def external(referrer: str, document: Any) -> tuple[set[str], set[str]]:
     return files, remote
 
 
-def closure(root: str, load: Callable[[str], Any]) -> tuple[dict[str, Any], set[str]]:
+def closure(root: str, load: Callable[[list[str]], dict[str, Any]]) -> tuple[dict[str, Any], set[str]]:
     """Every file reachable from ``root`` by reference, loaded, and the remote references met.
 
-    ``load`` raises for a file that is missing or does not parse; the caller decides what that means.
+    ``load`` loads a batch of files (one batch per level of references) and raises for a file that
+    is missing or does not parse; the caller decides what that means.
     """
     files: dict[str, Any] = {}
     remote: set[str] = set()
-    queue = [root]
-    while queue:
-        path = queue.pop()
-        if path in files:
-            continue
-        files[path] = load(path)
-        named, outside = external(path, files[path])
-        remote |= outside
-        queue.extend(sorted(named - files.keys()))
+    level = [root]
+    while level:
+        files.update(load(level))
+        found: set[str] = set()
+        for path in level:
+            named, outside = external(path, files[path])
+            found |= named
+            remote |= outside
+        level = sorted(found - files.keys())
     return files, remote
 
 
@@ -134,6 +135,29 @@ class Description:
 
     def node(self, file: str, at: str) -> Any:
         return pointer.resolve(self.files[file], at)
+
+    def resolve(self, logical: str) -> Any:
+        """The value at a logical pointer from the root, following references on the way and at the end."""
+        file, node = self.root, self.files[self.root]
+        tokens = pointer.parse(logical)
+        for index in range(len(tokens) + 1):
+            hops = 0
+            while isinstance(node, dict) and isinstance(node.get("$ref"), str):
+                followed = self.follow(file, node["$ref"])
+                if followed is None or hops > 64:
+                    raise LookupError(f"cannot follow {node['$ref']!r}")
+                file, node = followed[0], self.node(*followed)
+                hops += 1
+            if index == len(tokens):
+                return node
+            token = tokens[index]
+            if isinstance(node, dict) and token in node:
+                node = node[token]
+            elif isinstance(node, list) and token.isdigit() and int(token) < len(node):
+                node = node[int(token)]
+            else:
+                raise LookupError(f"no {token!r} at {logical!r}")
+        raise AssertionError("unreachable")
 
     def walk(self) -> Walk:
         """Examples and Schema Objects reachable from the root, each object entered once.

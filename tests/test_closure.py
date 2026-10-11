@@ -44,7 +44,7 @@ def test_closure_follows_references_between_files() -> None:
         "paths/p.yaml": {"get": {"schema": {"$ref": "../schemas/s.yaml"}}},
         "schemas/s.yaml": {"type": "object", "properties": {"me": {"$ref": "s.yaml"}}},
     }
-    loaded, remote = closure("openapi.yaml", files.__getitem__)
+    loaded, remote = closure("openapi.yaml", lambda paths: {path: files[path] for path in paths})
     assert set(loaded) == set(files)
     assert remote == set()
 
@@ -165,3 +165,12 @@ def test_reference_percent_encodes_the_entry_pointer() -> None:
     validator = DocumentValidator(document, "3.1.0")
     assert validator.accepts("/components/schemas/100%", 1)
     assert not validator.accepts("/components/schemas/100%", "one")
+
+
+def test_resolve_follows_references_across_files() -> None:
+    description = _description(MULTI)
+    assert description.resolve(
+        "/paths/~1pets/get/responses/200/content/application~1json/schema/required"
+    ) == ["name"]
+    with pytest.raises(LookupError):
+        description.resolve("/paths/~1pets/get/responses/404")
