@@ -1,4 +1,4 @@
-# oasbench
+# oas-bench
 
 A test bench for tools that read OpenAPI descriptions: resolvers, code generators and
 breaking-change detectors. It measures whether they read a description correctly, not how fast.
@@ -9,7 +9,8 @@ sibling keywords is read in 3.0 versus 3.1, which instances a generated model ca
 changes count as breaking. This suite checks those behaviors against the text of the OpenAPI
 Specification.
 
-Status: private work in progress. No license yet.
+Status: private work in progress. No license yet. The command-line tool and Python package are
+named `oasbench`.
 
 ## Results
 
