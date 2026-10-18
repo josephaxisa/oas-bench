@@ -1,0 +1,21 @@
+{
+  "id": "dif-013-ref-replaced-in-a-description-with-a-reference-cycle",
+  "title": "A reference cycle elsewhere does not change whether replacing a $ref is breaking",
+  "rule": "The change in dif-011 is breaking whether or not the description contains an unrelated reference cycle.",
+  "status": "derived",
+  "oas": "3.1.1",
+  "citations": [
+    {
+      "section": "Schema Object",
+      "quote": "This object is a superset of the JSON Schema Specification Draft 2020-12."
+    },
+    {
+      "section": "Reference Object",
+      "quote": "The $ref string value contains a URI RFC3986, which identifies the value being referenced."
+    }
+  ],
+  "rationale": "Requests the old description accepted must still be accepted; a request that is now rejected makes the change breaking. Node and Link refer to each other but are not used by the request. The request body changes as in dif-011, so {} was valid and no longer is.",
+  "expect": {
+    "breaking": true
+  }
+}

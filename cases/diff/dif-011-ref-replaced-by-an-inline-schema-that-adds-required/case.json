@@ -1,0 +1,21 @@
+{
+  "id": "dif-011-ref-replaced-by-an-inline-schema-that-adds-required",
+  "title": "Replacing a $ref with an inline schema that adds required is breaking",
+  "rule": "When a request body's $ref is replaced by an inline schema that also requires a property, the new requirement rejects bodies that were valid.",
+  "status": "derived",
+  "oas": "3.1.1",
+  "citations": [
+    {
+      "section": "Schema Object",
+      "quote": "This object is a superset of the JSON Schema Specification Draft 2020-12."
+    },
+    {
+      "section": "Reference Object",
+      "quote": "The $ref string value contains a URI RFC3986, which identifies the value being referenced."
+    }
+  ],
+  "rationale": "Requests the old description accepted must still be accepted; a request that is now rejected makes the change breaking. Inlining the schema changes nothing by itself, but the inline schema requires name, so {} was valid and no longer is.",
+  "expect": {
+    "breaking": true
+  }
+}
