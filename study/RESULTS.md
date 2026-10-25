@@ -119,7 +119,7 @@ SHOULD does not allow.
 | whatsapp.local (3.0) | Enum values written as strings on an integer property coerced to integers |
 
 prance failed on 103 of 367 descriptions: 33 rejected by its own validation step, 29 YAML parse
-errors (the same tab-in-block-scalar files), 29 at its default recursion limit of 1, 9 on
+errors (duplicate mapping keys in amazonaws.com descriptions), 29 at its default recursion limit of 1, 9 on
 references that percent-encode `{` and `}` (now case `res-010`), 3 others.
 
 Two measurement errors were found and fixed before these numbers: parameters were first matched by

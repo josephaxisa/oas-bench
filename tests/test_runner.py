@@ -63,3 +63,17 @@ def test_run_scores_unsupported_kinds_as_not_applicable(make_case: MakeCase) -> 
 
     assert verdicts[diff.id]["t"].outcome is Outcome.PASS
     assert verdicts[resolve.id]["t"].outcome is Outcome.NOT_APPLICABLE
+
+
+def test_serve_strips_local_checkout_prefix_from_case_paths(monkeypatch: object, capsys: object) -> None:
+    import io
+    from oasbench.adapters import serve
+
+    monkeypatch.setattr(sys, "stdin", io.StringIO("{}"))  # type: ignore[attr-defined]
+
+    def fail(_request: dict[str, object]) -> dict[str, object]:
+        raise RuntimeError('Cannot resolve "file:///tmp/work/oas-bench/cases/resolve/res-008/spec/openapi.yaml#/A"')
+
+    serve(fail)
+    out = json.loads(capsys.readouterr().out)  # type: ignore[attr-defined]
+    assert out == {"error": 'RuntimeError: Cannot resolve "cases/resolve/res-008/spec/openapi.yaml#/A"'}
