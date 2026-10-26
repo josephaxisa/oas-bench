@@ -1,0 +1,22 @@
+{
+ "document": {
+  "components": {
+   "schemas": {
+    "S": {
+     "properties": {
+      "$ref": {
+       "type": "string"
+      }
+     },
+     "type": "object"
+    }
+   }
+  },
+  "info": {
+   "title": "t",
+   "version": "1"
+  },
+  "openapi": "3.0.3",
+  "paths": {}
+ }
+}

@@ -1,4 +1,4 @@
-# Findings, 2026-10-11 (updated after the corpus study)
+# Findings, 2026-10-11 (updated after the corpus studies and the provider study of 2026-10-25)
 
 Private notes. Every finding below was reproduced from the raw tool output, not only from the
 judge's verdict, with the versions pinned in `tools.json`. Nothing has been filed.
@@ -59,6 +59,30 @@ inline `allOf` moved into a component loses the `allOf`; `type: string` with
 `additionalProperties: false` becomes `type: object`; an empty `{}` branch is dropped from a
 `oneOf`; string enum values on an integer property are coerced to integers.
 
+**Provider study** ([study/RESULTS-providers.md](study/RESULTS-providers.md), every description of
+82 named providers in APIs.guru): all 47 example disagreements in openapi-generator's output are
+explained, each by one change: G1 (8) and two more, not yet reduced to cases.
+
+**H1. `items` makes the generator write `type: array`.** A schema with `items` and no `type`
+(slack.com, 15 examples), or with `type: string` (apisetu.gov.in, 4), comes out as `type: array`.
+In 3.0, as in JSON Schema, `items` applies only to arrays, so the input accepted other values.
+Structurally in 9 descriptions of 4 providers.
+
+**H2. An empty `{}` `oneOf` branch is dropped** (the smaller change above), with `nullable: true`
+added: 20 examples in openbankingproject.ch.
+
+The single-file form of G7 also shows up: `type: object` added to typeless schemas that have
+`properties`, `additionalProperties` or `required`, or are empty `{}` (14 descriptions, 5
+providers); no example changes outcome because of it.
+
+Python clients that do not import, each a separate cause to reduce: enum member names written with
+quotes (`NUMBER_'ghMINUS_pages'`, github.com), an enum class with an empty base
+(`class JobTypeID(, Enum)`, gov.bc.ca), a pattern containing a quote that ends its string literal
+(amazonaws.com datasync), a schema named `List` that shadows `typing.List` (googleapis.com), a
+field annotated `NoneType` (amazonaws.com forecast). Two descriptions stop generation with
+"Codegen Property not yet supported in getPydanticType" (brex.io, plaid.com), and 11 larger than
+3 MiB stop at SnakeYAML's default code-point limit.
+
 ## OpenAPI Initiative (target: the conformance gap)
 
 - **No definition of a breaking change.** The diff cases are `derived` from schema containment
@@ -85,6 +109,6 @@ inline `allOf` moved into a component loses the `allOf`; `type: string` with
 | @apidevtools/swagger-parser 13.1.0 | Merges `$ref` siblings over the target, replacing its keywords (`required: [name]` replaces `required: [id]`). Documented as "extended $ref" in json-schema-ref-parser, but it matches neither 3.0 (ignore) nor 3.1 (apply both). | `res-004`, `res-005` |
 | @readme/openapi-parser 9.1.0 | Same merge as swagger-parser; fetches `$id` URLs over the network. | `res-003`–`res-005` |
 | @redocly/openapi-core 2.62.1 | Resolves `$ref: tag` against the entry document instead of the `$id`, and bundles the extensionless decoy file's text as a string into `components/schemas`. | `res-003` |
-| prance 26.7.19.0 | Drops `$ref` siblings in 3.1; ignores `$id`; cannot resolve a pointer with `%7B` and `%7D`; raises on a recursive schema with the default recursion limit of 1. On real descriptions it fails on 103 of 367 (28%). | `res-003`, `res-004`, `res-008`, `res-010` |
-| oasdiff 1.33.0 | Cross-version rewrite of `nullable` reported as breaking by default; correct with `--auto-upgrade`. Cannot read YAML with a tab in a block scalar (31 of 123 real version pairs), as openapi-changes. | `dif-006` |
-| openapi-changes 0.2.12 | Misses a value added to a response enum and `required` added next to a 3.1 `$ref`; reports a request property becoming nullable, and the 3.0 to 3.1 `nullable` rewrite, as breaking. | `dif-003`, `dif-006`, `dif-009`, `dif-010` |
+| prance 26.7.19.0 | Drops `$ref` siblings in 3.1; ignores `$id`; cannot resolve a pointer with `%7B` and `%7D`; raises on a recursive schema with the default recursion limit of 1. On real descriptions it fails on 103 of 367 (28%). P1 (provider study): reads a property named `$ref` as a reference and fails; reproduction in `study/evidence/providers/`. | `res-003`, `res-004`, `res-008`, `res-010` |
+| oasdiff 1.33.0 | Cross-version rewrite of `nullable` reported as breaking by default; correct with `--auto-upgrade`. Cannot read YAML with a tab in a block scalar (31 of 123 real version pairs), as openapi-changes. In the provider study, 32 descriptions; with the yaml3 fix branch 31 of them load. oasdiff 1.34.1 still uses yaml3 v0.0.14 and still fails on the same 32. | `dif-006` |
+| openapi-changes 0.2.12 | Misses a value added to a response enum and `required` added next to a 3.1 `$ref`; reports a request property becoming nullable, and the 3.0 to 3.1 `nullable` rewrite, as breaking. Misses changes behind a changed `$ref` (`dif-011` to `dif-013`); built with libopenapi's #668 branch it reports them, raising its count in 17 of 119 real version pairs. | `dif-003`, `dif-006`, `dif-009`, `dif-010`, `dif-011`, `dif-012`, `dif-013` |

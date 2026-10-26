@@ -1,0 +1,26 @@
+## amazonaws.com/organizations/2016-11-28
+== ListAccountsResponse 1 validation error for Account | JoinedTimestamp |   Input should be a valid datetime or date, invalid date separator, expected `-` [type=datetime_from_date_parsing, input_value='20161215T193015Z', input_type=str]
+== CancelHandshakeResponse 2 validation errors for Handshake | RequestedTimestamp |   Input should be a valid datetime or date, invalid date separator, expected `-` [type=datetime_from_date_parsing, input_value='20170214T1215Z', input_type=str]| ExpirationTimestamp |   Input should be a valid datetime or date, invalid date separator, expected `-` [type=datetime_from_date_parsing, input_value='2017
+== AcceptHandshakeResponse 2 validation errors for Handshake | RequestedTimestamp |   Input should be a valid datetime or date, invalid date separator, expected `-` [type=datetime_from_date_parsing, input_value='20170214T1215Z', input_type=str]| ExpirationTimestamp |   Input should be a valid datetime or date, invalid date separator, expected `-` [type=datetime_from_date_parsing, input_value='2017
+## amazonaws.com/securityhub/2018-10-26
+== GetFindingHistoryResponse 1 validation error for FindingHistoryRecord | UpdateTime |   Input should be a valid datetime or date, day value is outside expected range [type=datetime_from_date_parsing, input_value='2021-09-31T15:52:25.573Z', input_type=str]
+## amazonaws.com/servicediscovery/2017-03-14
+== GetServiceResponse 1 validation error for Service | CreateDate |   Input should be a valid datetime or date, invalid date separator, expected `-` [type=datetime_from_date_parsing, input_value='20181118T211707Z', input_type=str]
+== GetNamespaceResponse 1 validation error for Namespace | CreateDate |   Input should be a valid datetime or date, invalid date separator, expected `-` [type=datetime_from_date_parsing, input_value='20181118T211712Z', input_type=str]
+## amazonaws.com/streams.dynamodb/2012-08-10
+== DescribeStreamOutput 1 validation error for StreamDescription | CreationRequestDateTime |   Input should be a valid datetime or date, invalid character in year [type=datetime_from_date_parsing, input_value='Wed May 20 13:51:10 PDT 2015', input_type=str]
+## twinehealth.com/v7.78.1
+== HealthQuestionDefinitionResource 1 validation error for HealthQuestionDefinitionResourceLinks | self |   Value error, must validate the regular expression /health_question_definition/[0-9]+ [type=value_error, input_value='/pub/health_question_definition/21', input_type=str]
+== HealthProfileResource 1 validation error for HealthProfileResourceLinks | self |   Value error, must validate the regular expression /health_profile/[0-9a-z]+ [type=value_error, input_value='/pub/health_profile/59d441ac21741161bbe266b5', input_type=str]
+== HealthProfileQuestionResource 1 validation error for HealthProfileQuestionResourceLinks | self |   Value error, must validate the regular expression /pub/health_profile_question/[0-9a-z]+ [type=value_error, input_value='/pub/health_profile_ques...9d435931d078505ba744e88', input_type=str]
+== HealthProfileAnswerResource 1 validation error for HealthProfileAnswerResourceLinks | self |   Value error, must validate the regular expression /health_profile_answer/[0-9a-z]+ [type=value_error, input_value='/pub/health_profile_answ...9d441ac21741161bbe266b5', input_type=str]
+== FetchPatientPlanSummaryResponse 1 validation error for PatientPlanSummaryResourceLinks | self |   Value error, must validate the regular expression /patient_plan_summary/[0-9a-z]+ [type=value_error, input_value='/patient_plan_summary/5964f831f65725bf25558b50', input_type=str]
+== FetchOrganizationResponse 1 validation error for OrganizationResourceLinks | self |   Value error, must validate the regular expression /organization/[0-9a-z]+ [type=value_error, input_value='/pub/organization/5873b63605376e337a89d64a', input_type=str]
+== FetchGroupsResponse 1 validation error for GroupResourceLinks | self |   Value error, must validate the regular expression /group/[0-9a-z]+ [type=value_error, input_value='/pub/group/5755db2a3db4179179999acf', input_type=str]
+== FetchGroupResponse 1 validation error for GroupResourceLinks | self |   Value error, must validate the regular expression /group/[0-9a-z]+ [type=value_error, input_value='/pub/group/5755db2a3db4179179999acf', input_type=str]
+== FetchCoachesResponse 1 validation error for CoachResourceLinks | self |   Value error, must validate the regular expression /coach/[0-9a-z]+ [type=value_error, input_value='/pub/coach/581630c3237d84a9403533c6', input_type=str]
+== FetchCoachResponse 1 validation error for CoachResourceLinks | self |   Value error, must validate the regular expression /coach/[0-9a-z]+ [type=value_error, input_value='/pub/coach/581630c3237d84a9403533c6', input_type=str]
+== CreateGroupResponse 1 validation error for GroupResourceLinks | self |   Value error, must validate the regular expression /group/[0-9a-z]+ [type=value_error, input_value='/pub/group/5817acae6f5316c0d05ba8b8', input_type=str]
+== CreateCalendarEventRequest name 'Data' is not defined
+## codat.io/sync-for-commerce/1.1
+== Branding name 'BrandingButton' is not defined
