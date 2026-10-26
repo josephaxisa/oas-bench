@@ -27,6 +27,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     run_parser.add_argument("--only", default="", help="run only cases whose id contains this text")
     run_parser.add_argument("--jobs", type=int, default=os.cpu_count() or 4)
     run_parser.add_argument("--tools-dir", type=Path, default=Path(os.environ.get("OAC_TOOLS", ".tools")))
+    run_parser.add_argument("--tools-file", type=Path, help="tool list to use instead of <root>/tools.json")
     run_parser.add_argument("--json", type=Path, help="write the scorecard as JSON")
     run_parser.add_argument("--markdown", type=Path, help="write the scorecard as Markdown")
     citations = commands.add_parser("check-citations", help="check quotes against the specification")
@@ -50,7 +51,7 @@ def main(argv: Sequence[str] | None = None) -> int:
             print(f"{case.id:<56} {case.status:<9} {case.oas}  {case.title}")
         return 0
 
-    tools = load_tools(args.root / "tools.json", args.tools_dir)
+    tools = load_tools(args.tools_file or args.root / "tools.json", args.tools_dir)
     if args.tool:
         unknown = set(args.tool) - {t.name for t in tools}
         if unknown:

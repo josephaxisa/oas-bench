@@ -30,7 +30,9 @@ A corpus study checks the same behaviors on 1,953 real descriptions from the API
 directory ([protocol](study/README.md), [results](study/RESULTS.md)). Three of the cases came
 from it. A second corpus of 2,258 descriptions from GitHub, chosen for 3.1 and for descriptions
 split across files, is in [study/RESULTS-github.md](study/RESULTS-github.md); three more cases
-came from it.
+came from it. A per-provider impact study of 82 named providers, by sector, is in
+[study/RESULTS-providers.md](study/RESULTS-providers.md). New tool releases are scored next to the
+pinned ones by `scripts/rescore.sh` ([docs/rescoring.md](docs/rescoring.md)).
 
 ## Cases
 
