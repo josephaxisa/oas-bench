@@ -1,0 +1,134 @@
+{"repo": "betagouv/conseillers-entreprises", "sector": "Government", "organisation": "France, beta.gouv.fr", "note": null}
+{"repo": "BRP-API/Haal-Centraal-BRP-bevragen", "sector": "Government", "organisation": "Netherlands, Haal Centraal BRP (RvIG)", "note": null}
+{"repo": "communitiesuk/epb-register-api", "sector": "Government", "organisation": "UK Ministry of Housing, Communities and Local Government", "note": null}
+{"repo": "diggsweden/DCAT-AP-SE-Processor", "sector": "Government", "organisation": "Sweden, Agency for Digital Government", "note": null}
+{"repo": "digital-go-jp/abr-geocoder", "sector": "Government", "organisation": "Japan, Digital Agency", "note": null}
+{"repo": "eu-cdse/documentation", "sector": "Government", "organisation": "Copernicus Data Space Ecosystem (EU / ESA)", "note": null}
+{"repo": "eu-digital-identity-wallet/eudi-doc-standards-and-technical-specifications", "sector": "Government", "organisation": "European Commission, EU Digital Identity Wallet", "note": null}
+{"repo": "eu-federation-gateway-service/efgs-federation-gateway", "sector": "Government", "organisation": "EU Federation Gateway Service (COVID-19 apps)", "note": null}
+{"repo": "EWC-consortium/eudi-wallet-rfcs", "sector": "Government", "organisation": "EU Digital Identity Wallet Consortium (EU large-scale pilot)", "note": null}
+{"repo": "govuk-one-login/authentication-api", "sector": "Government", "organisation": "UK Government Digital Service, GOV.UK One Login", "note": null}
+{"repo": "GSA-TTS/pic-standards", "sector": "Government", "organisation": "US GSA Technology Transformation Services", "note": null}
+{"repo": "GSA/open-gsa-redesign", "sector": "Government", "organisation": "US General Services Administration", "note": null}
+{"repo": "HKPC-1967/spring-ant", "sector": "Government", "organisation": "Hong Kong Productivity Council (statutory body)", "note": "a Spring application template"}
+{"repo": "hmcts/opal-fines-service", "sector": "Government", "organisation": "UK HM Courts and Tribunals Service", "note": null}
+{"repo": "island-is/island.is", "sector": "Government", "organisation": "Iceland, Digital Iceland", "note": null}
+{"repo": "it-at-m/Wahllokalsystem", "sector": "Government", "organisation": "City of Munich IT", "note": null}
+{"repo": "italia/ansc", "sector": "Government", "organisation": "Italy, Developers Italia", "note": null}
+{"repo": "Logius-standaarden/API-Design-Rules", "sector": "Government", "organisation": "Netherlands, Logius", "note": null}
+{"repo": "MinBZK/amt", "sector": "Government", "organisation": "Netherlands Ministry of the Interior", "note": null}
+{"repo": "MinBZK/nl-wallet", "sector": "Government", "organisation": "Netherlands Ministry of the Interior", "note": null}
+{"repo": "mosip/documentation", "sector": "Government", "organisation": "MOSIP, national ID platform used by governments (not itself a government body)", "note": null}
+{"repo": "mosip/esignet", "sector": "Government", "organisation": "MOSIP, national ID platform used by governments (not itself a government body)", "note": null}
+{"repo": "mosip/esignet-signup", "sector": "Government", "organisation": "MOSIP, national ID platform used by governments (not itself a government body)", "note": null}
+{"repo": "nationalarchives/ds-find-caselaw-docs", "sector": "Government", "organisation": "UK National Archives", "note": null}
+{"repo": "NatLabRockies/torc", "sector": "Government", "organisation": "National Laboratory of the Rockies, formerly NREL (US DOE)", "note": "workflow software"}
+{"repo": "nobid-consortium/payment-reference-documentation", "sector": "Government", "organisation": "NOBID consortium (EU large-scale pilot, wallet payments)", "note": null}
+{"repo": "opencadc/science-platform", "sector": "Government", "organisation": "Canadian Astronomy Data Centre (National Research Council Canada)", "note": null}
+{"repo": "ORNL/flowcept", "sector": "Government", "organisation": "Oak Ridge National Laboratory (US DOE)", "note": "workflow provenance software"}
+{"repo": "pagopa/pagopa-api", "sector": "Government", "organisation": "Italy, PagoPA S.p.A. (state-owned payments platform)", "note": null}
+{"repo": "proconnect-gouv/proconnect-identite", "sector": "Government", "organisation": "France, ProConnect (DINUM)", "note": null}
+{"repo": "refugies-info/karfur", "sector": "Government", "organisation": "France, refugies.info (interministerial delegation for refugees)", "note": null}
+{"repo": "spbgovbr-vlibras/vlibras-translator-api", "sector": "Government", "organisation": "Brazil, VLibras (federal government)", "note": null}
+{"repo": "swiyu-admin-ch/swiyu-issuer", "sector": "Government", "organisation": "Switzerland, federal e-ID (swiyu)", "note": null}
+{"repo": "swiyu-admin-ch/swiyu-verifier", "sector": "Government", "organisation": "Switzerland, federal e-ID (swiyu)", "note": null}
+{"repo": "TheMdTF/mdtf-public", "sector": "Government", "organisation": "Maryland Test Facility (US DHS Science and Technology)", "note": null}
+{"repo": "NSWC-Crane/C-PAT", "sector": "Military", "organisation": "Naval Surface Warfare Center Crane (US Navy)", "note": null}
+{"repo": "aignostics/python-sdk", "sector": "Healthcare", "organisation": "Aignostics (pathology)", "note": null}
+{"repo": "bihealth/reev", "sector": "Healthcare", "organisation": "Berlin Institute of Health", "note": null}
+{"repo": "cdisc-org/DDF-RA", "sector": "Healthcare", "organisation": "CDISC (clinical data standards)", "note": null}
+{"repo": "cytomine/cytomine", "sector": "Healthcare", "organisation": "Cytomine (digital pathology)", "note": null}
+{"repo": "DataBiosphere/consent", "sector": "Healthcare", "organisation": "Data Biosphere (biomedical data, Broad Institute)", "note": null}
+{"repo": "elexis/elexis-3-core", "sector": "Healthcare", "organisation": "Elexis (Swiss medical practice software)", "note": null}
+{"repo": "gematik/api-popp", "sector": "Healthcare", "organisation": "gematik, German national agency for digital health", "note": null}
+{"repo": "gematik/app-Authenticator", "sector": "Healthcare", "organisation": "gematik, German national agency for digital health", "note": null}
+{"repo": "gematik/app-Tiger", "sector": "Healthcare", "organisation": "gematik, German national agency for digital health", "note": null}
+{"repo": "gematik/spec-VSDM2", "sector": "Healthcare", "organisation": "gematik, German national agency for digital health", "note": null}
+{"repo": "gematik/zeta", "sector": "Healthcare", "organisation": "gematik, German national agency for digital health", "note": null}
+{"repo": "HealthIntersections/FHIRsmith", "sector": "Healthcare", "organisation": "Health Intersections (FHIR)", "note": null}
+{"repo": "informatici/openhospital-api", "sector": "Healthcare", "organisation": "Informatici Senza Frontiere, Open Hospital", "note": null}
+{"repo": "informatici/openhospital-ui", "sector": "Healthcare", "organisation": "Informatici Senza Frontiere, Open Hospital", "note": null}
+{"repo": "med-united/epa4all", "sector": "Healthcare", "organisation": "med-united, German healthcare IT community", "note": null}
+{"repo": "med-united/popp-smartphone-konnektor", "sector": "Healthcare", "organisation": "med-united, German healthcare IT community", "note": null}
+{"repo": "openregulatory/eudamed-api", "sector": "Healthcare", "organisation": "OpenRegulatory (medical device regulation)", "note": null}
+{"repo": "rvohealth/psychic", "sector": "Healthcare", "organisation": "RVO Health", "note": "a web framework's test application, not a health API"}
+{"repo": "Sage-Bionetworks/sage-monorepo", "sector": "Healthcare", "organisation": "Sage Bionetworks (biomedical research)", "note": null}
+{"repo": "tidepool-org/TidepoolApi", "sector": "Healthcare", "organisation": "Tidepool (diabetes data)", "note": null}
+{"repo": "uc-cdis/metadata-service", "sector": "Healthcare", "organisation": "University of Chicago Center for Translational Data Science (biomedical data)", "note": null}
+{"repo": "UMEssen/DICOM-RST", "sector": "Healthcare", "organisation": "University Medicine Essen", "note": null}
+{"repo": "varfish-org/mehari", "sector": "Healthcare", "organisation": "VarFish (clinical variant analysis, BIH)", "note": null}
+{"repo": "1inch/1inch-sdk-go", "sector": "Finance", "organisation": "1inch (crypto exchange)", "note": null}
+{"repo": "AbacatePay/documentation", "sector": "Finance", "organisation": "AbacatePay (payments)", "note": null}
+{"repo": "Adyen/adyen-openapi", "sector": "Finance", "organisation": "Adyen", "note": null}
+{"repo": "checkmarble/marble-backend", "sector": "Finance", "organisation": "Marble (fraud and AML for financial institutions)", "note": null}
+{"repo": "databolsahq/databolsa", "sector": "Finance", "organisation": "DataBolsa (market and credit data)", "note": null}
+{"repo": "enablebanking/open_banking_eidas_broker", "sector": "Finance", "organisation": "Enable Banking (open banking)", "note": null}
+{"repo": "finlabsuk/open-banking-connector", "sector": "Finance", "organisation": "Finlabs UK (open banking)", "note": null}
+{"repo": "finternet-io/specs", "sector": "Finance", "organisation": "Finternet", "note": null}
+{"repo": "formancehq/fctl", "sector": "Finance", "organisation": "Formance (financial ledger)", "note": null}
+{"repo": "guidewire-oss/fern-platform", "sector": "Finance", "organisation": "Guidewire (insurance software)", "note": "a test-reporting platform, not an insurance API"}
+{"repo": "interledger/open-payments-php", "sector": "Finance", "organisation": "Interledger Foundation (payments)", "note": null}
+{"repo": "interledger/rafiki", "sector": "Finance", "organisation": "Interledger Foundation (payments)", "note": null}
+{"repo": "jup-ag/docs", "sector": "Finance", "organisation": "Jupiter (crypto exchange)", "note": null}
+{"repo": "jup-ag/rfq-webhook-toolkit", "sector": "Finance", "organisation": "Jupiter (crypto exchange)", "note": null}
+{"repo": "Kucoin/kucoin-universal-sdk", "sector": "Finance", "organisation": "KuCoin (crypto exchange)", "note": null}
+{"repo": "LerianStudio/midaz", "sector": "Finance", "organisation": "Lerian (banking ledger)", "note": null}
+{"repo": "LerianStudio/midaz-sdk-golang", "sector": "Finance", "organisation": "Lerian (banking ledger)", "note": null}
+{"repo": "lightsparkdev/grid-api", "sector": "Finance", "organisation": "Lightspark (Bitcoin payments)", "note": null}
+{"repo": "mugraph-payments/mugraph", "sector": "Finance", "organisation": "Mugraph (payments)", "note": null}
+{"repo": "QuantConnect/Documentation", "sector": "Finance", "organisation": "QuantConnect (trading)", "note": null}
+{"repo": "revolut-engineering/revolut-openapi", "sector": "Finance", "organisation": "Revolut", "note": null}
+{"repo": "Snaplii-Inc/agent-to-merchant-payments", "sector": "Finance", "organisation": "Snaplii (payments)", "note": null}
+{"repo": "stellar/stellar-docs", "sector": "Finance", "organisation": "Stellar Development Foundation (payments network)", "note": null}
+{"repo": "tonkeeper/ton-console", "sector": "Finance", "organisation": "Tonkeeper (crypto wallet)", "note": null}
+{"repo": "tonkeeper/tonapi-js", "sector": "Finance", "organisation": "Tonkeeper (crypto wallet)", "note": null}
+{"repo": "trezor/blockbook", "sector": "Finance", "organisation": "Trezor (crypto wallet)", "note": null}
+{"repo": "ynab/ynab-sdk-js", "sector": "Finance", "organisation": "YNAB (personal finance)", "note": null}
+{"repo": "ynab/ynab-sdk-python", "sector": "Finance", "organisation": "YNAB (personal finance)", "note": null}
+{"repo": "Abblix/Oidc.Server.GettingStarted", "sector": "Security", "organisation": "Abblix (OpenID Connect)", "note": null}
+{"repo": "alpha-omega-security/scrutineer", "sector": "Security", "organisation": "OpenSSF Alpha-Omega", "note": null}
+{"repo": "caido/doc-developer", "sector": "Security", "organisation": "Caido (web security testing)", "note": null}
+{"repo": "cbomkit/cbomkit", "sector": "Security", "organisation": "CBOMkit (cryptography inventory)", "note": null}
+{"repo": "chaitin/MagicChat", "sector": "Security", "organisation": "Chaitin Tech", "note": null}
+{"repo": "chaitin/MonkeyCode", "sector": "Security", "organisation": "Chaitin Tech", "note": null}
+{"repo": "checkmarx-ts/checkmarx-python-sdk", "sector": "Security", "organisation": "Checkmarx", "note": null}
+{"repo": "confidential-containers/trustee", "sector": "Security", "organisation": "Confidential Containers (CNCF)", "note": null}
+{"repo": "Cosmian/kms", "sector": "Security", "organisation": "Cosmian (encryption)", "note": null}
+{"repo": "CycloneDX/transparency-exchange-api", "sector": "Security", "organisation": "OWASP CycloneDX", "note": null}
+{"repo": "DarkNavySecurity/web3-exploit-analysis", "sector": "Security", "organisation": "DarkNavy (security research)", "note": null}
+{"repo": "decentralized-identity/universal-registrar", "sector": "Security", "organisation": "Decentralized Identity Foundation", "note": null}
+{"repo": "decentralized-identity/universal-resolver", "sector": "Security", "organisation": "Decentralized Identity Foundation", "note": null}
+{"repo": "descope-sample-apps/descope-fastapi-sample-app", "sector": "Security", "organisation": "Descope (authentication), sample apps", "note": "sample application"}
+{"repo": "Devolutions/devolutions-gateway", "sector": "Security", "organisation": "Devolutions (privileged access)", "note": null}
+{"repo": "ferriskey/ferriskey", "sector": "Security", "organisation": "FerrisKey (identity)", "note": null}
+{"repo": "fingerprintjs/dotnet-sdk", "sector": "Security", "organisation": "Fingerprint (fraud detection)", "note": null}
+{"repo": "fingerprintjs/node-sdk", "sector": "Security", "organisation": "Fingerprint (fraud detection)", "note": null}
+{"repo": "fingerprintjs/openapi", "sector": "Security", "organisation": "Fingerprint (fraud detection)", "note": null}
+{"repo": "fingerprintjs/php-sdk", "sector": "Security", "organisation": "Fingerprint (fraud detection)", "note": null}
+{"repo": "fingerprintjs/python-sdk", "sector": "Security", "organisation": "Fingerprint (fraud detection)", "note": null}
+{"repo": "fortanix/salmiac", "sector": "Security", "organisation": "Fortanix", "note": null}
+{"repo": "FriendlyCaptcha/friendly-challenge", "sector": "Security", "organisation": "Friendly Captcha", "note": null}
+{"repo": "guacsec/trustify", "sector": "Security", "organisation": "GUAC (OpenSSF supply chain security)", "note": null}
+{"repo": "hoophq/hoop", "sector": "Security", "organisation": "hoop.dev (access gateway)", "note": null}
+{"repo": "hyperledger-identus/cloud-agent", "sector": "Security", "organisation": "Hyperledger Identus (identity)", "note": null}
+{"repo": "IntelligenceX/SDK", "sector": "Security", "organisation": "Intelligence X", "note": null}
+{"repo": "Keyfactor/signserver-ce", "sector": "Security", "organisation": "Keyfactor (PKI)", "note": null}
+{"repo": "mend/renovate-ce-ee", "sector": "Security", "organisation": "Mend.io", "note": null}
+{"repo": "MISP/misp-feedback", "sector": "Security", "organisation": "MISP (threat intelligence)", "note": null}
+{"repo": "openid/authzen", "sector": "Security", "organisation": "OpenID Foundation", "note": null}
+{"repo": "opentdf/platform", "sector": "Security", "organisation": "OpenTDF (data encryption)", "note": null}
+{"repo": "PaloAltoNetworks/pan.dev", "sector": "Security", "organisation": "Palo Alto Networks", "note": null}
+{"repo": "persona-id/persona-openapi", "sector": "Security", "organisation": "Persona (identity verification)", "note": null}
+{"repo": "pomerium/pomerium", "sector": "Security", "organisation": "Pomerium (identity-aware proxy)", "note": null}
+{"repo": "practisec/pwnedhub", "sector": "Security", "organisation": "PractiSec (security training)", "note": null}
+{"repo": "RedHatProductSecurity/aegis-ai", "sector": "Security", "organisation": "Red Hat Product Security", "note": null}
+{"repo": "RedHatProductSecurity/osim", "sector": "Security", "organisation": "Red Hat Product Security", "note": null}
+{"repo": "secunet-AG/hwaas", "sector": "Security", "organisation": "secunet Security Networks", "note": null}
+{"repo": "Security-Onion-Solutions/securityonion-docs", "sector": "Security", "organisation": "Security Onion Solutions", "note": null}
+{"repo": "seontechnologies/playwright-utils", "sector": "Security", "organisation": "SEON (fraud prevention)", "note": "a test utility's sample application"}
+{"repo": "snyk/go-application-framework", "sector": "Security", "organisation": "Snyk", "note": null}
+{"repo": "spiffe/tornjak", "sector": "Security", "organisation": "SPIFFE (CNCF workload identity)", "note": null}
+{"repo": "strongdm/cxdb", "sector": "Security", "organisation": "StrongDM (access)", "note": null}
+{"repo": "teamhanko/docs", "sector": "Security", "organisation": "Hanko (passkeys)", "note": null}
+{"repo": "teamhanko/passkeys", "sector": "Security", "organisation": "Hanko (passkeys)", "note": null}
+{"repo": "zitadel/nextgen", "sector": "Security", "organisation": "ZITADEL (identity)", "note": null}
