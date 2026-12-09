@@ -1,0 +1,1508 @@
+{
+  "date": "2026-10-25",
+  "tools": [
+    {
+      "name": "swagger-parser",
+      "label": "@apidevtools/swagger-parser",
+      "version": "13.1.0"
+    },
+    {
+      "name": "readme-openapi-parser",
+      "label": "@readme/openapi-parser",
+      "version": "9.1.0"
+    },
+    {
+      "name": "redocly",
+      "label": "@redocly/openapi-core",
+      "version": "2.62.1"
+    },
+    {
+      "name": "prance",
+      "label": "prance",
+      "version": "26.7.19.0"
+    },
+    {
+      "name": "openapi-generator",
+      "label": "openapi-generator",
+      "version": "7.26.0"
+    },
+    {
+      "name": "oasdiff",
+      "label": "oasdiff",
+      "version": "1.33.0"
+    },
+    {
+      "name": "openapi-changes",
+      "label": "openapi-changes",
+      "version": "0.2.12"
+    }
+  ],
+  "results": [
+    {
+      "case": "dif-001-request-property-becomes-required",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "dif-002-optional-request-property-added",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "dif-003-response-enum-value-added",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "fail",
+          "reasons": [
+            "reported not breaking, expected the opposite"
+          ]
+        }
+      }
+    },
+    {
+      "case": "dif-004-request-enum-value-added",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "dif-005-inline-schema-moved-to-a-component",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "dif-006-nullable-rewritten-as-a-type-array",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "fail",
+          "reasons": [
+            "reported breaking, expected the opposite"
+          ]
+        },
+        "openapi-changes": {
+          "outcome": "fail",
+          "reasons": [
+            "reported breaking, expected the opposite"
+          ]
+        }
+      }
+    },
+    {
+      "case": "dif-007-request-exclusive-minimum-raised",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "dif-008-response-property-becomes-nullable",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "dif-009-request-property-becomes-nullable",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "fail",
+          "reasons": [
+            "reported breaking, expected the opposite"
+          ]
+        }
+      }
+    },
+    {
+      "case": "dif-010-required-added-next-to-a-ref",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "fail",
+          "reasons": [
+            "reported not breaking, expected the opposite"
+          ]
+        }
+      }
+    },
+    {
+      "case": "dif-011-ref-replaced-by-an-inline-schema-that-adds-required",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "fail",
+          "reasons": [
+            "reported not breaking, expected the opposite"
+          ]
+        }
+      }
+    },
+    {
+      "case": "dif-012-ref-pointed-at-a-schema-with-a-different-type",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "fail",
+          "reasons": [
+            "reported not breaking, expected the opposite"
+          ]
+        }
+      }
+    },
+    {
+      "case": "dif-013-ref-replaced-in-a-description-with-a-reference-cycle",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "fail",
+          "reasons": [
+            "reported not breaking, expected the opposite"
+          ]
+        }
+      }
+    },
+    {
+      "case": "gen-001-type-array-with-null",
+      "kind": "codegen",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "gen-002-nullable-in-3-0",
+      "kind": "codegen",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "gen-003-const",
+      "kind": "codegen",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "gen-004-numeric-exclusive-minimum",
+      "kind": "codegen",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "gen-005-prefix-items",
+      "kind": "codegen",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "gen-006-ref-with-description",
+      "kind": "codegen",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "gen-007-null-in-enum",
+      "kind": "codegen",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "gen-008-multiple-types",
+      "kind": "codegen",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "gen-009-discriminator-mapping",
+      "kind": "codegen",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "gen-010-oneof-distinguished-by-const",
+      "kind": "codegen",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "fail",
+          "reasons": [
+            "Pet: cannot load {\"kind\":\"cat\",\"name\":\"Tom\"}: ValueError: Multiple matches found when deserializing the JSON string into Pet with oneOf schemas: Cat, Dog. Details:",
+            "Pet: cannot load {\"kind\":\"dog\",\"name\":\"Rex\"}: ValueError: Multiple matches found when deserializing the JSON string into Pet with oneOf schemas: Cat, Dog. Details:"
+          ]
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "gen-011-nullable-ref-with-anyof",
+      "kind": "codegen",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "gen-012-pattern-starting-with-slash",
+      "kind": "codegen",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "fail",
+          "reasons": [
+            "Link: cannot load {\"self\":\"/health_question_definition/21\"}: ValidationError: 1 validation error for Link",
+            "Link: cannot load {\"self\":\"/pub/health_question_definition/21\"}: ValidationError: 1 validation error for Link"
+          ]
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-001-relative-ref-to-another-file",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-002-relative-ref-uses-the-referring-file",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-003-id-sets-the-base-uri",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "error",
+          "reasons": [
+            "Error downloading https://example.com/schemas/tag: HTTP ERROR 404"
+          ]
+        },
+        "redocly": {
+          "outcome": "fail",
+          "reasons": [
+            "/components/schemas/Pet: reference left unresolved: /components/schemas/tag"
+          ]
+        },
+        "prance": {
+          "outcome": "fail",
+          "reasons": [
+            "/components/schemas/Pet: rejects {\"tag\":{\"label\":\"good\"}}, which it must accept",
+            "/components/schemas/Pet: accepts {\"tag\":{\"colour\":\"red\"}}, which it must reject"
+          ]
+        },
+        "openapi-generator": {
+          "outcome": "fail",
+          "reasons": [
+            "/components/schemas/Pet: reference left unresolved: /components/schemas/tag"
+          ]
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-004-ref-siblings-apply-in-3-1",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "fail",
+          "reasons": [
+            "/components/schemas/Item: accepts {\"name\":\"a\"}, which it must reject"
+          ]
+        },
+        "readme-openapi-parser": {
+          "outcome": "fail",
+          "reasons": [
+            "/components/schemas/Item: accepts {\"name\":\"a\"}, which it must reject"
+          ]
+        },
+        "redocly": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "fail",
+          "reasons": [
+            "/components/schemas/Item: accepts {\"id\":1}, which it must reject"
+          ]
+        },
+        "openapi-generator": {
+          "outcome": "fail",
+          "reasons": [
+            "/components/schemas/Item: accepts {\"id\":1}, which it must reject"
+          ]
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-005-ref-siblings-ignored-in-3-0",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "fail",
+          "reasons": [
+            "/components/schemas/Item: rejects {\"id\":1}, which it must accept",
+            "/components/schemas/Item: accepts {\"name\":\"a\"}, which it must reject"
+          ]
+        },
+        "readme-openapi-parser": {
+          "outcome": "fail",
+          "reasons": [
+            "/components/schemas/Item: rejects {\"id\":1}, which it must accept",
+            "/components/schemas/Item: accepts {\"name\":\"a\"}, which it must reject"
+          ]
+        },
+        "redocly": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-006-json-pointer-escapes",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-007-internal-ref-in-a-referenced-file",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-008-reference-cycle",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "error",
+          "reasons": [
+            "ResolutionError: Recursion reached limit of 1 trying to resolve \"cases/resolve/res-008-reference-cycle/spec/openapi.yaml#/components/schemas/Node\"!"
+          ]
+        },
+        "openapi-generator": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-009-path-item-ref",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-010-percent-encoded-pointer",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "error",
+          "reasons": [
+            "ResolutionError: Cannot resolve reference \"cases/resolve/res-010-percent-encoded-pointer/spec/openapi.yaml#/paths/~1pets~1%7BpetId%7D/put/requestBody/content/application~1json/schema\": 'Object at \"/paths\" does not contain key: /pets/%7BpetId%7D'"
+          ]
+        },
+        "openapi-generator": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-011-object-type-kept",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "fail",
+          "reasons": [
+            "/components/schemas/Pet: accepts \"Rex\", which it must reject",
+            "/components/schemas/Pet: accepts [1,2], which it must reject"
+          ]
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-012-type-array-kept",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "fail",
+          "reasons": [
+            "/components/schemas/Domain/properties/gitBranch: rejects null, which it must accept"
+          ]
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-013-exclusive-bounds-kept",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "fail",
+          "reasons": [
+            "/components/schemas/Mass: rejects 0.5, which it must accept",
+            "/components/schemas/Mass: rejects 99.5, which it must accept"
+          ]
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-014-typeless-schema-in-another-file",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "fail",
+          "reasons": [
+            "/paths/~1variables/get/responses/200/content/application~1json/schema/items/properties/example: rejects \"John Doe\", which it must accept",
+            "/paths/~1variables/get/responses/200/content/application~1json/schema/items/properties/example: rejects 3, which it must accept",
+            "/paths/~1variables/get/responses/200/content/application~1json/schema/items/properties/example: rejects true, which it must accept",
+            "/paths/~1variables/get/responses/200/content/application~1json/schema/items/properties/example: rejects [\"a\"], which it must accept",
+            "/paths/~1variables/get/responses/200/content/application~1json/schema/items: rejects {\"name\":\"n\",\"example\":\"John Doe\"}, which it must accept"
+          ]
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-015-required-only-oneof-kept",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "fail",
+          "reasons": [
+            "/components/schemas/Command: rejects {\"command\":\"ls\"}, which it must accept",
+            "/components/schemas/Command: rejects {\"argv\":[\"ls\",\"-la\"]}, which it must accept"
+          ]
+        },
+        "oasdiff": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    }
+  ]
+}
