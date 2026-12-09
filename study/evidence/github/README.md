@@ -89,8 +89,7 @@ Searched on 2026-10-11 with the GitHub issue search API, in OpenAPITools/openapi
 (`is:issue`): `exclusiveMinimum 3.1`, `exclusiveMinimum`, `nullable 3.1`, `type null 3.1`,
 `oneOf required`, `empty oneOf`, `type object added`, `3.1 type object`. No issue in the first
 results describes these behaviors of the OpenAPI document generator. Related issues about 3.1 null
-handling in other generators exist (#24520, #25176, #23866). The search was not exhaustive; check
-again before filing.
+handling in other generators exist (#24520, #25176, #23866). The search was not exhaustive.
 
 ## Not checked
 

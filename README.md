@@ -9,8 +9,7 @@ sibling keywords is read in 3.0 versus 3.1, which instances a generated model ca
 changes count as breaking. This suite checks those behaviors against the text of the OpenAPI
 Specification.
 
-Status: private work in progress. No license yet. The command-line tool and Python package are
-named `oasbench`.
+The command-line tool and Python package are named `oasbench`.
 
 ## Results
 
@@ -55,3 +54,7 @@ oasbench validate          # check every case.json
 oasbench run               # run every tool on every case it supports
 oasbench run --tool oasdiff --only diff-00
 ```
+
+## License
+
+Apache License 2.0. See [LICENSE](LICENSE).

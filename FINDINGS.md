@@ -1,12 +1,9 @@
 # Findings, 2026-10-11 (updated after the corpus studies and the provider study of 2026-10-25)
 
-Private notes. Every finding below was reproduced from the raw tool output, not only from the
-judge's verdict, with the versions pinned in `tools.json`. Nothing has been filed.
+Every finding below was reproduced from the raw tool output, not only from the judge's verdict,
+with the versions pinned in `tools.json`. Each case directory named here is a reproducer.
 
-Before filing anything: search the tracker again by hand (GitHub search was coarse), re-run against
-the tool's main branch, and link the case directory as the reproducer.
-
-## openapi-generator 7.26.0 (target: the Python generator's technical committee)
+## openapi-generator 7.26.0
 
 Ordered by what the corpus study ([study/RESULTS.md](study/RESULTS.md)) shows in real descriptions.
 
@@ -15,7 +12,7 @@ Ordered by what the corpus study ([study/RESULTS.md](study/RESULTS.md)) shows in
 descriptions lose `type: object`, in every 3.1 description with object schemas from all seven
 providers that have one. Other types are kept. Python models are not affected; anyone who
 normalizes or bundles a 3.1 description with openapi-generator gets object schemas that accept
-any value. Likely upstream in swagger-parser's 3.1 serialization; check there before filing.
+any value. Likely upstream in swagger-parser's 3.1 serialization.
 
 **G2. 3.1 type arrays are rewritten as `nullable`** (`res-012`). `type: [string, "null"]` comes out
 as `type: string, nullable: true`, which in a 3.1 document no longer allows `null` (vercel.com
@@ -31,7 +28,7 @@ classes or modules it never defines (`NameError: name 'IntegrationType' is not d
 `ModuleNotFoundError: oac_client.models.account_balance_amounts`), or fails to evaluate its own
 type annotations (`Unable to evaluate type annotation 'Optional[Annotated[List[Problem], ...]]'`,
 with both pydantic 2.11 and 2.14). Affected: biapi.pro, codat.io (3 APIs), cpy.re/peertube,
-rebilly.com, twitter.com. Each needs its own minimal reproducer before filing.
+rebilly.com, twitter.com. These are not yet reduced to minimal reproducers.
 
 **G5. Python client cannot load either branch of a oneOf distinguished by const** (`gen-010`).
 `const: cat` is typed `Any`, so a payload matches both branches and `from_dict` raises "Multiple
@@ -83,7 +80,7 @@ field annotated `NoneType` (amazonaws.com forecast). Two descriptions stop gener
 "Codegen Property not yet supported in getPydanticType" (brex.io, plaid.com), and 11 larger than
 3 MiB stop at SnakeYAML's default code-point limit.
 
-## OpenAPI Initiative (target: the conformance gap)
+## OpenAPI Specification
 
 - **No definition of a breaking change.** The diff cases are `derived` from schema containment
   because the specification has none. The two tools disagree on 4 of 10 cases, and on 31 of 92
