@@ -80,7 +80,7 @@ def render_markdown(scorecard: Scorecard) -> str:
             _row([f"`{case.id}`", *(SYMBOLS[scorecard.verdicts[case.id][t.name].outcome] for t in tools)])
         )
     details = [
-        f"- `{case.id}` · **{tool.label}**: " + "; ".join(verdict.reasons)
+        f"- `{case.id}` · **{tool.label}**: " + _escape("; ".join(verdict.reasons))
         for case in scorecard.cases
         for tool in tools
         if (verdict := scorecard.verdicts[case.id][tool.name]).outcome in (Outcome.FAIL, Outcome.ERROR)
@@ -97,6 +97,11 @@ def render_text(scorecard: Scorecard) -> str:
         + "  ".join(f"{kind} {_fraction(*scorecard.tally(tool.name, kind))}" for kind in KINDS)
         for tool in scorecard.tools
     )
+
+
+def _escape(text: str) -> str:
+    """Keep tool messages literal: GitHub reads ``~`` (as in JSON Pointer ``~1``) as strikethrough."""
+    return text.replace("~", "\\~")
 
 
 def _fraction(passed: int, applicable: int) -> str:

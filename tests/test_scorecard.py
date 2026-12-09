@@ -45,3 +45,14 @@ def test_json_round_trips_outcomes() -> None:
     data = scorecard().to_dict()
 
     assert data["results"][0]["verdicts"]["x"] == {"outcome": "fail", "reasons": ["/a: rejects 1"]}
+
+
+def test_failure_details_escape_tildes() -> None:
+    card = scorecard()
+    verdicts = {
+        **card.verdicts,
+        "res-001-a": {"x": Verdict(Outcome.FAIL, ("/paths/~1pets~1{id}: rejects 1",))},
+    }
+    text = render_markdown(Scorecard(card.date, card.tools, card.cases, verdicts))
+
+    assert "**Tool X**: /paths/\\~1pets\\~1{id}: rejects 1" in text
