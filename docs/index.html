@@ -528,7 +528,7 @@ code, pre { font-family: var(--code); }
       <p data-reveal style="--i:1"><b>Three kinds of work.</b> Resolve cases ask whether the resolved document means what the source documents mean. Codegen cases ask whether a generated model loads every instance its schema accepts. Diff cases ask whether a change between two descriptions is breaking.</p>
       <p data-reveal style="--i:2"><b>Judged by the text.</b> Every case quotes the sentence of the specification its expectation follows from. A reference validator checks the instances the schema must accept and reject. Where the specification is silent, the case is marked derived, never a violation.</p>
       <p data-reveal style="--i:3"><b>Cases from the field.</b> 40 cases, each written to isolate one rule. Seven of them were found by running the tools on 4,211 real descriptions from the APIs.guru directory and from GitHub, where they broke in ways no one had written a case for.</p>
-      <p data-reveal style="--i:4"><b>Where it stands.</b> Last scored on <span data-scored-date>25 October 2026</span> against seven tools at pinned versions, and FastMCP, added since, on 28 November 2026. Work in progress: the command-line tool and the Python package are named <code>oasbench</code>. Fixes it led to are going upstream, and one has shipped.</p>
+      <p data-reveal style="--i:4"><b>Where it stands.</b> Last scored on <span data-scored-date>25 October 2026</span> against seven tools at pinned versions, and FastMCP, added since, on 28 November 2026. Work in progress: the command-line tool and the Python package are named <code>oasbench</code>. Four fixes it led to have shipped upstream, in libopenapi and oasdiff/yaml3.</p>
     </div>
   </div>
 </section>
@@ -811,7 +811,7 @@ code, pre { font-family: var(--code); }
   <div class="grid fx-head">
     <div class="fx-intro" data-reveal>
       <h2 class="h2" id="fixed-title">Fixed upstream</h2>
-      <p>Running the bench led to fixes in the tools themselves. The maintainers reviewed, measured and merged them; their words are quoted as they wrote them. Work that is not in a release yet is dashed.</p>
+      <p>Running the bench led to fixes in the libraries the tools are built on. Four have shipped; each is listed below with the release it is in.</p>
     </div>
     <figure class="fx-quote" data-reveal style="--i:1">
       <blockquote><p>I ran stripe.yaml against a copy with 300 breaking edits and got back zero. Zero. &hellip; Fixed. All 300 show up now.</p></blockquote>
@@ -838,45 +838,22 @@ code, pre { font-family: var(--code); }
 
   <div class="fx-block fx-split">
     <div data-reveal>
-      <h3 class="fx-h">What #667 and #668 do to openapi-changes&rsquo; score</h3>
-      <p class="fx-note">Diff cases passed, out of 13. The three it gains are <code>dif-011</code> to <code>dif-013</code>, the cases written for these two bugs.</p>
-      <svg class="fx-step" viewBox="0 0 560 190" role="img" aria-label="openapi-changes passes 6 of 13 diff cases on release 0.2.12, and 9 of 13 on a branch with libopenapi pull requests 667 and 668. The next release is not scored yet.">
-        <line class="g" x1="44" y1="30" x2="550" y2="30"/><line class="g" x1="44" y1="78" x2="550" y2="78"/><line class="g" x1="44" y1="126" x2="550" y2="126"/><line class="b" x1="44" y1="156" x2="550" y2="156"/>
-        <text class="t" x="34" y="35" text-anchor="end">13</text><text class="t" x="34" y="83" text-anchor="end">9</text><text class="t" x="34" y="131" text-anchor="end">6</text>
-        <path class="s" d="M84 126 H284"/><path class="s d" d="M284 126 V78 H470"/>
-        <circle class="p" cx="84" cy="126" r="6"/><circle class="o" cx="284" cy="78" r="6"/><circle class="o q" cx="470" cy="78" r="6"/>
-        <text class="v" x="84" y="114" text-anchor="middle">6</text><text class="v" x="284" y="66" text-anchor="middle">9</text>
-        <text class="t" x="84" y="180" text-anchor="middle">0.2.12, released</text><text class="t" x="284" y="180" text-anchor="middle">#667 and #668, branch</text><text class="t" x="470" y="180" text-anchor="middle">next release</text>
-      </svg>
+      <h3 class="fx-h">Measured on real descriptions</h3>
+      <p class="fx-note">openapi-changes 0.2.12 built with libopenapi before and after each fix. openapi-changes has shipped these fixes since v0.4.1, which is not scored here yet.</p>
     </div>
     <div class="fx-cos">
       <div class="fx-co">
         <p class="fx-name">Stripe</p>
         <p class="fx-what">The online payments platform. Its public description has schemas that refer to each other in loops, which is where the tool lost track.</p>
-        <div class="fx-bar" role="img" aria-label="87 shown before the fixes, 320 more with pull request 667, 117 more with pull request 668 in review"><span class="fx-miss" style="width:16.6%"></span><span class="fx-got" style="width:61.1%"></span><span class="fx-pend" style="width:22.3%"></span></div>
-        <p class="fx-cap">Breaking changes openapi-changes finds between Stripe&rsquo;s January 2024 and September 2026 versions: <b>87</b> before the fixes, <b>407</b> with #667 (in libopenapi v0.41.7, not yet in an openapi-changes release), <b>524</b> with #668 (in review). Before the fixes it showed 87 of the 524 it now finds.</p>
-      </div>
-      <div class="fx-co">
-        <p class="fx-name">Adyen</p>
-        <p class="fx-what">The payments processor. Several versions of its Checkout, Payment and Payout descriptions use a valid YAML form that Go&rsquo;s YAML parsers rejected.</p>
-        <div class="fx-bar" role="img" aria-label="65 of 95 descriptions load today, all 95 with the yaml3 fix, pending"><span class="fx-miss" style="width:68.4%"></span><span class="fx-pend" style="width:31.6%"></span></div>
-        <p class="fx-cap">Adyen descriptions oasdiff can read: <b>65 of 95</b> today, <b>95 of 95</b> with yaml3 #18 (verified by the maintainer, not yet merged). Codat and Amadeus gain one each.</p>
-        <div class="fx-bar" role="img" aria-label="508 breaking changes found today, 765 with the 668 branch" style="margin-top:18px"><span class="fx-miss" style="width:66.4%"></span><span class="fx-pend" style="width:33.6%"></span></div>
-        <p class="fx-cap">Breaking changes openapi-changes finds across 36 pairs of consecutive Adyen versions: <b>508</b> today, <b>765</b> with the #668 branch.</p>
+        <div class="fx-bar" role="img" aria-label="87 breaking changes shown before the fix, 320 more with pull request 667"><span class="fx-miss" style="width:21.4%"></span><span class="fx-got" style="width:78.6%"></span></div>
+        <p class="fx-cap">Breaking changes openapi-changes finds between Stripe&rsquo;s January 2024 and September 2026 versions: <b>87</b> before the fix, <b>407</b> with #667, in libopenapi v0.41.7.</p>
+        <p class="fx-legend" style="margin-top:12px"><span class="k fx-miss"></span>shown before <span class="k fx-got"></span>caught by the fix</p>
       </div>
       <div class="fx-co">
         <p class="fx-name">DocuSign</p>
         <p class="fx-what">The e-signature company. libopenapi keeps a copy of its API description as a speed test.</p>
-        <div class="fx-bar" role="img" aria-label="Time to compare falls from 203 to 99 milliseconds, pending"><span class="fx-miss" style="width:51%"></span><span class="fx-pend" style="width:49%"></span></div>
-        <p class="fx-cap">Comparing it with itself: <b>203 ms</b> and 342 MB today, <b>99 ms</b> and 155 MB with #670 (open).</p>
+        <p class="fx-cap">Comparing it with itself: <b>203 ms</b> and 342 MB before, <b>99 ms</b> and 155 MB with #670, in libopenapi v0.41.8.</p>
       </div>
-      <div class="fx-co">
-        <p class="fx-name">Google and Microsoft</p>
-        <p class="fx-what">Their API descriptions as collected in the APIs.guru directory, compared version to version.</p>
-        <p class="fx-cap">Breaking changes openapi-changes finds over 45 pairs of Google versions: <b>4,762</b> today, <b>4,790</b> with libopenapi v0.41.7, <b>4,868</b> with the #668 branch. Over 10 pairs of Microsoft versions: <b>800</b> today, <b>832</b> with the #668 branch.</p>
-      </div>
-      <p class="fx-legend"><span class="k fx-miss"></span>shown before <span class="k fx-got"></span>caught by a released fix <span class="k fx-pend"></span>not yet released</p>
-      <p class="fx-note">The #668 branch numbers on Adyen, Google and Microsoft include one further change, made locally and not yet pushed to the pull request. A released library means openapi-changes was built with it; no openapi-changes release uses it yet.</p>
     </div>
   </div>
 
@@ -885,27 +862,24 @@ code, pre { font-family: var(--code); }
     <h3 class="fx-h">The record</h3>
     <ul class="fx-rec" id="fx-rec">
       <li>
-        <div class="fx-rec-main"><p><a class="link" href="https://github.com/pb33f/libopenapi/pull/667">libopenapi #667</a>, fixes <a class="link" href="https://github.com/pb33f/libopenapi/issues/662">#662</a>: circular references only flag schemas on a loop</p>
-        <p class="fx-said">&ldquo;Great find, and a great write-up.&rdquo; Dave Shanley</p></div>
+        <div class="fx-rec-main"><p><a class="link" href="https://github.com/pb33f/libopenapi/pull/667">libopenapi #667</a>, fixes <a class="link" href="https://github.com/pb33f/libopenapi/issues/662">#662</a>: circular references only flag schemas on a loop</p></div>
         <span class="fx-st fx-st--done">Merged 24 Oct, in v0.41.7</span>
       </li>
       <li>
-        <div class="fx-rec-main"><p><a class="link" href="https://github.com/pb33f/libopenapi/pull/668">libopenapi #668</a>, fixes <a class="link" href="https://github.com/pb33f/libopenapi/issues/663">#663</a>: compare the schema behind a changed <code>$ref</code></p>
-        <p class="fx-said">&ldquo;Right direction. A breaking change hidden behind a $ref swap is exactly what openapi-changes should catch.&rdquo; Dave Shanley</p></div>
-        <span class="fx-st">In review</span>
+        <div class="fx-rec-main"><p><a class="link" href="https://github.com/pb33f/libopenapi/pull/668">libopenapi #668</a>, fixes <a class="link" href="https://github.com/pb33f/libopenapi/issues/663">#663</a>: compare the schema behind a changed <code>$ref</code></p></div>
+        <span class="fx-st fx-st--done">Shipped via #686, in v0.42.0</span>
       </li>
       <li>
-        <div class="fx-rec-main"><p><a class="link" href="https://github.com/oasdiff/yaml3/pull/18">oasdiff/yaml3 #18</a>, for <a class="link" href="https://github.com/oasdiff/oasdiff/issues/1356">oasdiff #1356</a>: accept a tab after a block scalar&rsquo;s indentation</p>
-        <p class="fx-said">&ldquo;Reviewed and verified independently, CI is green now too&rdquo; Reuven Harrison, maintainer of oasdiff</p></div>
-        <span class="fx-st">Verified, not merged</span>
+        <div class="fx-rec-main"><p><a class="link" href="https://github.com/pb33f/libopenapi/pull/670">libopenapi #670</a>: reuse a reference&rsquo;s quick hash before building its schema</p></div>
+        <span class="fx-st fx-st--done">Merged 27 Oct, in v0.41.8</span>
       </li>
       <li>
-        <div class="fx-rec-main"><p><a class="link" href="https://github.com/pb33f/libopenapi/pull/670">libopenapi #670</a>, fixes <a class="link" href="https://github.com/pb33f/libopenapi/issues/669">#669</a>: reuse a reference&rsquo;s quick hash before building its schema</p></div>
-        <span class="fx-st">Open</span>
+        <div class="fx-rec-main"><p><a class="link" href="https://github.com/oasdiff/yaml3/pull/18">oasdiff/yaml3 #18</a>, for oasdiff <a class="link" href="https://github.com/oasdiff/oasdiff/issues/1356">#1356</a>: accept a tab after a block scalar&rsquo;s indentation</p></div>
+        <span class="fx-st fx-st--done">Merged 26 Oct</span>
       </li>
       <li>
         <div class="fx-rec-main"><p><a class="link" href="https://github.com/yaml/go-yaml/pull/453">yaml/go-yaml #453</a>: the same tab fix for version 3, at the oasdiff maintainer&rsquo;s request</p></div>
-        <span class="fx-st">Open</span>
+        <span class="fx-st">Not merged: v3 takes security fixes only</span>
       </li>
     </ul>
     </div>
