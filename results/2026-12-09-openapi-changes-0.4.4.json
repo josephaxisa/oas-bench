@@ -1,0 +1,460 @@
+{
+  "date": "2026-12-09",
+  "tools": [
+    {
+      "name": "openapi-changes",
+      "label": "openapi-changes",
+      "version": "0.4.4"
+    }
+  ],
+  "results": [
+    {
+      "case": "dif-001-request-property-becomes-required",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "dif-002-optional-request-property-added",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "dif-003-response-enum-value-added",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "fail",
+          "reasons": [
+            "reported not breaking, expected the opposite"
+          ]
+        }
+      }
+    },
+    {
+      "case": "dif-004-request-enum-value-added",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "dif-005-inline-schema-moved-to-a-component",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "dif-006-nullable-rewritten-as-a-type-array",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "fail",
+          "reasons": [
+            "reported breaking, expected the opposite"
+          ]
+        }
+      }
+    },
+    {
+      "case": "dif-007-request-exclusive-minimum-raised",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "dif-008-response-property-becomes-nullable",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "dif-009-request-property-becomes-nullable",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "fail",
+          "reasons": [
+            "reported breaking, expected the opposite"
+          ]
+        }
+      }
+    },
+    {
+      "case": "dif-010-required-added-next-to-a-ref",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "fail",
+          "reasons": [
+            "reported not breaking, expected the opposite"
+          ]
+        }
+      }
+    },
+    {
+      "case": "dif-011-ref-replaced-by-an-inline-schema-that-adds-required",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "dif-012-ref-pointed-at-a-schema-with-a-different-type",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "dif-013-ref-replaced-in-a-description-with-a-reference-cycle",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "gen-001-type-array-with-null",
+      "kind": "codegen",
+      "status": "normative",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "gen-002-nullable-in-3-0",
+      "kind": "codegen",
+      "status": "normative",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "gen-003-const",
+      "kind": "codegen",
+      "status": "normative",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "gen-004-numeric-exclusive-minimum",
+      "kind": "codegen",
+      "status": "normative",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "gen-005-prefix-items",
+      "kind": "codegen",
+      "status": "normative",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "gen-006-ref-with-description",
+      "kind": "codegen",
+      "status": "normative",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "gen-007-null-in-enum",
+      "kind": "codegen",
+      "status": "normative",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "gen-008-multiple-types",
+      "kind": "codegen",
+      "status": "normative",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "gen-009-discriminator-mapping",
+      "kind": "codegen",
+      "status": "normative",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "gen-010-oneof-distinguished-by-const",
+      "kind": "codegen",
+      "status": "normative",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "gen-011-nullable-ref-with-anyof",
+      "kind": "codegen",
+      "status": "normative",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "gen-012-pattern-starting-with-slash",
+      "kind": "codegen",
+      "status": "normative",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-001-relative-ref-to-another-file",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-002-relative-ref-uses-the-referring-file",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-003-id-sets-the-base-uri",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-004-ref-siblings-apply-in-3-1",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-005-ref-siblings-ignored-in-3-0",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-006-json-pointer-escapes",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-007-internal-ref-in-a-referenced-file",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-008-reference-cycle",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-009-path-item-ref",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-010-percent-encoded-pointer",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-011-object-type-kept",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-012-type-array-kept",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-013-exclusive-bounds-kept",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-014-typeless-schema-in-another-file",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-015-required-only-oneof-kept",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "openapi-changes": {
+          "outcome": "n/a",
+          "reasons": []
+        }
+      }
+    }
+  ]
+}

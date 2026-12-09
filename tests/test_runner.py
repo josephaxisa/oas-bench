@@ -67,6 +67,7 @@ def test_run_scores_unsupported_kinds_as_not_applicable(make_case: MakeCase) -> 
 
 def test_serve_strips_local_checkout_prefix_from_case_paths(monkeypatch: object, capsys: object) -> None:
     import io
+
     from oasbench.adapters import serve
 
     monkeypatch.setattr(sys, "stdin", io.StringIO("{}"))  # type: ignore[attr-defined]

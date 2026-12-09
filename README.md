@@ -13,7 +13,9 @@ The command-line tool and Python package are named `oasbench`.
 
 ## Results
 
-37 cases, scored on 2026-10-11 ([full scorecard](results/latest.md), [findings](FINDINGS.md)):
+The suite now has 40 cases: `dif-011` through `dif-013` were added on 2026-10-18, bringing the diff
+kind to 13 cases. The table below is the initial 37-case baseline, scored on 2026-10-11
+([full scorecard](results/latest.md), [findings](FINDINGS.md)), so its diff column is out of 10:
 
 | Tool | Version | resolve | codegen | diff |
 | --- | --- | ---: | ---: | ---: |
@@ -27,6 +29,13 @@ The command-line tool and Python package are named `oasbench`.
 
 FastMCP 4.2.6 (`from_openapi`), added later, passes 5 / 15 resolve cases
 ([scorecard of 2026-11-28](results/2026-11-28-fastmcp-4.2.6.md)).
+
+Latest rescores (2026-12-09, all 13 diff cases): oasdiff 1.42.0 passes 13 / 13
+([scorecard](results/2026-12-09-oasdiff-1.42.0.md)). Cross-version 3.0-to-3.1 pairs
+(`dif-006`) are now run with `--auto-upgrade`, as oasdiff's
+[docs/OPENAPI-31.md](https://github.com/oasdiff/oasdiff/blob/main/docs/OPENAPI-31.md) requires;
+same-version pairs keep the default flags. openapi-changes 0.4.4 passes 9 / 13
+([scorecard](results/2026-12-09-openapi-changes-0.4.4.md)).
 
 A corpus study checks the same behaviors on 1,953 real descriptions from the APIs.guru
 directory ([protocol](study/README.md), [results](study/RESULTS.md)). Three of the cases came

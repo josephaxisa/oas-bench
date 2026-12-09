@@ -3,7 +3,9 @@
     python -m oasbench.adapters.diff_tools {oasdiff | openapi-changes} <binary>
 
 oasdiff: breaking when ``oasdiff breaking`` reports a change at level ERR (3). WARN marks a
-change as potentially breaking and is not counted.
+change as potentially breaking and is not counted. Default flags are used, except that
+``--auto-upgrade`` is passed when the two specs declare different OAS minor versions (e.g. 3.0
+against 3.1), as oasdiff's docs/OPENAPI-31.md requires for cross-version comparisons.
 openapi-changes: breaking when its report counts a breaking change in any section.
 """
 
@@ -15,11 +17,32 @@ import sys
 from collections.abc import Callable
 from typing import Any
 
+import yaml
+
 from oasbench.adapters import serve
 
 
+def oas_minor_version(path: str) -> tuple[int, int] | None:
+    """The (major, minor) of a description's top-level ``openapi`` field, or None if absent."""
+    with open(path, encoding="utf-8") as handle:
+        document = yaml.safe_load(handle)
+    version = document.get("openapi") if isinstance(document, dict) else None
+    parts = str(version).split(".") if version is not None else []
+    try:
+        return int(parts[0]), int(parts[1])
+    except (IndexError, ValueError):
+        return None
+
+
+def oasdiff_command(binary: str, old: str, new: str) -> list[str]:
+    command = [binary, "breaking", old, new, "--format", "json"]
+    if oas_minor_version(old) != oas_minor_version(new):
+        command.append("--auto-upgrade")
+    return command
+
+
 def oasdiff(binary: str, old: str, new: str) -> bool:
-    changes = json.loads(_run([binary, "breaking", old, new, "--format", "json"]) or "[]")
+    changes = json.loads(_run(oasdiff_command(binary, old, new)) or "[]")
     return any(change.get("level") == 3 for change in changes)
 
 
