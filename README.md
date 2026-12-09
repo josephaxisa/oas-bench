@@ -25,6 +25,9 @@ The command-line tool and Python package are named `oasbench`.
 | oasdiff | 1.33.0 | | | 9 / 10 |
 | openapi-changes | 0.2.12 | | | 6 / 10 |
 
+FastMCP 4.2.6 (`from_openapi`), added later, passes 5 / 15 resolve cases
+([scorecard of 2026-11-28](results/2026-11-28-fastmcp-4.2.6.md)).
+
 A corpus study checks the same behaviors on 1,953 real descriptions from the APIs.guru
 directory ([protocol](study/README.md), [results](study/RESULTS.md)). Three of the cases came
 from it. A second corpus of 2,258 descriptions from GitHub, chosen for 3.1 and for descriptions

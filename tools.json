@@ -70,6 +70,19 @@
       ]
     },
     {
+      "name": "fastmcp",
+      "label": "fastmcp (from_openapi)",
+      "version": "4.2.6",
+      "kinds": [
+        "resolve"
+      ],
+      "command": [
+        "{tools}/fastmcp/bin/python",
+        "-I",
+        "{root}/adapters/fastmcp/resolve.py"
+      ]
+    },
+    {
       "name": "oasdiff",
       "label": "oasdiff",
       "version": "1.33.0",

@@ -20,6 +20,16 @@ npm install --silent --no-audit --no-fund --no-save --prefix "$TOOLS/node" \
 fetch() {  # repository, version, archive name, binary
   curl -fsSL "https://github.com/$1/releases/download/v$2/$3" | tar -xz -C "$TOOLS/bin" "$4"
 }
+# FastMCP gets its own environment, since its dependencies conflict with the tools above. It needs
+# Python 3.11 or later; set FASTMCP_PYTHON to use a different interpreter from $PYTHON.
+FASTMCP_PYTHON="${FASTMCP_PYTHON:-$PYTHON}"
+if "$FASTMCP_PYTHON" -c 'import sys; sys.exit(sys.version_info < (3, 11))'; then
+  "$FASTMCP_PYTHON" -m venv "$TOOLS/fastmcp"
+  "$TOOLS/fastmcp/bin/python" -m pip install --quiet "fastmcp==4.2.6" "httpx2==2.16.2" "pyyaml==6.0.4"
+else
+  echo "Skipping FastMCP: it needs Python 3.11 or later (set FASTMCP_PYTHON)." >&2
+fi
+
 fetch oasdiff/oasdiff 1.33.0 "oasdiff_1.33.0_${OS}_${ARCH}.tar.gz" oasdiff
 fetch pb33f/openapi-changes 0.2.12 "openapi-changes_0.2.12_${OS}_${ARCH}.tar.gz" openapi-changes
 
