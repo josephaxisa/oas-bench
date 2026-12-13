@@ -1,0 +1,22 @@
+{
+  "id": "dif-014-additional-operation-removed",
+  "title": "An operation removed from additionalOperations is breaking",
+  "rule": "Removing a method from a path's additionalOperations fails every request that used it.",
+  "status": "derived",
+  "oas": "3.2.0",
+  "citations": [
+    {
+      "section": "Path Item Object",
+      "quote": "A map of additional operations on this path. The map key is the HTTP method with the same capitalization that is to be sent in the request."
+    }
+  ],
+  "rationale": "Requests the old description accepted must still be accepted; a request that is now rejected makes the change breaking. A QUERY request to /pets was valid and the method is no longer described.",
+  "expect": {
+    "breaking": true,
+    "changes": [
+      {
+        "claim": "paths.*.additionalOperations.*:remove"
+      }
+    ]
+  }
+}

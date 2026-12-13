@@ -1,0 +1,22 @@
+{
+  "id": "dif-018-item-schema-request-enum-value-added",
+  "title": "A value added to a request itemSchema enum is not breaking",
+  "rule": "A request itemSchema enum that gains a value keeps every old stream valid.",
+  "status": "derived",
+  "oas": "3.2.0",
+  "citations": [
+    {
+      "section": "Streaming Sequential Media Types",
+      "quote": "Unlike schema, which is applied to the complete content (treated as an array as described in the sequential media types section), itemSchema MUST be applied to each item in the stream independently, which supports processing each item as it is read from the stream."
+    }
+  ],
+  "rationale": "Requests the old description accepted must still be accepted; a request that is now rejected makes the change breaking. Every item accepted before is still accepted.",
+  "expect": {
+    "breaking": false,
+    "changes": [
+      {
+        "claim": "paths.*.*.requestBody.content.*.itemSchema.enum:add"
+      }
+    ]
+  }
+}

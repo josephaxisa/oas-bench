@@ -1,0 +1,22 @@
+{
+  "id": "dif-017-item-schema-response-enum-value-added",
+  "title": "A value added to a response itemSchema enum is breaking",
+  "rule": "A streamed response item may now carry an enum value clients were not written for.",
+  "status": "derived",
+  "oas": "3.2.0",
+  "citations": [
+    {
+      "section": "Streaming Sequential Media Types",
+      "quote": "Unlike schema, which is applied to the complete content (treated as an array as described in the sequential media types section), itemSchema MUST be applied to each item in the stream independently, which supports processing each item as it is read from the stream."
+    }
+  ],
+  "rationale": "Responses the old description allowed are all a client was written for; a response it did not allow makes the change breaking. An item with status sold could not be sent before and now can.",
+  "expect": {
+    "breaking": true,
+    "changes": [
+      {
+        "claim": "paths.*.*.responses.*.content.*.itemSchema.enum:add"
+      }
+    ]
+  }
+}

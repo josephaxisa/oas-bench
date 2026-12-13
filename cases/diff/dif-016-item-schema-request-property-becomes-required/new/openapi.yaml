@@ -1,0 +1,21 @@
+openapi: 3.2.0
+info:
+  title: Pets
+  version: '1'
+paths:
+  /pets:
+    post:
+      requestBody:
+        content:
+          application/jsonl:
+            itemSchema:
+              type: object
+              properties:
+                name:
+                  type: string
+                status:
+                  enum: [available, pending]
+              required: [name]
+      responses:
+        '200':
+          description: The pets were added

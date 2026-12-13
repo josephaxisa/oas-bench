@@ -1,0 +1,22 @@
+{
+  "id": "dif-015-additional-operation-request-property-becomes-required",
+  "title": "A request property that becomes required in an additional operation is breaking",
+  "rule": "An operation under additionalOperations is compared like one under a fixed method field.",
+  "status": "derived",
+  "oas": "3.2.0",
+  "citations": [
+    {
+      "section": "Path Item Object",
+      "quote": "A map of additional operations on this path. The map key is the HTTP method with the same capitalization that is to be sent in the request."
+    }
+  ],
+  "rationale": "Requests the old description accepted must still be accepted; a request that is now rejected makes the change breaking. {} was a valid QUERY body and no longer is.",
+  "expect": {
+    "breaking": true,
+    "changes": [
+      {
+        "claim": "paths.*.additionalOperations.*.requestBody.content.*.schema.required:add"
+      }
+    ]
+  }
+}

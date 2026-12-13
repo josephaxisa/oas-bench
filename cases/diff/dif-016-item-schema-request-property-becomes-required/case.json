@@ -1,0 +1,22 @@
+{
+  "id": "dif-016-item-schema-request-property-becomes-required",
+  "title": "A request property that becomes required in an itemSchema is breaking",
+  "rule": "Making a property of a request itemSchema required breaks clients that stream items without it.",
+  "status": "derived",
+  "oas": "3.2.0",
+  "citations": [
+    {
+      "section": "Streaming Sequential Media Types",
+      "quote": "Unlike schema, which is applied to the complete content (treated as an array as described in the sequential media types section), itemSchema MUST be applied to each item in the stream independently, which supports processing each item as it is read from the stream."
+    }
+  ],
+  "rationale": "Requests the old description accepted must still be accepted; a request that is now rejected makes the change breaking. A stream holding the item {} was valid and no longer is.",
+  "expect": {
+    "breaking": true,
+    "changes": [
+      {
+        "claim": "paths.*.*.requestBody.content.*.itemSchema.required:add"
+      }
+    ]
+  }
+}
