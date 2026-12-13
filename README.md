@@ -13,9 +13,10 @@ The command-line tool and Python package are named `oasbench`.
 
 ## Results
 
-The suite now has 40 cases: `dif-011` through `dif-013` were added on 2026-10-18, bringing the diff
-kind to 13 cases. The table below is the initial 37-case baseline, scored on 2026-10-11
-([full scorecard](results/latest.md), [findings](FINDINGS.md)), so its diff column is out of 10:
+The suite now has 45 cases: `dif-011` through `dif-013` were added on 2026-10-18 and `dif-014`
+through `dif-018` on 2026-12-13, bringing the diff kind to 18 cases. The table below is the
+initial 37-case baseline, scored on 2026-10-11 ([full scorecard](results/latest.md),
+[findings](FINDINGS.md)), so its diff column is out of 10:
 
 | Tool | Version | resolve | codegen | diff |
 | --- | --- | ---: | ---: | ---: |
@@ -30,12 +31,27 @@ kind to 13 cases. The table below is the initial 37-case baseline, scored on 202
 FastMCP 4.2.6 (`from_openapi`), added later, passes 5 / 15 resolve cases
 ([scorecard of 2026-11-28](results/2026-11-28-fastmcp-4.2.6.md)).
 
-Latest rescores (2026-12-09, all 13 diff cases): oasdiff 1.42.0 passes 13 / 13
+Rescores of 2026-12-09 (all 13 diff cases then): oasdiff 1.42.0 passes 13 / 13
 ([scorecard](results/2026-12-09-oasdiff-1.42.0.md)). Cross-version 3.0-to-3.1 pairs
 (`dif-006`) are now run with `--auto-upgrade`, as oasdiff's
 [docs/OPENAPI-31.md](https://github.com/oasdiff/oasdiff/blob/main/docs/OPENAPI-31.md) requires;
 same-version pairs keep the default flags. openapi-changes 0.4.4 passes 9 / 13
 ([scorecard](results/2026-12-09-openapi-changes-0.4.4.md)).
+
+Rescores of 2026-12-13 ([kin-openapi](results/2026-12-13-kin-openapi-0.153.0.md),
+[diff](results/2026-12-13-diff.md)):
+
+- kin-openapi 0.153.0, the parser under oasdiff and several other Go tools, passes 14 / 15 resolve
+  cases. It fails `res-003`: a relative `$ref` inside a schema with `$id` is resolved against the
+  file, not the `$id`.
+- The diff cases now name the change each demonstrates, by its id in the
+  [OpenAPI Changes Model](https://github.com/oasdiff/openapi-changes-model), and five OpenAPI 3.2
+  cases were added: `dif-014` and `dif-015` for `additionalOperations`, `dif-016` to `dif-018`
+  for changes inside an `itemSchema`. oasdiff 1.42.0 passes 15 / 18. It reports no change for
+  either `additionalOperations` case, and on `dif-010` it gives the right verdict for the wrong
+  change: it reports `request-body-all-of-added` where 1.34.1 reported
+  `request-property-became-required`. openapi-changes 0.4.4, which does not use the model's ids
+  and is scored on its verdicts, passes 12 / 18.
 
 A corpus study checks the same behaviors on 1,953 real descriptions from the APIs.guru
 directory ([protocol](study/README.md), [results](study/RESULTS.md)). Three of the cases came
@@ -63,6 +79,8 @@ tests. Every case quotes the specification text its expectation follows from. Se
 pip install -e .
 scripts/setup-tools.sh            # installs the pinned tools into $OAC_TOOLS (default .tools)
 oasbench validate          # check every case.json
+oasbench check-citations   # check every quote against the specification text
+oasbench check-model       # check the changes diff cases name against the OpenAPI Changes Model
 oasbench run               # run every tool on every case it supports
 oasbench run --tool oasdiff --only diff-00
 ```

@@ -1,0 +1,305 @@
+{
+  "date": "2026-12-13",
+  "tools": [
+    {
+      "name": "oasdiff",
+      "label": "oasdiff",
+      "version": "1.42.0"
+    },
+    {
+      "name": "openapi-changes",
+      "label": "openapi-changes",
+      "version": "0.4.4"
+    }
+  ],
+  "results": [
+    {
+      "case": "dif-001-request-property-becomes-required",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "oasdiff": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "dif-002-optional-request-property-added",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "oasdiff": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "dif-003-response-enum-value-added",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "oasdiff": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "fail",
+          "reasons": [
+            "reported not breaking, expected the opposite"
+          ]
+        }
+      }
+    },
+    {
+      "case": "dif-004-request-enum-value-added",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "oasdiff": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "dif-005-inline-schema-moved-to-a-component",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "oasdiff": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "dif-006-nullable-rewritten-as-a-type-array",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "oasdiff": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "fail",
+          "reasons": [
+            "reported breaking, expected the opposite"
+          ]
+        }
+      }
+    },
+    {
+      "case": "dif-007-request-exclusive-minimum-raised",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "oasdiff": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "dif-008-response-property-becomes-nullable",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "oasdiff": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "dif-009-request-property-becomes-nullable",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "oasdiff": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "fail",
+          "reasons": [
+            "reported breaking, expected the opposite"
+          ]
+        }
+      }
+    },
+    {
+      "case": "dif-010-required-added-next-to-a-ref",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "oasdiff": {
+          "outcome": "fail",
+          "reasons": [
+            "did not report request-property-became-required for paths.*.*.requestBody.content.*.schema.required:add (reported request-body-all-of-added)"
+          ]
+        },
+        "openapi-changes": {
+          "outcome": "fail",
+          "reasons": [
+            "reported not breaking, expected the opposite"
+          ]
+        }
+      }
+    },
+    {
+      "case": "dif-011-ref-replaced-by-an-inline-schema-that-adds-required",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "oasdiff": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "dif-012-ref-pointed-at-a-schema-with-a-different-type",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "oasdiff": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "dif-013-ref-replaced-in-a-description-with-a-reference-cycle",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "oasdiff": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "dif-014-additional-operation-removed",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "oasdiff": {
+          "outcome": "fail",
+          "reasons": [
+            "reported not breaking, expected the opposite"
+          ]
+        },
+        "openapi-changes": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "dif-015-additional-operation-request-property-becomes-required",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "oasdiff": {
+          "outcome": "fail",
+          "reasons": [
+            "reported not breaking, expected the opposite"
+          ]
+        },
+        "openapi-changes": {
+          "outcome": "fail",
+          "reasons": [
+            "reported not breaking, expected the opposite"
+          ]
+        }
+      }
+    },
+    {
+      "case": "dif-016-item-schema-request-property-becomes-required",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "oasdiff": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "dif-017-item-schema-response-enum-value-added",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "oasdiff": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "fail",
+          "reasons": [
+            "reported not breaking, expected the opposite"
+          ]
+        }
+      }
+    },
+    {
+      "case": "dif-018-item-schema-request-enum-value-added",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "oasdiff": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    }
+  ]
+}
