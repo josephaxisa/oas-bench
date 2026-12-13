@@ -42,3 +42,21 @@ from `old/` to `new/` breaking. The specification does not define breaking chang
 are `derived`; the definition is schema containment: a request change is breaking when the new
 description rejects a request the old one accepted, and a response change is breaking when the new
 description allows a response the old one did not.
+
+A diff case may also name the change it demonstrates, in the terms of the
+[OpenAPI Changes Model](https://github.com/oasdiff/openapi-changes-model):
+`"changes": [{"id": "<change id>", "claim": "<location>:<action>"}]`. `claim` is the edit as the
+model writes it, such as `paths.*.*.requestBody.content.*.schema.required:add`. `id` is the
+model's change for that edit; leave it out when the model has none yet (OpenAPI 3.2's
+`additionalOperations`, edits inside an `itemSchema`), and the case then defines the expected
+behavior first.
+
+A tool that reports the model's change ids (oasdiff does) passes only when it names every `id`
+the case lists, so a correct verdict reached through a different change fails. A tool that does
+not use the model's ids is scored on its verdict alone.
+
+`oasbench check-model` checks these entries against a pinned export of the model
+(`oasbench.model.COMMIT`): every id is a change in the model and makes the claim given, a breaking
+case names a change of level `error` and a case that is not breaking names none, and a claim
+without an id is not yet covered by a change. When a newer export covers it, the command names
+the change to add.

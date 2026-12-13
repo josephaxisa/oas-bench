@@ -12,6 +12,12 @@
   ],
   "rationale": "Responses the new description allows must have been allowed before; a response a client could not receive before makes the change breaking. {\"status\": \"sold\"} could not be sent before.",
   "expect": {
-    "breaking": true
+    "breaking": true,
+    "changes": [
+      {
+        "id": "response-property-enum-value-added",
+        "claim": "paths.*.*.responses.*.content.*.schema.enum:add"
+      }
+    ]
   }
 }

@@ -12,6 +12,12 @@
   ],
   "rationale": "Requests the old description accepted must still be accepted; a request that is now rejected makes the change breaking. {} was a valid body and no longer is.",
   "expect": {
-    "breaking": true
+    "breaking": true,
+    "changes": [
+      {
+        "id": "request-property-became-required",
+        "claim": "paths.*.*.requestBody.content.*.schema.required:add"
+      }
+    ]
   }
 }

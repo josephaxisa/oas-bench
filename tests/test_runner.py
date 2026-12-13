@@ -40,6 +40,18 @@ def test_request_lists_codegen_instances(make_case: MakeCase) -> None:
     assert Path(body["entry"]).is_absolute()
 
 
+def test_diff_requests_ask_for_change_ids_only_when_the_case_names_one(make_case: MakeCase) -> None:
+    named = [{"id": "x-removed", "claim": "paths.*.*:remove"}]
+    claim_only = [{"claim": "paths.*.*:remove"}]
+
+    def body(case_id: str, changes: list[dict[str, str]]) -> dict[str, object]:
+        return request(load_case(make_case(case_id, expect={"breaking": True, "changes": changes})))
+
+    assert "changes" not in body("dif-001-none", [])
+    assert "changes" not in body("dif-002-claim-only", claim_only)
+    assert body("dif-003-named", named)["changes"] is True
+
+
 def test_invoke_reads_the_last_json_line() -> None:
     script = "import sys, json; json.load(sys.stdin); print('log'); print(json.dumps({'breaking': True}))"
 

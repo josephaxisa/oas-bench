@@ -76,6 +76,15 @@ def _check_diff(case: Case, output: Mapping[str, Any]) -> Iterator[str]:
         yield "the tool returned no verdict"
     elif breaking != case.breaking:
         yield f"reported {'breaking' if breaking else 'not breaking'}, expected the opposite"
+    # Tools that name changes with the OpenAPI Changes Model's ids must also name the right one:
+    # a correct verdict reached through a different change is right for the wrong reason.
+    reported = output.get("changes")
+    if not isinstance(reported, list):
+        return
+    for change in case.changes:
+        if change.id is not None and change.id not in reported:
+            named = ", ".join(sorted(set(map(str, reported)))) or "no change"
+            yield f"did not report {change.id} for {change.claim} (reported {named})"
 
 
 _CHECKS: dict[str, Callable[[Case, Mapping[str, Any]], Iterator[str]]] = {

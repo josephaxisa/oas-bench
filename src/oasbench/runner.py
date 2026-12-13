@@ -6,7 +6,9 @@ adapter's stdin and reads one JSON object, the last line of its stdout that hold
 - resolve: request ``{"kind", "entry"}``, response ``{"document": <resolved OpenAPI document>}``
 - codegen: request ``{"kind", "entry", "probes": [{"model", "instances"}]}``, response
   ``{"results": [[null | "<why the instance did not load>", ...], ...]}``, one list per probe
-- diff: request ``{"kind", "old", "new"}``, response ``{"breaking": true | false}``
+- diff: request ``{"kind", "old", "new"}``, response ``{"breaking": true | false}``. When the
+  case names a change, the request also has ``"changes": true``, and a tool that names changes
+  with the OpenAPI Changes Model's ids adds ``"changes": [<change id>, ...]``
 
 Any response may be ``{"error": "<message>"}`` instead; the case is then scored as an error.
 """
@@ -54,13 +56,14 @@ def load_tools(path: Path, tools_dir: Path) -> list[Tool]:
 
 
 def request(case: Case) -> dict[str, Any]:
+    body: dict[str, Any] = {"kind": case.kind}
     if case.kind == "diff":
-        return {
-            "kind": "diff",
-            "old": str(case.document("old").resolve()),
-            "new": str(case.document("new").resolve()),
-        }
-    body: dict[str, Any] = {"kind": case.kind, "entry": str(case.document().resolve())}
+        body["old"] = str(case.document("old").resolve())
+        body["new"] = str(case.document("new").resolve())
+        if any(change.id is not None for change in case.changes):
+            body["changes"] = True
+        return body
+    body["entry"] = str(case.document().resolve())
     if case.kind == "codegen":
         body["probes"] = [{"model": p.target, "instances": list(p.accept)} for p in case.probes]
     return body

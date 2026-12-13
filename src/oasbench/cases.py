@@ -22,6 +22,9 @@ SPEC_VERSIONS = ("3.0.4", "3.1.1", "3.2.0")
 
 _ID = re.compile(r"^(res|gen|dif)-\d{3}(-[a-z0-9]+)+$")
 _PREFIX = {"res": "resolve", "gen": "codegen", "dif": "diff"}
+# A claim in the OpenAPI Changes Model: a location, a colon and one or more comma-separated actions.
+_ACTION = "(add|remove|set|unset|increase|decrease|change)"
+_CLAIM = re.compile(rf"^[^\s:]+:{_ACTION}(,{_ACTION})*$")
 Check = Callable[[str], None]
 _KEYS = {"id", "title", "rule", "status", "oas", "citations", "rationale", "expect"}
 
@@ -53,6 +56,18 @@ class Probe:
 
 
 @dataclass(frozen=True)
+class ExpectedChange:
+    """A change a diff case demonstrates, in the terms of the OpenAPI Changes Model.
+
+    ``claim`` is the edit, as the model writes it: ``location:action``. ``id`` names the model's
+    change for that edit, and is None when the model has no change for it yet.
+    """
+
+    claim: str
+    id: str | None = None
+
+
+@dataclass(frozen=True)
 class Case:
     id: str
     kind: str
@@ -64,6 +79,7 @@ class Case:
     directory: Path
     probes: tuple[Probe, ...] = ()
     breaking: bool | None = None
+    changes: tuple[ExpectedChange, ...] = ()
     rationale: str | None = None
 
     def document(self, name: str = "spec") -> Path:
@@ -109,10 +125,14 @@ def load_case(directory: Path) -> Case:
 
     probes: tuple[Probe, ...] = ()
     breaking = None
+    changes: tuple[ExpectedChange, ...] = ()
     if kind == "diff":
         breaking = expect.get("breaking")
         if not isinstance(breaking, bool):
             check("expect.breaking must be true or false")
+        if unknown := sorted(set(expect) - {"breaking", "changes"}):
+            check(f"expect: unknown keys {', '.join(unknown)}")
+        changes = _changes(expect.get("changes", []), check)
         for name in ("old", "new"):
             if not (directory / name / ENTRY).is_file():
                 check(f"missing {name}/{ENTRY}")
@@ -134,6 +154,7 @@ def load_case(directory: Path) -> Case:
         directory=directory,
         probes=probes,
         breaking=breaking,
+        changes=changes,
         rationale=data.get("rationale"),
     )
 
@@ -166,6 +187,27 @@ def _citations(raw: Any, check: Check) -> tuple[Citation, ...]:
             continue
         citations.append(Citation(str(item["section"]), str(item["quote"])))
     return tuple(citations)
+
+
+def _changes(raw: Any, check: Check) -> tuple[ExpectedChange, ...]:
+    if not isinstance(raw, list):
+        check("expect.changes must be a list")
+        return ()
+    changes = []
+    for i, item in enumerate(raw):
+        where = f"expect.changes[{i}]"
+        if not isinstance(item, dict) or not set(item) <= {"id", "claim"}:
+            check(f"{where} must be an object with 'claim' and optionally 'id'")
+            continue
+        claim, change_id = item.get("claim"), item.get("id")
+        if not isinstance(claim, str) or not _CLAIM.match(claim):
+            check(f"{where}.claim must look like 'location:action'")
+            continue
+        if change_id is not None and (not isinstance(change_id, str) or not change_id.strip()):
+            check(f"{where}.id must be a non-empty string")
+            continue
+        changes.append(ExpectedChange(claim, change_id))
+    return tuple(changes)
 
 
 def _probes(raw: Any, kind: str, check: Check) -> tuple[Probe, ...]:

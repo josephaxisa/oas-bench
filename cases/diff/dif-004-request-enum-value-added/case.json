@@ -12,6 +12,12 @@
   ],
   "rationale": "Requests the old description accepted must still be accepted; a request that is now rejected makes the change breaking. Every value accepted before is still accepted.",
   "expect": {
-    "breaking": false
+    "breaking": false,
+    "changes": [
+      {
+        "id": "request-property-enum-value-added",
+        "claim": "paths.*.*.requestBody.content.*.schema.enum:add"
+      }
+    ]
   }
 }

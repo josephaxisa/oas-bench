@@ -16,6 +16,12 @@
   ],
   "rationale": "Requests the old description accepted must still be accepted; a request that is now rejected makes the change breaking. Node and Link refer to each other but are not used by the request. The request body changes as in dif-011, so {} was valid and no longer is.",
   "expect": {
-    "breaking": true
+    "breaking": true,
+    "changes": [
+      {
+        "id": "request-property-became-required",
+        "claim": "paths.*.*.requestBody.content.*.schema.required:add"
+      }
+    ]
   }
 }

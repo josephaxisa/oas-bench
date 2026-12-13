@@ -1,4 +1,4 @@
-"""Command-line interface: ``oasbench {list,validate,run,check-citations}``."""
+"""Command-line interface: ``oasbench {list,validate,run,check-citations,check-model}``."""
 
 from __future__ import annotations
 
@@ -10,6 +10,7 @@ import sys
 from collections.abc import Sequence
 from pathlib import Path
 
+from oasbench import model
 from oasbench.cases import CaseError, iter_case_dirs, load_case, load_cases
 from oasbench.citations import missing_quotes
 from oasbench.runner import load_tools, run
@@ -32,6 +33,11 @@ def main(argv: Sequence[str] | None = None) -> int:
     run_parser.add_argument("--markdown", type=Path, help="write the scorecard as Markdown")
     citations = commands.add_parser("check-citations", help="check quotes against the specification")
     citations.add_argument("--cache", type=Path, default=Path.home() / ".cache" / "oasbench")
+    model_parser = commands.add_parser(
+        "check-model", help="check the changes diff cases name against the OpenAPI Changes Model"
+    )
+    model_parser.add_argument("--cache", type=Path, default=Path.home() / ".cache" / "oasbench")
+    model_parser.add_argument("--commit", default=model.COMMIT, help="model commit (default: the pinned one)")
     args = parser.parse_args(argv)
     cases_root = args.root / "cases"
 
@@ -45,6 +51,12 @@ def main(argv: Sequence[str] | None = None) -> int:
     if args.command == "check-citations":
         problems = list(missing_quotes(cases, args.cache))
         print("\n".join(problems) or f"all quotes found in {len(cases)} cases")
+        return 1 if problems else 0
+    if args.command == "check-model":
+        loaded = model.load(args.cache, args.commit)
+        problems = list(model.problems(cases, loaded))
+        named = sum(1 for case in cases if case.changes)
+        print("\n".join(problems) or f"{named} diff cases agree with the model ({loaded.generated_from})")
         return 1 if problems else 0
     if args.command == "list":
         for case in cases:

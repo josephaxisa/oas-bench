@@ -12,6 +12,12 @@
   ],
   "rationale": "Requests the old description accepted must still be accepted; a request that is now rejected makes the change breaking. Every body valid before is still valid.",
   "expect": {
-    "breaking": false
+    "breaking": false,
+    "changes": [
+      {
+        "id": "new-optional-request-property",
+        "claim": "paths.*.*.requestBody.content.*.schema.properties.*:add"
+      }
+    ]
   }
 }

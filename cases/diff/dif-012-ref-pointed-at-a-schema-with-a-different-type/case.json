@@ -16,6 +16,12 @@
   ],
   "rationale": "Requests the old description accepted must still be accepted; a request that is now rejected makes the change breaking. Pet takes name as a string and Cat as an integer, so {\"name\": \"Tom\"} was valid and no longer is.",
   "expect": {
-    "breaking": true
+    "breaking": true,
+    "changes": [
+      {
+        "id": "request-property-type-changed",
+        "claim": "paths.*.*.requestBody.content.*.schema.type:add,remove"
+      }
+    ]
   }
 }

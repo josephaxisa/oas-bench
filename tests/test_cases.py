@@ -33,6 +33,39 @@ def test_loads_diff_and_codegen_cases(make_case: MakeCase) -> None:
     assert codegen.probes[0].target == "A"
 
 
+def test_loads_the_changes_a_diff_case_names(make_case: MakeCase) -> None:
+    changes = [{"id": "x-removed", "claim": "paths.*.*:remove"}, {"claim": "paths.*.q.*:increase,decrease"}]
+    case = load_case(make_case("dif-001-example", expect={"breaking": True, "changes": changes}))
+
+    assert [(c.id, c.claim) for c in case.changes] == [
+        ("x-removed", "paths.*.*:remove"),
+        (None, "paths.*.q.*:increase,decrease"),
+    ]
+
+
+@pytest.mark.parametrize(
+    ("changes", "problem"),
+    [
+        ({"claim": "paths.*.*:remove"}, "expect.changes must be a list"),
+        ([{"claim": "paths.*.*"}], "claim must look like"),
+        ([{"claim": "paths.*.*:delete"}], "claim must look like"),
+        ([{"id": "x"}], "claim must look like"),
+        ([{"claim": "paths.*.*:remove", "id": ""}], "id must be a non-empty string"),
+        ([{"claim": "paths.*.*:remove", "why": "x"}], "must be an object with 'claim'"),
+    ],
+)
+def test_rejects_malformed_changes(make_case: MakeCase, changes: object, problem: str) -> None:
+    found = problems(make_case("dif-001-example", expect={"breaking": True, "changes": changes}))
+
+    assert any(problem in p for p in found), found
+
+
+def test_rejects_unknown_diff_expectations(make_case: MakeCase) -> None:
+    found = problems(make_case("dif-001-example", expect={"breaking": True, "reason": "x"}))
+
+    assert any("expect: unknown keys reason" in p for p in found), found
+
+
 @pytest.mark.parametrize(
     ("fields", "problem"),
     [

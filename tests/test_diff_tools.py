@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import json
 from pathlib import Path
 
 import pytest
@@ -23,7 +24,7 @@ def recorded_command(monkeypatch: pytest.MonkeyPatch, old: str, new: str) -> lis
         return "[]"
 
     monkeypatch.setattr(diff_tools, "_run", fake_run)
-    assert diff_tools.oasdiff("oasdiff", old, new) is False
+    assert diff_tools.oasdiff("oasdiff", old, new) == {"breaking": False}
     assert len(calls) == 1
     return calls[0]
 
@@ -53,3 +54,51 @@ def test_minor_version_reads_the_openapi_field(tmp_path: Path) -> None:
     swagger = tmp_path / "c.yaml"
     swagger.write_text("swagger: '2.0'\n", encoding="utf-8")
     assert diff_tools.oas_minor_version(str(swagger)) is None
+
+
+def test_oasdiff_runs_only_breaking_unless_change_ids_are_asked_for(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    calls: list[list[str]] = []
+
+    def fake_run(command: list[str]) -> str:
+        calls.append(command)
+        return '[{"id": "a", "level": 3}]'
+
+    monkeypatch.setattr(diff_tools, "_run", fake_run)
+    path = write(tmp_path, "a.yaml", "3.1.1")
+
+    assert diff_tools.oasdiff("oasdiff", path, path) == {"breaking": True}
+    assert [command[1] for command in calls] == ["breaking"]
+
+
+def test_oasdiff_returns_every_change_id_from_the_changelog(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    outputs = {
+        "breaking": '[{"id": "a", "level": 3}]',
+        "changelog": json.dumps(
+            [{"id": "b", "level": 1}, {"id": "a", "level": 3}, {"id": "b"}, {"level": 2}]
+        ),
+    }
+    calls: list[list[str]] = []
+
+    def fake_run(command: list[str]) -> str:
+        calls.append(command)
+        return outputs[command[1]]
+
+    monkeypatch.setattr(diff_tools, "_run", fake_run)
+    path = write(tmp_path, "a.yaml", "3.1.1")
+
+    assert diff_tools.oasdiff("oasdiff", path, path, with_changes=True) == {
+        "breaking": True,
+        "changes": ["a", "b"],
+    }
+    assert calls[1] == ["oasdiff", "changelog", path, path, "--format", "json", "--level", "INFO"]
+
+
+def test_oasdiff_warnings_are_not_breaking(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setattr(diff_tools, "_run", lambda command: '[{"id": "w", "level": 2}]')
+    path = write(tmp_path, "a.yaml", "3.1.1")
+
+    assert diff_tools.oasdiff("oasdiff", path, path) == {"breaking": False}
