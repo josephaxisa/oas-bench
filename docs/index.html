@@ -211,7 +211,7 @@ code, pre { font-family: var(--code); }
 .spark__line { stroke: var(--accent); stroke-width: 2; fill: none; }
 .spark__dot { fill: var(--accent); }
 .tile__score b { font-weight: 600; font-size: var(--step-lead); }
-.tile--add { grid-column: span 2; background: var(--surface-2); text-decoration: none; transition: background-color var(--t-hover) ease; }
+.tile--add { grid-column: span 1; background: var(--surface-2); text-decoration: none; transition: background-color var(--t-hover) ease; }
 .tile--add p { max-width: 46ch; color: var(--muted); }
 @media (hover: hover) and (pointer: fine) { .tile--add:hover { background: #383838; } }
 
@@ -385,7 +385,6 @@ code, pre { font-family: var(--code); }
   .how__stage { padding: 32px; }
   .board { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: minmax(176px, auto); }
   .tile--head { grid-column: span 2; }
-  .tile--add { grid-column: span 2; }
   .slip { grid-column: 7 / -1; }
   .sx-intro, .sx-table { grid-column: 1 / -1; }
   .sx-table { margin-top: 32px; }
@@ -423,7 +422,7 @@ code, pre { font-family: var(--code); }
   .step, .step:first-of-type { min-height: 58svh; padding-top: 0; justify-content: center; }
   .board { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; grid-auto-rows: minmax(150px, auto); }
   .tile { padding: 18px; }
-  .tile--head, .tile--add { grid-column: 1 / -1; }
+  .tile--head { grid-column: 1 / -1; }
   .tile__name { font-size: 1.125rem; }
   .corpus__left, .slip { grid-column: 1 / -1; }
   .corpus__left { gap: 40px; }
@@ -704,7 +703,7 @@ code, pre { font-family: var(--code); }
 <section class="tools wrap" id="tools" aria-labelledby="tools-title">
   <div class="board">
     <div class="tile tile--head" data-reveal>
-      <h2 id="tools-title">Eight tools, pinned</h2>
+      <h2 id="tools-title">Nine tools, pinned</h2>
       <p>Released versions only, scored on <span data-scored-date>25 October 2026</span> and pinned in <code>tools.json</code>. Maintainers can rerun any verdict and dispute it.</p>
     </div>
     <div class="tile" data-tool="swagger-parser" data-reveal style="--i:1"><div><p class="tile__name">@apidevtools/<wbr>swagger-parser</p><p class="tile__ver">13.1.0 · JavaScript</p></div><div class="tile__foot"><p class="tile__score"><b>13 / 15</b> resolve</p><svg class="spark" viewBox="0 0 96 32" aria-hidden="true"></svg></div></div>
@@ -715,7 +714,8 @@ code, pre { font-family: var(--code); }
     <div class="tile" data-tool="oasdiff" data-reveal style="--i:4"><div><p class="tile__name">oasdiff</p><p class="tile__ver">1.33.0 · Go</p></div><div class="tile__foot"><p class="tile__score"><b>12 / 13</b> diff</p><svg class="spark" viewBox="0 0 96 32" aria-hidden="true"></svg></div></div>
     <div class="tile" data-tool="openapi-changes" data-reveal style="--i:1"><div><p class="tile__name">openapi-changes</p><p class="tile__ver">0.2.12 · Go</p></div><div class="tile__foot"><p class="tile__score"><b>6 / 13</b> diff</p><svg class="spark" viewBox="0 0 96 32" aria-hidden="true"></svg></div></div>
     <div class="tile" data-tool="fastmcp" data-reveal style="--i:2"><div><p class="tile__name">fastmcp</p><p class="tile__ver">4.2.6 · Python, from_openapi · scored 28 November 2026</p></div><div class="tile__foot"><p class="tile__score"><b>5 / 15</b> resolve</p><svg class="spark" viewBox="0 0 96 32" aria-hidden="true"></svg></div></div>
-    <a class="tile tile--add" data-reveal style="--i:3" href="https://github.com/josephaxisa/oas-bench/tree/main/adapters">
+    <div class="tile" data-tool="kin-openapi" data-reveal style="--i:3"><div><p class="tile__name">kin-openapi</p><p class="tile__ver">0.153.0 · Go · scored 13 December 2026</p></div><div class="tile__foot"><p class="tile__score"><b>14 / 15</b> resolve</p><svg class="spark" viewBox="0 0 96 32" aria-hidden="true"></svg></div></div>
+    <a class="tile tile--add" data-reveal style="--i:4" href="https://github.com/josephaxisa/oas-bench/tree/main/adapters">
       <p class="tile__name">Add your tool</p>
       <p>An adapter is a short script that runs a tool on a case and hands its output to the judge. The three JavaScript resolvers share one of 39 lines.</p>
     </a>
@@ -925,7 +925,7 @@ pip install -e .
     </nav>
     <div class="ft-meta">
       <p>Last scored</p>
-      <p class="nums"><span data-scored-date>25 October 2026</span><br><span data-case-count>40</span> cases · 8 tools</p>
+      <p class="nums"><span data-scored-date>25 October 2026</span><br><span data-case-count>40</span> cases · 9 tools</p>
     </div>
     <div class="ft-repo">
       <a class="link" href="https://github.com/josephaxisa/oas-bench">github.com/<wbr>josephaxisa/<wbr>oas-bench</a>

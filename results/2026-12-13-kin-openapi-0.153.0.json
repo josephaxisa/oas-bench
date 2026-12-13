@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-13",
+  "tools": [
+    {
+      "name": "kin-openapi",
+      "label": "kin-openapi",
+      "version": "0.153.0"
+    }
+  ],
+  "results": [
+    {
+      "case": "res-001-relative-ref-to-another-file",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "kin-openapi": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-002-relative-ref-uses-the-referring-file",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "kin-openapi": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-003-id-sets-the-base-uri",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "kin-openapi": {
+          "outcome": "fail",
+          "reasons": [
+            "/components/schemas/Pet: reference left unresolved: /components/schemas/tag"
+          ]
+        }
+      }
+    },
+    {
+      "case": "res-004-ref-siblings-apply-in-3-1",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "kin-openapi": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-005-ref-siblings-ignored-in-3-0",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "kin-openapi": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-006-json-pointer-escapes",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "kin-openapi": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-007-internal-ref-in-a-referenced-file",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "kin-openapi": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-008-reference-cycle",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "kin-openapi": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-009-path-item-ref",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "kin-openapi": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-010-percent-encoded-pointer",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "kin-openapi": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-011-object-type-kept",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "kin-openapi": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-012-type-array-kept",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "kin-openapi": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-013-exclusive-bounds-kept",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "kin-openapi": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-014-typeless-schema-in-another-file",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "kin-openapi": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "res-015-required-only-oneof-kept",
+      "kind": "resolve",
+      "status": "normative",
+      "verdicts": {
+        "kin-openapi": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    }
+  ]
+}

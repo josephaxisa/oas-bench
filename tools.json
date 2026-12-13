@@ -83,6 +83,17 @@
       ]
     },
     {
+      "name": "kin-openapi",
+      "label": "kin-openapi",
+      "version": "0.153.0",
+      "kinds": [
+        "resolve"
+      ],
+      "command": [
+        "{tools}/bin/kin-openapi-resolve"
+      ]
+    },
+    {
       "name": "oasdiff",
       "label": "oasdiff",
       "version": "1.33.0",

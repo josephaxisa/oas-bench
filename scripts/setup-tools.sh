@@ -30,6 +30,14 @@ else
   echo "Skipping FastMCP: it needs Python 3.11 or later (set FASTMCP_PYTHON)." >&2
 fi
 
+# kin-openapi is a Go library: its adapter, pinned in adapters/kin-openapi/go.mod, is built here.
+if command -v go >/dev/null; then
+  TOOLS_DIR="$(cd "$TOOLS" && pwd)"
+  (cd "$(dirname "$0")/../adapters/kin-openapi" && go build -o "$TOOLS_DIR/bin/kin-openapi-resolve" .)
+else
+  echo "Skipping kin-openapi: building its adapter needs Go." >&2
+fi
+
 fetch oasdiff/oasdiff 1.33.0 "oasdiff_1.33.0_${OS}_${ARCH}.tar.gz" oasdiff
 fetch pb33f/openapi-changes 0.2.12 "openapi-changes_0.2.12_${OS}_${ARCH}.tar.gz" openapi-changes
 
