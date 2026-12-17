@@ -85,6 +85,18 @@ oasbench run               # run every tool on every case it supports
 oasbench run --tool oasdiff --only diff-00
 ```
 
+## Running the cases on your tool in CI
+
+The repository is also a GitHub Action. Point it at a `tools.json` that lists your tool's adapter
+(the protocol is in [src/oasbench/runner.py](src/oasbench/runner.py)); it adds the scorecard to the
+job summary and, by default, fails the step when a case fails. Its inputs are in [action.yml](action.yml).
+
+```yaml
+- uses: josephaxisa/oas-bench@main       # pin a commit SHA for reproducible scores
+  with:
+    tools-file: oas-bench/tools.json
+```
+
 ## License
 
 Apache License 2.0. See [LICENSE](LICENSE).

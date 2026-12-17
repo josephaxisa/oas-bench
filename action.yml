@@ -1,0 +1,126 @@
+name: oas-bench
+description: Score an OpenAPI tool against the oas-bench conformance cases for resolving, code generation and diffing.
+author: Joseph Axisa
+branding:
+  icon: check-square
+  color: green
+
+inputs:
+  tools-file:
+    description: >-
+      Path to a tools.json that lists your tool's adapter, in the format of this repository's
+      tools.json. In its commands, {root} is the directory holding this file, {tools} is tools-dir and
+      {python} is the interpreter oas-bench runs on.
+    required: true
+  tool:
+    description: Names of the tools in tools-file to run, separated by spaces. Default is every tool in the file.
+    required: false
+    default: ""
+  only:
+    description: Run only the cases whose id contains this text, such as "res-" or "dif-01".
+    required: false
+    default: ""
+  tools-dir:
+    description: The directory {tools} stands for in the adapter commands.
+    required: false
+    default: .tools
+  python-version:
+    description: >-
+      Python version to install with actions/setup-python. Set it to an empty string to use the
+      python3 already on the PATH, such as a virtual environment your tool is installed into; pip
+      must be able to install into it.
+    required: false
+    default: "3.12"
+  pip-install:
+    description: >-
+      Extra packages to install with pip next to oas-bench, such as a Python tool under test or its
+      adapter. Separated by spaces; each is passed to pip as one argument.
+    required: false
+    default: ""
+  fail-on-failure:
+    description: Fail the step when any case fails or errors. Set it to "false" to only report.
+    required: false
+    default: "true"
+
+outputs:
+  passed:
+    description: Cases passed, summed over the tools run.
+    value: ${{ steps.score.outputs.passed }}
+  applicable:
+    description: Cases that apply to the tools run, summed over the tools.
+    value: ${{ steps.score.outputs.applicable }}
+  scorecard-json:
+    description: Path to the scorecard as JSON.
+    value: ${{ steps.score.outputs.scorecard-json }}
+  scorecard-markdown:
+    description: Path to the scorecard as Markdown, which is also added to the job summary.
+    value: ${{ steps.score.outputs.scorecard-markdown }}
+
+runs:
+  using: composite
+  steps:
+    - name: Set up Python
+      if: inputs.python-version != ''
+      uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+      with:
+        python-version: ${{ inputs.python-version }}
+
+    - name: Install oas-bench
+      shell: bash
+      env:
+        PIP_INSTALL: ${{ inputs.pip-install }}
+      run: |
+        set -euo pipefail
+        read -r -a extra <<< "$PIP_INSTALL"
+        python3 -m pip install --quiet --disable-pip-version-check \
+          "$GITHUB_ACTION_PATH" ${extra[@]+"${extra[@]}"}
+
+    - name: Run the cases
+      id: score
+      shell: bash
+      env:
+        TOOLS_FILE: ${{ inputs.tools-file }}
+        TOOLS_DIR: ${{ inputs.tools-dir }}
+        TOOL: ${{ inputs.tool }}
+        ONLY: ${{ inputs.only }}
+        FAIL_ON_FAILURE: ${{ inputs.fail-on-failure }}
+      run: |
+        set -euo pipefail
+        out="$(mktemp -d "$RUNNER_TEMP/oas-bench.XXXXXX")"
+        json="$out/scorecard.json"
+        markdown="$out/scorecard.md"
+
+        args=(--root "$GITHUB_ACTION_PATH" run
+              --tools-file "$(realpath "$TOOLS_FILE")" --tools-dir "$TOOLS_DIR"
+              --json "$json" --markdown "$markdown")
+        read -r -a tools <<< "$TOOL"
+        for name in ${tools[@]+"${tools[@]}"}; do args+=(--tool "$name"); done
+        if [ -n "$ONLY" ]; then args+=(--only "$ONLY"); fi
+
+        # oasbench run exits 1 when a case fails and writes the scorecard; any other failure
+        # leaves no scorecard.
+        status=0
+        python3 -m oasbench "${args[@]}" || status=$?
+        if [ ! -f "$json" ]; then
+          echo "::error::oas-bench did not produce a scorecard (exit status $status)"
+          exit $(( status == 0 ? 1 : status ))
+        fi
+
+        cat "$markdown" >> "$GITHUB_STEP_SUMMARY"
+        python3 - "$json" >> "$GITHUB_OUTPUT" <<'EOF'
+        import json
+        import sys
+
+        with open(sys.argv[1], encoding="utf-8") as handle:
+            results = json.load(handle)["results"]
+        outcomes = [v["outcome"] for r in results for v in r["verdicts"].values() if v["outcome"] != "n/a"]
+        print(f"passed={outcomes.count('pass')}")
+        print(f"applicable={len(outcomes)}")
+        EOF
+        echo "scorecard-json=$json" >> "$GITHUB_OUTPUT"
+        echo "scorecard-markdown=$markdown" >> "$GITHUB_OUTPUT"
+
+        if [ "$status" -ne 0 ] && [ "$FAIL_ON_FAILURE" = "true" ]; then
+          echo "::error::Some oas-bench cases failed; the job summary lists them."
+          exit "$status"
+        fi
