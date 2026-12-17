@@ -85,7 +85,9 @@ def test_serve_strips_local_checkout_prefix_from_case_paths(monkeypatch: object,
     monkeypatch.setattr(sys, "stdin", io.StringIO("{}"))  # type: ignore[attr-defined]
 
     def fail(_request: dict[str, object]) -> dict[str, object]:
-        raise RuntimeError('Cannot resolve "file:///tmp/work/oas-bench/cases/resolve/res-008/spec/openapi.yaml#/A"')
+        raise RuntimeError(
+            'Cannot resolve "file:///tmp/work/oas-bench/cases/resolve/res-008/spec/openapi.yaml#/A"'
+        )
 
     serve(fail)
     out = json.loads(capsys.readouterr().out)  # type: ignore[attr-defined]
