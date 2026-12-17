@@ -1,0 +1,109 @@
+name: action
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: test (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: An adapter that answers every case correctly passes all of them
+        id: oracle
+        uses: ./
+        with:
+          tools-file: .github/action-test/tools.json
+          tool: oracle
+
+      - name: Check the scores and scorecards
+        shell: bash
+        env:
+          PASSED: ${{ steps.oracle.outputs.passed }}
+          APPLICABLE: ${{ steps.oracle.outputs.applicable }}
+          JSON: ${{ steps.oracle.outputs.scorecard-json }}
+          MARKDOWN: ${{ steps.oracle.outputs.scorecard-markdown }}
+        run: |
+          set -euo pipefail
+          diff_cases=$(find cases/diff -name case.json | wc -l)
+          test "$APPLICABLE" -eq "$diff_cases"
+          test "$PASSED" -eq "$APPLICABLE"
+          test -s "$JSON"
+          grep -q '^| oracle' "$MARKDOWN"
+
+      - name: A failing case fails the step
+        id: contrary
+        continue-on-error: true
+        uses: ./
+        with:
+          tools-file: .github/action-test/tools.json
+          tool: contrary
+
+      - name: Check that the step failed with no cases passed
+        shell: bash
+        env:
+          OUTCOME: ${{ steps.contrary.outcome }}
+          PASSED: ${{ steps.contrary.outputs.passed }}
+        run: |
+          set -euo pipefail
+          test "$OUTCOME" = failure
+          test "$PASSED" -eq 0
+
+      - name: With fail-on-failure false, a failing case is only reported
+        id: report
+        uses: ./
+        with:
+          tools-file: .github/action-test/tools.json
+          tool: contrary
+          only: dif-001
+          fail-on-failure: "false"
+
+      - name: Check the report
+        shell: bash
+        env:
+          PASSED: ${{ steps.report.outputs.passed }}
+          APPLICABLE: ${{ steps.report.outputs.applicable }}
+        run: |
+          set -euo pipefail
+          test "$PASSED" -eq 0
+          test "$APPLICABLE" -eq 1
+
+  python-on-path:
+    name: test (python already set up)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.10"
+
+      - name: The action uses the Python on the PATH
+        id: oracle
+        uses: ./
+        with:
+          tools-file: .github/action-test/tools.json
+          tool: oracle
+          only: dif-00
+          python-version: ""
+
+      - name: Check the scores
+        shell: bash
+        env:
+          PASSED: ${{ steps.oracle.outputs.passed }}
+          APPLICABLE: ${{ steps.oracle.outputs.applicable }}
+        run: |
+          set -euo pipefail
+          test "$APPLICABLE" -gt 0
+          test "$PASSED" -eq "$APPLICABLE"
+          python3 -c 'import sys, oasbench; assert sys.version_info[:2] == (3, 10), sys.version'

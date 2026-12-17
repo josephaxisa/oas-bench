@@ -1,0 +1,18 @@
+{
+  "tools": [
+    {
+      "name": "oracle",
+      "label": "oracle (answers each case's expectation)",
+      "version": "0",
+      "kinds": ["diff"],
+      "command": ["{python}", "{root}/oracle.py"]
+    },
+    {
+      "name": "contrary",
+      "label": "contrary (answers the opposite)",
+      "version": "0",
+      "kinds": ["diff"],
+      "command": ["{python}", "{root}/oracle.py", "--contrary"]
+    }
+  ]
+}
