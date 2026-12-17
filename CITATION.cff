@@ -16,6 +16,7 @@ repository-code: https://github.com/josephaxisa/oas-bench
 url: https://github.com/josephaxisa/oas-bench
 license: Apache-2.0
 version: 0.1.0
+date-released: "2026-12-17"
 keywords:
   - OpenAPI
   - conformance testing

@@ -92,7 +92,7 @@ The repository is also a GitHub Action. Point it at a `tools.json` that lists yo
 job summary and, by default, fails the step when a case fails. Its inputs are in [action.yml](action.yml).
 
 ```yaml
-- uses: josephaxisa/oas-bench@main       # pin a commit SHA for reproducible scores
+- uses: josephaxisa/oas-bench@v0.1.0     # a release fixes the cases, so its scores are reproducible
   with:
     tools-file: oas-bench/tools.json
 ```
