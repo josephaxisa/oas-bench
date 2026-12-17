@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: If you use oas-bench or its results, please cite it as below.
+type: software
+title: "oas-bench: conformance cases for tools that read OpenAPI descriptions"
+abstract: >-
+  A test bench for tools that read OpenAPI descriptions: resolvers, code generators and
+  breaking-change detectors. Each case quotes the OpenAPI Specification text its expectation
+  follows from, and checks whether a tool resolves $ref across files and base URIs, reads Schema
+  Objects as the 3.0, 3.1 and 3.2 specifications define them, generates models that load every
+  valid instance, and reports breaking changes correctly. Corpus studies of real descriptions
+  from APIs.guru and GitHub measure how often each behavior matters in practice.
+authors:
+  - family-names: Axisa
+    given-names: Joseph
+repository-code: https://github.com/josephaxisa/oas-bench
+url: https://github.com/josephaxisa/oas-bench
+license: Apache-2.0
+version: 0.1.0
+keywords:
+  - OpenAPI
+  - conformance testing
+  - JSON Schema
+  - $ref resolution
+  - code generation
+  - breaking changes
+  - API tooling

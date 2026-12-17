@@ -97,6 +97,12 @@ job summary and, by default, fails the step when a case fails. Its inputs are in
     tools-file: oas-bench/tools.json
 ```
 
+## Contributing
+
+New cases, adapters and disputes of a result are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md),
+and [GOVERNANCE.md](GOVERNANCE.md) for how cases and results are decided. To cite oas-bench, use
+[CITATION.cff](CITATION.cff).
+
 ## License
 
 Apache License 2.0. See [LICENSE](LICENSE).
