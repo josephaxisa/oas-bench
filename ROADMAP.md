@@ -52,7 +52,7 @@ GitHub). It is archived on Zenodo
 | Gap | Evidence |
 | --- | --- |
 | `nullable: true` in 3.1, where it is an unknown keyword | 384 of 1,855 GitHub 3.1 descriptions ([study](study/RESULTS-github.md)) |
-| No shared definition of a breaking change | Detectors disagree on 31 of 92 real version pairs ([study](study/RESULTS.md)) |
+| No shared definition of a breaking change | oasdiff and openapi-changes disagree on 31 of 92 real version pairs both tools read ([study](study/RESULTS.md)) |
 | `$ref` siblings, ignored in 3.0 and applied in 3.1 | `res-004`, `res-005` |
 | `$id` as the base URI for a relative `$ref` | `res-003` |
 
