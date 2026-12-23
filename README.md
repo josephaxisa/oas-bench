@@ -17,10 +17,10 @@ describing the suite and its corpus studies is [arXiv:2612.36008](https://arxiv.
 
 ## Results
 
-The suite now has 45 cases: `dif-011` through `dif-013` were added on 2026-10-18 and `dif-014`
-through `dif-018` on 2026-12-13, bringing the diff kind to 18 cases. The table below is the
-initial 37-case baseline, scored on 2026-10-11 ([full scorecard](results/latest.md),
-[findings](FINDINGS.md)), so its diff column is out of 10:
+The suite has 45 cases. The table below scores every tool, at the version pinned in `tools.json`,
+on every case. It was scored on 2026-12-23 ([full scorecard](results/latest.md),
+[findings](FINDINGS.md)). The first scorecard, 37 cases scored on 2026-10-11, is kept in
+[results/2026-10-11.md](results/2026-10-11.md).
 
 | Tool | Version | resolve | codegen | diff |
 | --- | --- | ---: | ---: | ---: |
@@ -29,11 +29,10 @@ initial 37-case baseline, scored on 2026-10-11 ([full scorecard](results/latest.
 | @redocly/openapi-core | 2.62.1 | 14 / 15 | | |
 | prance | 26.7.19.0 | 11 / 15 | | |
 | openapi-generator (Python) | 7.26.0 | 8 / 15 | 10 / 12 | |
-| oasdiff | 1.33.0 | | | 9 / 10 |
-| openapi-changes | 0.2.12 | | | 6 / 10 |
-
-FastMCP 4.2.6 (`from_openapi`), added later, passes 5 / 15 resolve cases
-([scorecard of 2026-11-28](results/2026-11-28-fastmcp-4.2.6.md)).
+| FastMCP (`from_openapi`) | 4.2.6 | 5 / 15 | | |
+| kin-openapi | 0.153.0 | 14 / 15 | | |
+| oasdiff | 1.33.0 | | | 16 / 18 |
+| openapi-changes | 0.2.12 | | | 9 / 18 |
 
 Rescores of 2026-12-09 (all 13 diff cases then): oasdiff 1.42.0 passes 13 / 13
 ([scorecard](results/2026-12-09-oasdiff-1.42.0.md)). Cross-version 3.0-to-3.1 pairs
@@ -58,7 +57,7 @@ Rescores of 2026-12-13 ([kin-openapi](results/2026-12-13-kin-openapi-0.153.0.md)
   and is scored on its verdicts, passes 12 / 18.
 
 A corpus study checks the same behaviors on 1,953 real descriptions from the APIs.guru
-directory ([protocol](study/README.md), [results](study/RESULTS.md)). Three of the cases came
+directory ([protocol](study/README.md), [results](study/RESULTS.md)). Four of the cases came
 from it. A second corpus of 2,258 descriptions from GitHub, chosen for 3.1 and for descriptions
 split across files, is in [study/RESULTS-github.md](study/RESULTS-github.md); three more cases
 came from it. A per-provider impact study of 82 named providers, by sector, is in
