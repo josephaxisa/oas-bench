@@ -528,8 +528,8 @@ code, pre { font-family: var(--code); }
     <div class="intro__cols">
       <p data-reveal style="--i:1"><b>Three kinds of work.</b> Resolve cases ask whether the resolved document means what the source documents mean. Codegen cases ask whether a generated model loads every instance its schema accepts. Diff cases ask whether a change between two descriptions is breaking.</p>
       <p data-reveal style="--i:2"><b>Judged by the text.</b> Every case quotes the sentence of the specification its expectation follows from. A reference validator checks the instances the schema must accept and reject. Where the specification is silent, the case is marked derived, never a violation.</p>
-      <p data-reveal style="--i:3"><b>Cases from the field.</b> 40 cases, each written to isolate one rule. Seven of them were found by running the tools on 4,211 real descriptions from the APIs.guru directory and from GitHub, where they broke in ways no one had written a case for.</p>
-      <p data-reveal style="--i:4"><b>Where it stands.</b> Last scored on <span data-scored-date>25 October 2026</span> against seven tools at pinned versions, and FastMCP, added since, on 28 November 2026. Work in progress: the command-line tool and the Python package are named <code>oasbench</code>. Four fixes it led to have shipped upstream, in libopenapi and oasdiff/yaml3.</p>
+      <p data-reveal style="--i:3"><b>Cases from the field.</b> 45 cases, each written to isolate one rule. Seven of them were found by running the tools on 4,211 real descriptions from the APIs.guru directory and from GitHub, where they broke in ways no one had written a case for.</p>
+      <p data-reveal style="--i:4"><b>Where it stands.</b> Last scored on <span data-scored-date>23 December 2026</span> against nine tools at pinned versions. Work in progress: the command-line tool and the Python package are named <code>oasbench</code>. Four fixes it led to have shipped upstream, in libopenapi and oasdiff/yaml3.</p>
     </div>
   </div>
 </section>
@@ -548,7 +548,7 @@ code, pre { font-family: var(--code); }
 
   <div class="outputs__stage" data-reveal style="--i:2">
     <article class="sheet" id="sheet-score" role="tabpanel" aria-labelledby="tab-score" data-ui data-desc="Passed out of applicable, per tool and kind of work. Kept in the repository as a dated file in results/, one per run.">
-      <h3 id="score-title">oasbench scorecard, 2026-10-25</h3>
+      <h3 id="score-title">oasbench scorecard, 2026-12-23</h3>
       <p class="sheet__meta">Summary, passed / applicable</p>
       <table>
         <thead><tr><th>Tool</th><th>Version</th><th class="n">resolve</th><th class="n">codegen</th><th class="n">diff</th></tr></thead>
@@ -558,11 +558,13 @@ code, pre { font-family: var(--code); }
           <tr><td>@redocly/openapi-core</td><td>2.62.1</td><td class="n">14 / 15</td><td class="n"></td><td class="n"></td></tr>
           <tr><td>prance</td><td>26.7.19.0</td><td class="n">11 / 15</td><td class="n"></td><td class="n"></td></tr>
           <tr><td>openapi-generator</td><td>7.26.0</td><td class="n">8 / 15</td><td class="n">10 / 12</td><td class="n"></td></tr>
-          <tr><td>oasdiff</td><td>1.33.0</td><td class="n"></td><td class="n"></td><td class="n">12 / 13</td></tr>
-          <tr><td>openapi-changes</td><td>0.2.12</td><td class="n"></td><td class="n"></td><td class="n">6 / 13</td></tr>
+          <tr><td>fastmcp (from_openapi)</td><td>4.2.6</td><td class="n">5 / 15</td><td class="n"></td><td class="n"></td></tr>
+          <tr><td>kin-openapi</td><td>0.153.0</td><td class="n">14 / 15</td><td class="n"></td><td class="n"></td></tr>
+          <tr><td>oasdiff</td><td>1.33.0</td><td class="n"></td><td class="n"></td><td class="n">16 / 18</td></tr>
+          <tr><td>openapi-changes</td><td>0.2.12</td><td class="n"></td><td class="n"></td><td class="n">9 / 18</td></tr>
         </tbody>
       </table>
-      <p class="sheet__meta" style="margin-top:18px;margin-bottom:0"><span id="score-cases">40</span> cases. A blank cell means the tool does not do that kind of work.</p>
+      <p class="sheet__meta" style="margin-top:18px;margin-bottom:0"><span id="score-cases">45</span> cases. A blank cell means the tool does not do that kind of work.</p>
     </article>
 
     <article class="sheet sheet--narrow" id="sheet-case" role="tabpanel" aria-labelledby="tab-case" hidden data-ui data-desc="One folder per rule: a case.json that quotes the specification, and the OpenAPI documents it tests.">
@@ -704,17 +706,17 @@ code, pre { font-family: var(--code); }
   <div class="board">
     <div class="tile tile--head" data-reveal>
       <h2 id="tools-title">Nine tools, pinned</h2>
-      <p>Released versions only, scored on <span data-scored-date>25 October 2026</span> and pinned in <code>tools.json</code>. Maintainers can rerun any verdict and dispute it.</p>
+      <p>Released versions only, scored on <span data-scored-date>23 December 2026</span> and pinned in <code>tools.json</code>. Maintainers can rerun any verdict and dispute it.</p>
     </div>
     <div class="tile" data-tool="swagger-parser" data-reveal style="--i:1"><div><p class="tile__name">@apidevtools/<wbr>swagger-parser</p><p class="tile__ver">13.1.0 · JavaScript</p></div><div class="tile__foot"><p class="tile__score"><b>13 / 15</b> resolve</p><svg class="spark" viewBox="0 0 96 32" aria-hidden="true"></svg></div></div>
     <div class="tile" data-tool="readme-openapi-parser" data-reveal style="--i:2"><div><p class="tile__name">@readme/<wbr>openapi-parser</p><p class="tile__ver">9.1.0 · JavaScript</p></div><div class="tile__foot"><p class="tile__score"><b>12 / 15</b> resolve</p><svg class="spark" viewBox="0 0 96 32" aria-hidden="true"></svg></div></div>
     <div class="tile" data-tool="redocly" data-reveal style="--i:1"><div><p class="tile__name">@redocly/<wbr>openapi-core</p><p class="tile__ver">2.62.1 · JavaScript</p></div><div class="tile__foot"><p class="tile__score"><b>14 / 15</b> resolve</p><svg class="spark" viewBox="0 0 96 32" aria-hidden="true"></svg></div></div>
     <div class="tile" data-tool="prance" data-reveal style="--i:2"><div><p class="tile__name">prance</p><p class="tile__ver">26.7.19.0 · Python</p></div><div class="tile__foot"><p class="tile__score"><b>11 / 15</b> resolve</p><svg class="spark" viewBox="0 0 96 32" aria-hidden="true"></svg></div></div>
     <div class="tile" data-tool="openapi-generator" data-reveal style="--i:3"><div><p class="tile__name">openapi-generator</p><p class="tile__ver">7.26.0 · Java, Python client</p></div><div class="tile__foot"><p class="tile__score"><b>8 / 15</b> resolve · <b>10 / 12</b> codegen</p><svg class="spark" viewBox="0 0 96 32" aria-hidden="true"></svg></div></div>
-    <div class="tile" data-tool="oasdiff" data-reveal style="--i:4"><div><p class="tile__name">oasdiff</p><p class="tile__ver">1.33.0 · Go</p></div><div class="tile__foot"><p class="tile__score"><b>12 / 13</b> diff</p><svg class="spark" viewBox="0 0 96 32" aria-hidden="true"></svg></div></div>
-    <div class="tile" data-tool="openapi-changes" data-reveal style="--i:1"><div><p class="tile__name">openapi-changes</p><p class="tile__ver">0.2.12 · Go</p></div><div class="tile__foot"><p class="tile__score"><b>6 / 13</b> diff</p><svg class="spark" viewBox="0 0 96 32" aria-hidden="true"></svg></div></div>
-    <div class="tile" data-tool="fastmcp" data-reveal style="--i:2"><div><p class="tile__name">fastmcp</p><p class="tile__ver">4.2.6 · Python, from_openapi · scored 28 November 2026</p></div><div class="tile__foot"><p class="tile__score"><b>5 / 15</b> resolve</p><svg class="spark" viewBox="0 0 96 32" aria-hidden="true"></svg></div></div>
-    <div class="tile" data-tool="kin-openapi" data-reveal style="--i:3"><div><p class="tile__name">kin-openapi</p><p class="tile__ver">0.153.0 · Go · scored 13 December 2026</p></div><div class="tile__foot"><p class="tile__score"><b>14 / 15</b> resolve</p><svg class="spark" viewBox="0 0 96 32" aria-hidden="true"></svg></div></div>
+    <div class="tile" data-tool="oasdiff" data-reveal style="--i:4"><div><p class="tile__name">oasdiff</p><p class="tile__ver">1.33.0 · Go</p></div><div class="tile__foot"><p class="tile__score"><b>16 / 18</b> diff</p><svg class="spark" viewBox="0 0 96 32" aria-hidden="true"></svg></div></div>
+    <div class="tile" data-tool="openapi-changes" data-reveal style="--i:1"><div><p class="tile__name">openapi-changes</p><p class="tile__ver">0.2.12 · Go</p></div><div class="tile__foot"><p class="tile__score"><b>9 / 18</b> diff</p><svg class="spark" viewBox="0 0 96 32" aria-hidden="true"></svg></div></div>
+    <div class="tile" data-tool="fastmcp" data-reveal style="--i:2"><div><p class="tile__name">fastmcp</p><p class="tile__ver">4.2.6 · Python, from_openapi</p></div><div class="tile__foot"><p class="tile__score"><b>5 / 15</b> resolve</p><svg class="spark" viewBox="0 0 96 32" aria-hidden="true"></svg></div></div>
+    <div class="tile" data-tool="kin-openapi" data-reveal style="--i:3"><div><p class="tile__name">kin-openapi</p><p class="tile__ver">0.153.0 · Go</p></div><div class="tile__foot"><p class="tile__score"><b>14 / 15</b> resolve</p><svg class="spark" viewBox="0 0 96 32" aria-hidden="true"></svg></div></div>
     <a class="tile tile--add" data-reveal style="--i:4" href="https://github.com/josephaxisa/oas-bench/tree/main/adapters">
       <p class="tile__name">Add your tool</p>
       <p>An adapter is a short script that runs a tool on a case and hands its output to the judge. The three JavaScript resolvers share one of 39 lines.</p>
@@ -925,7 +927,7 @@ pip install -e .
     </nav>
     <div class="ft-meta">
       <p>Last scored</p>
-      <p class="nums"><span data-scored-date>25 October 2026</span><br><span data-case-count>40</span> cases · 9 tools</p>
+      <p class="nums"><span data-scored-date>23 December 2026</span><br><span data-case-count>45</span> cases · 9 tools</p>
     </div>
     <div class="ft-repo">
       <a class="link" href="https://github.com/josephaxisa/oas-bench">github.com/<wbr>josephaxisa/<wbr>oas-bench</a>

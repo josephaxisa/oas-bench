@@ -1,5 +1,5 @@
 {
-  "date": "2026-10-25",
+  "date": "2026-12-23",
   "tools": [
     {
       "name": "swagger-parser",
@@ -25,6 +25,16 @@
       "name": "openapi-generator",
       "label": "openapi-generator",
       "version": "7.26.0"
+    },
+    {
+      "name": "fastmcp",
+      "label": "fastmcp (from_openapi)",
+      "version": "4.2.6"
+    },
+    {
+      "name": "kin-openapi",
+      "label": "kin-openapi",
+      "version": "0.153.0"
     },
     {
       "name": "oasdiff",
@@ -63,6 +73,14 @@
           "outcome": "n/a",
           "reasons": []
         },
+        "fastmcp": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "kin-openapi": {
+          "outcome": "n/a",
+          "reasons": []
+        },
         "oasdiff": {
           "outcome": "pass",
           "reasons": []
@@ -98,6 +116,14 @@
           "outcome": "n/a",
           "reasons": []
         },
+        "fastmcp": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "kin-openapi": {
+          "outcome": "n/a",
+          "reasons": []
+        },
         "oasdiff": {
           "outcome": "pass",
           "reasons": []
@@ -130,6 +156,14 @@
           "reasons": []
         },
         "openapi-generator": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "fastmcp": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "kin-openapi": {
           "outcome": "n/a",
           "reasons": []
         },
@@ -170,6 +204,14 @@
           "outcome": "n/a",
           "reasons": []
         },
+        "fastmcp": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "kin-openapi": {
+          "outcome": "n/a",
+          "reasons": []
+        },
         "oasdiff": {
           "outcome": "pass",
           "reasons": []
@@ -202,6 +244,14 @@
           "reasons": []
         },
         "openapi-generator": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "fastmcp": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "kin-openapi": {
           "outcome": "n/a",
           "reasons": []
         },
@@ -240,11 +290,17 @@
           "outcome": "n/a",
           "reasons": []
         },
+        "fastmcp": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "kin-openapi": {
+          "outcome": "n/a",
+          "reasons": []
+        },
         "oasdiff": {
-          "outcome": "fail",
-          "reasons": [
-            "reported breaking, expected the opposite"
-          ]
+          "outcome": "pass",
+          "reasons": []
         },
         "openapi-changes": {
           "outcome": "fail",
@@ -276,6 +332,14 @@
           "reasons": []
         },
         "openapi-generator": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "fastmcp": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "kin-openapi": {
           "outcome": "n/a",
           "reasons": []
         },
@@ -314,6 +378,14 @@
           "outcome": "n/a",
           "reasons": []
         },
+        "fastmcp": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "kin-openapi": {
+          "outcome": "n/a",
+          "reasons": []
+        },
         "oasdiff": {
           "outcome": "pass",
           "reasons": []
@@ -346,6 +418,14 @@
           "reasons": []
         },
         "openapi-generator": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "fastmcp": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "kin-openapi": {
           "outcome": "n/a",
           "reasons": []
         },
@@ -386,6 +466,14 @@
           "outcome": "n/a",
           "reasons": []
         },
+        "fastmcp": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "kin-openapi": {
+          "outcome": "n/a",
+          "reasons": []
+        },
         "oasdiff": {
           "outcome": "pass",
           "reasons": []
@@ -420,6 +508,14 @@
           "reasons": []
         },
         "openapi-generator": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "fastmcp": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "kin-openapi": {
           "outcome": "n/a",
           "reasons": []
         },
@@ -460,6 +556,14 @@
           "outcome": "n/a",
           "reasons": []
         },
+        "fastmcp": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "kin-openapi": {
+          "outcome": "n/a",
+          "reasons": []
+        },
         "oasdiff": {
           "outcome": "pass",
           "reasons": []
@@ -497,6 +601,14 @@
           "outcome": "n/a",
           "reasons": []
         },
+        "fastmcp": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "kin-openapi": {
+          "outcome": "n/a",
+          "reasons": []
+        },
         "oasdiff": {
           "outcome": "pass",
           "reasons": []
@@ -506,6 +618,229 @@
           "reasons": [
             "reported not breaking, expected the opposite"
           ]
+        }
+      }
+    },
+    {
+      "case": "dif-014-additional-operation-removed",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "fastmcp": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "kin-openapi": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "fail",
+          "reasons": [
+            "reported not breaking, expected the opposite"
+          ]
+        },
+        "openapi-changes": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "dif-015-additional-operation-request-property-becomes-required",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "fastmcp": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "kin-openapi": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "fail",
+          "reasons": [
+            "reported not breaking, expected the opposite"
+          ]
+        },
+        "openapi-changes": {
+          "outcome": "fail",
+          "reasons": [
+            "reported not breaking, expected the opposite"
+          ]
+        }
+      }
+    },
+    {
+      "case": "dif-016-item-schema-request-property-becomes-required",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "fastmcp": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "kin-openapi": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "pass",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "dif-017-item-schema-response-enum-value-added",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "fastmcp": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "kin-openapi": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "fail",
+          "reasons": [
+            "reported not breaking, expected the opposite"
+          ]
+        }
+      }
+    },
+    {
+      "case": "dif-018-item-schema-request-enum-value-added",
+      "kind": "diff",
+      "status": "derived",
+      "verdicts": {
+        "swagger-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "readme-openapi-parser": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "redocly": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "prance": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "openapi-generator": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "fastmcp": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "kin-openapi": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "oasdiff": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "openapi-changes": {
+          "outcome": "pass",
+          "reasons": []
         }
       }
     },
@@ -532,6 +867,14 @@
         },
         "openapi-generator": {
           "outcome": "pass",
+          "reasons": []
+        },
+        "fastmcp": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "kin-openapi": {
+          "outcome": "n/a",
           "reasons": []
         },
         "oasdiff": {
@@ -569,6 +912,14 @@
           "outcome": "pass",
           "reasons": []
         },
+        "fastmcp": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "kin-openapi": {
+          "outcome": "n/a",
+          "reasons": []
+        },
         "oasdiff": {
           "outcome": "n/a",
           "reasons": []
@@ -602,6 +953,14 @@
         },
         "openapi-generator": {
           "outcome": "pass",
+          "reasons": []
+        },
+        "fastmcp": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "kin-openapi": {
+          "outcome": "n/a",
           "reasons": []
         },
         "oasdiff": {
@@ -639,6 +998,14 @@
           "outcome": "pass",
           "reasons": []
         },
+        "fastmcp": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "kin-openapi": {
+          "outcome": "n/a",
+          "reasons": []
+        },
         "oasdiff": {
           "outcome": "n/a",
           "reasons": []
@@ -672,6 +1039,14 @@
         },
         "openapi-generator": {
           "outcome": "pass",
+          "reasons": []
+        },
+        "fastmcp": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "kin-openapi": {
+          "outcome": "n/a",
           "reasons": []
         },
         "oasdiff": {
@@ -709,6 +1084,14 @@
           "outcome": "pass",
           "reasons": []
         },
+        "fastmcp": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "kin-openapi": {
+          "outcome": "n/a",
+          "reasons": []
+        },
         "oasdiff": {
           "outcome": "n/a",
           "reasons": []
@@ -742,6 +1125,14 @@
         },
         "openapi-generator": {
           "outcome": "pass",
+          "reasons": []
+        },
+        "fastmcp": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "kin-openapi": {
+          "outcome": "n/a",
           "reasons": []
         },
         "oasdiff": {
@@ -779,6 +1170,14 @@
           "outcome": "pass",
           "reasons": []
         },
+        "fastmcp": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "kin-openapi": {
+          "outcome": "n/a",
+          "reasons": []
+        },
         "oasdiff": {
           "outcome": "n/a",
           "reasons": []
@@ -812,6 +1211,14 @@
         },
         "openapi-generator": {
           "outcome": "pass",
+          "reasons": []
+        },
+        "fastmcp": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "kin-openapi": {
+          "outcome": "n/a",
           "reasons": []
         },
         "oasdiff": {
@@ -852,6 +1259,14 @@
             "Pet: cannot load {\"kind\":\"dog\",\"name\":\"Rex\"}: ValueError: Multiple matches found when deserializing the JSON string into Pet with oneOf schemas: Cat, Dog. Details:"
           ]
         },
+        "fastmcp": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "kin-openapi": {
+          "outcome": "n/a",
+          "reasons": []
+        },
         "oasdiff": {
           "outcome": "n/a",
           "reasons": []
@@ -885,6 +1300,14 @@
         },
         "openapi-generator": {
           "outcome": "pass",
+          "reasons": []
+        },
+        "fastmcp": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "kin-openapi": {
+          "outcome": "n/a",
           "reasons": []
         },
         "oasdiff": {
@@ -925,6 +1348,14 @@
             "Link: cannot load {\"self\":\"/pub/health_question_definition/21\"}: ValidationError: 1 validation error for Link"
           ]
         },
+        "fastmcp": {
+          "outcome": "n/a",
+          "reasons": []
+        },
+        "kin-openapi": {
+          "outcome": "n/a",
+          "reasons": []
+        },
         "oasdiff": {
           "outcome": "n/a",
           "reasons": []
@@ -960,6 +1391,16 @@
           "outcome": "pass",
           "reasons": []
         },
+        "fastmcp": {
+          "outcome": "error",
+          "reasons": [
+            "ValueError: Failed to resolve reference './schemas/pet.yaml': External or non-local reference not supported: ./schemas/pet.yaml"
+          ]
+        },
+        "kin-openapi": {
+          "outcome": "pass",
+          "reasons": []
+        },
         "oasdiff": {
           "outcome": "n/a",
           "reasons": []
@@ -992,6 +1433,16 @@
           "reasons": []
         },
         "openapi-generator": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "fastmcp": {
+          "outcome": "error",
+          "reasons": [
+            "ValueError: Failed to resolve reference './schemas/pet.yaml': External or non-local reference not supported: ./schemas/pet.yaml"
+          ]
+        },
+        "kin-openapi": {
           "outcome": "pass",
           "reasons": []
         },
@@ -1034,6 +1485,18 @@
           ]
         },
         "openapi-generator": {
+          "outcome": "fail",
+          "reasons": [
+            "/components/schemas/Pet: reference left unresolved: /components/schemas/tag"
+          ]
+        },
+        "fastmcp": {
+          "outcome": "error",
+          "reasons": [
+            "ValueError: External or non-local reference not supported: tag. FastMCP only supports local schema references starting with '#/'. Please include all schema definitions within the OpenAPI document."
+          ]
+        },
+        "kin-openapi": {
           "outcome": "fail",
           "reasons": [
             "/components/schemas/Pet: reference left unresolved: /components/schemas/tag"
@@ -1082,6 +1545,16 @@
             "/components/schemas/Item: accepts {\"id\":1}, which it must reject"
           ]
         },
+        "fastmcp": {
+          "outcome": "fail",
+          "reasons": [
+            "/components/schemas/Item: accepts {\"name\":\"a\"}, which it must reject"
+          ]
+        },
+        "kin-openapi": {
+          "outcome": "pass",
+          "reasons": []
+        },
         "oasdiff": {
           "outcome": "n/a",
           "reasons": []
@@ -1123,6 +1596,14 @@
           "outcome": "pass",
           "reasons": []
         },
+        "fastmcp": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "kin-openapi": {
+          "outcome": "pass",
+          "reasons": []
+        },
         "oasdiff": {
           "outcome": "n/a",
           "reasons": []
@@ -1158,6 +1639,16 @@
           "outcome": "pass",
           "reasons": []
         },
+        "fastmcp": {
+          "outcome": "fail",
+          "reasons": [
+            "/paths/~1pets/get/responses/200/content/application~1json/schema: no 'get' in the document"
+          ]
+        },
+        "kin-openapi": {
+          "outcome": "pass",
+          "reasons": []
+        },
         "oasdiff": {
           "outcome": "n/a",
           "reasons": []
@@ -1190,6 +1681,16 @@
           "reasons": []
         },
         "openapi-generator": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "fastmcp": {
+          "outcome": "error",
+          "reasons": [
+            "ValueError: Failed to resolve reference './common.yaml#/components/schemas/Pet': External or non-local reference not supported: ./common.yaml#/components/schemas/Pet"
+          ]
+        },
+        "kin-openapi": {
           "outcome": "pass",
           "reasons": []
         },
@@ -1230,6 +1731,14 @@
           "outcome": "pass",
           "reasons": []
         },
+        "fastmcp": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "kin-openapi": {
+          "outcome": "pass",
+          "reasons": []
+        },
         "oasdiff": {
           "outcome": "n/a",
           "reasons": []
@@ -1262,6 +1771,16 @@
           "reasons": []
         },
         "openapi-generator": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "fastmcp": {
+          "outcome": "fail",
+          "reasons": [
+            "/paths/~1pets/post/requestBody/content/application~1json/schema: no '/pets' in the document"
+          ]
+        },
+        "kin-openapi": {
           "outcome": "pass",
           "reasons": []
         },
@@ -1299,6 +1818,16 @@
           ]
         },
         "openapi-generator": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "fastmcp": {
+          "outcome": "fail",
+          "reasons": [
+            "/paths/~1pets~1{petId}/patch/requestBody/content/application~1json/schema: accepts {}, which it must reject"
+          ]
+        },
+        "kin-openapi": {
           "outcome": "pass",
           "reasons": []
         },
@@ -1340,6 +1869,14 @@
             "/components/schemas/Pet: accepts [1,2], which it must reject"
           ]
         },
+        "fastmcp": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "kin-openapi": {
+          "outcome": "pass",
+          "reasons": []
+        },
         "oasdiff": {
           "outcome": "n/a",
           "reasons": []
@@ -1376,6 +1913,14 @@
           "reasons": [
             "/components/schemas/Domain/properties/gitBranch: rejects null, which it must accept"
           ]
+        },
+        "fastmcp": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "kin-openapi": {
+          "outcome": "pass",
+          "reasons": []
         },
         "oasdiff": {
           "outcome": "n/a",
@@ -1414,6 +1959,14 @@
             "/components/schemas/Mass: rejects 0.5, which it must accept",
             "/components/schemas/Mass: rejects 99.5, which it must accept"
           ]
+        },
+        "fastmcp": {
+          "outcome": "pass",
+          "reasons": []
+        },
+        "kin-openapi": {
+          "outcome": "pass",
+          "reasons": []
         },
         "oasdiff": {
           "outcome": "n/a",
@@ -1456,6 +2009,16 @@
             "/paths/~1variables/get/responses/200/content/application~1json/schema/items: rejects {\"name\":\"n\",\"example\":\"John Doe\"}, which it must accept"
           ]
         },
+        "fastmcp": {
+          "outcome": "error",
+          "reasons": [
+            "ValueError: External or non-local reference not supported: ./variable.yaml. FastMCP only supports local schema references starting with '#/'. Please include all schema definitions within the OpenAPI document."
+          ]
+        },
+        "kin-openapi": {
+          "outcome": "pass",
+          "reasons": []
+        },
         "oasdiff": {
           "outcome": "n/a",
           "reasons": []
@@ -1493,6 +2056,17 @@
             "/components/schemas/Command: rejects {\"command\":\"ls\"}, which it must accept",
             "/components/schemas/Command: rejects {\"argv\":[\"ls\",\"-la\"]}, which it must accept"
           ]
+        },
+        "fastmcp": {
+          "outcome": "fail",
+          "reasons": [
+            "/components/schemas/Command: accepts {}, which it must reject",
+            "/components/schemas/Command: accepts {\"command\":\"ls\",\"argv\":[\"ls\"]}, which it must reject"
+          ]
+        },
+        "kin-openapi": {
+          "outcome": "pass",
+          "reasons": []
         },
         "oasdiff": {
           "outcome": "n/a",
