@@ -21,8 +21,8 @@ GitHub). It is archived on Zenodo
 
 ## OpenAPI 3.2 and AI tool-calling schemas (next)
 
-- **OpenAPI 3.2.0 and Overlay 1.0.** Extend the suite to OpenAPI 3.2.0, building on the five 3.2
-  diff cases (`dif-014` to `dif-018`), and to OpenAPI Overlay 1.0.
+- **OpenAPI 3.2 and Overlay 1.x.** Extend the suite to OpenAPI 3.2, building on the five 3.2 diff
+  cases (`dif-014` to `dif-018`), and to OpenAPI Overlay 1.x.
 - **AI/MCP tool-calling schema track.** Score OpenAPI-to-MCP and LLM schema translators, such as
   FastMCP, on the reference, inheritance and nullability failures that produce malformed tool
   calls. This builds on the December 2026 proposal to the official Model Context Protocol
