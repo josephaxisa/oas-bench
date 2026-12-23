@@ -14,7 +14,10 @@ releasing, so the cases, the scorecards and the regression gates keep following 
 Release [0.1.0](https://github.com/josephaxisa/oas-bench/releases/tag/v0.1.0) (2026-12-17) has 45
 cases, 40 for OpenAPI 3.0 and 3.1 and the first five for 3.2, scored on seven tools plus FastMCP
 and kin-openapi, and corpus studies of 4,211 real descriptions (1,953 from APIs.guru, 2,258 from
-GitHub). See the [README](README.md#results) and [FINDINGS.md](FINDINGS.md).
+GitHub). It is archived on Zenodo
+([doi:10.5281/zenodo.25343952](https://doi.org/10.5281/zenodo.25343952)) and described in
+[arXiv:2612.36008](https://arxiv.org/abs/2612.36008). See the [README](README.md#results) and
+[FINDINGS.md](FINDINGS.md).
 
 ## OpenAPI 3.2 and AI tool-calling schemas (next)
 

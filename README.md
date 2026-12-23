@@ -11,6 +11,10 @@ Specification.
 
 The command-line tool and Python package are named `oasbench`.
 
+The [roadmap](ROADMAP.md) says what comes next, release 0.1.0 is archived on Zenodo
+([doi:10.5281/zenodo.25343952](https://doi.org/10.5281/zenodo.25343952)), and the paper
+describing the suite and its corpus studies is [arXiv:2612.36008](https://arxiv.org/abs/2612.36008).
+
 ## Results
 
 The suite now has 45 cases: `dif-011` through `dif-013` were added on 2026-10-18 and `dif-014`
